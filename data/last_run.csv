@@ -1,40 +1,40 @@
 set_num,shop,status,detail
 60510,mediamarkt-pl,ok,168.35 PLN
-10270,mediamarkt-pl,ok,1264.02 PLN
+10270,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Creator Expert 10270 Księgarnia Wielobarwny | sprawdź cenę i opinie ', 1293070 chars)"
 10274,mediamarkt-pl,ok,1100.0 PLN
-10275,mediamarkt-pl,ok,774.97 PLN
-10277,mediamarkt-pl,ok,1267.75 PLN
+10275,mediamarkt-pl,ok,772.69 PLN
+10277,mediamarkt-pl,ok,1264.02 PLN
 10278,mediamarkt-pl,ok,1607.96 PLN
 10280,mediamarkt-pl,ok,155.97 PLN
 10281,mediamarkt-pl,ok,149.99 PLN
 10283,mediamarkt-pl,ok,1049.0 PLN
-10290,mediamarkt-pl,ok,920.09 PLN
-10291,mediamarkt-pl,ok,430.02 PLN
+10290,mediamarkt-pl,ok,920.1 PLN
+10291,mediamarkt-pl,ok,428.76 PLN
 10295,mediamarkt-pl,ok,635.0 PLN
 10297,mediamarkt-pl,ok,1411.42 PLN
-10298,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Creator Expert 10298 | Vespa 125 - sprawdź cenę i opinie w MediaMark', 1294414 chars)"
+10298,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Creator Expert 10298 | Vespa 125 - sprawdź cenę i opinie w MediaMark', 1294405 chars)"
 10302,mediamarkt-pl,ok,920.09 PLN
-10304,mediamarkt-pl,ok,1267.75 PLN
+10304,mediamarkt-pl,ok,1264.02 PLN
 10305,mediamarkt-pl,ok,2738.03 PLN
-10306,mediamarkt-pl,ok,1267.75 PLN
+10306,mediamarkt-pl,ok,1264.02 PLN
 10311,mediamarkt-pl,ok,149.99 PLN
-10312,mediamarkt-pl,ok,1760.54 PLN
-10313,mediamarkt-pl,ok,189.99 PLN
+10312,mediamarkt-pl,ok,1755.36 PLN
+10313,mediamarkt-pl,ok,179.99 PLN
 10315,mediamarkt-pl,ok,373.0 PLN
 10316,mediamarkt-pl,ok,2018.0 PLN
-10317,mediamarkt-pl,ok,1509.69 PLN
-10320,mediamarkt-pl,ok,1514.14 PLN
-10321,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Corvette Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1300303 chars)"
+10317,mediamarkt-pl,ok,1509.7 PLN
+10320,mediamarkt-pl,ok,1509.69 PLN
+10321,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Corvette Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1300294 chars)"
 10323,mediamarkt-pl,ok,1509.69 PLN
 10325,mediamarkt-pl,ok,1018.36 PLN
-10326,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Natural History Museum Wielobarwny | sprawdź cenę i opinie w MediaMa', 1299617 chars)"
+10326,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Natural History Museum Wielobarwny | sprawdź cenę i opinie w MediaMa', 1299608 chars)"
 10328,mediamarkt-pl,ok,149.99 PLN
 10329,mediamarkt-pl,ok,149.99 PLN
 10330,mediamarkt-pl,ok,291.99 PLN
-10332,mediamarkt-pl,ok,1514.14 PLN
+10332,mediamarkt-pl,ok,1509.69 PLN
 10333,mediamarkt-pl,ok,2320.0 PLN
-10334,mediamarkt-pl,ok,774.97 PLN
-10341,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO ICONS 10341 | Rakieta SLS NASA Artemis Wielobarwny - sprawdź cenę i ', 1297821 chars)"
+10334,mediamarkt-pl,ok,772.69 PLN
+10341,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO ICONS 10341 | Rakieta SLS NASA Artemis Wielobarwny - sprawdź cenę i ', 1297812 chars)"
 10342,mediamarkt-pl,ok,179.99 PLN
 10343,mediamarkt-pl,ok,81.99 PLN
 10344,mediamarkt-pl,ok,80.99 PLN
@@ -47,11 +47,11 @@ set_num,shop,status,detail
 10367,mediamarkt-pl,ok,369.99 PLN
 10368,mediamarkt-pl,ok,82.99 PLN
 10369,mediamarkt-pl,ok,82.97 PLN
-10411,mediamarkt-pl,ok,430.02 PLN
+10411,mediamarkt-pl,ok,428.76 PLN
 10418,mediamarkt-pl,ok,196.99 PLN
 10428,mediamarkt-pl,ok,513.99 PLN
-10431,mediamarkt-pl,ok,98.51 PLN
-10432,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Peppa Pig Boat Trip Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1304637 chars)"
+10431,mediamarkt-pl,ok,98.22 PLN
+10432,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Peppa Pig Boat Trip Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1304628 chars)"
 10434,mediamarkt-pl,ok,379.62 PLN
 10442,mediamarkt-pl,ok,35.29 PLN
 10444,mediamarkt-pl,ok,80.0 PLN
@@ -63,7 +63,7 @@ set_num,shop,status,detail
 10464,mediamarkt-pl,ok,219.99 PLN
 10465,mediamarkt-pl,ok,228.99 PLN
 10467,mediamarkt-pl,ok,298.99 PLN
-10468,mediamarkt-pl,ok,83.69 PLN
+10468,mediamarkt-pl,ok,83.39 PLN
 10469,mediamarkt-pl,ok,151.99 PLN
 10470,mediamarkt-pl,ok,343.99 PLN
 10471,mediamarkt-pl,ok,27.08 PLN
@@ -87,11 +87,11 @@ set_num,shop,status,detail
 10914,mediamarkt-pl,ok,216.99 PLN
 10930,mediamarkt-pl,ok,39.99 PLN
 10931,mediamarkt-pl,ok,158.52 PLN
-10935,mediamarkt-pl,ok,331.46 PLN
+10935,mediamarkt-pl,ok,330.49 PLN
 10938,mediamarkt-pl,ok,69.99 PLN
 10941,mediamarkt-pl,ok,150.99 PLN
 10945,mediamarkt-pl,ok,69.99 PLN
-10947,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO DUPLO Town Race Cars Wielobarwny | sprawdź cenę i opinie w MediaMark', 1305664 chars)"
+10947,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO DUPLO Town Race Cars Wielobarwny | sprawdź cenę i opinie w MediaMark', 1305655 chars)"
 10948,mediamarkt-pl,ok,399.0 PLN
 10949,mediamarkt-pl,ok,39.99 PLN
 10954,mediamarkt-pl,ok,80.0 PLN
@@ -114,17 +114,17 @@ set_num,shop,status,detail
 10974,mediamarkt-pl,ok,157.99 PLN
 10975,mediamarkt-pl,ok,439.99 PLN
 10976,mediamarkt-pl,ok,129.99 PLN
-10977,mediamarkt-pl,ok,257.55 PLN
+10977,mediamarkt-pl,ok,256.79 PLN
 10980,mediamarkt-pl,ok,54.99 PLN
 10981,mediamarkt-pl,ok,24.99 PLN
 10982,mediamarkt-pl,ok,57.99 PLN
-10983,mediamarkt-pl,ok,124.99 PLN
+10983,mediamarkt-pl,ok,112.89 PLN
 10984,mediamarkt-pl,ok,79.99 PLN
 10985,mediamarkt-pl,ok,29.99 PLN
 10986,mediamarkt-pl,ok,69.99 PLN
 10987,mediamarkt-pl,ok,59.99 PLN
 10988,mediamarkt-pl,ok,64.99 PLN
-10989,mediamarkt-pl,ok,247.69 PLN
+10989,mediamarkt-pl,ok,246.96 PLN
 10990,mediamarkt-pl,ok,99.99 PLN
 10991,mediamarkt-pl,ok,157.99 PLN
 10995,mediamarkt-pl,ok,87.99 PLN
@@ -136,7 +136,7 @@ set_num,shop,status,detail
 11018,mediamarkt-pl,ok,39.99 PLN
 11019,mediamarkt-pl,ok,49.99 PLN
 11023,mediamarkt-pl,ok,38.59 PLN
-11024,mediamarkt-pl,ok,58.99 PLN
+11024,mediamarkt-pl,ok,58.89 PLN
 11025,mediamarkt-pl,ok,44.18 PLN
 11026,mediamarkt-pl,ok,38.59 PLN
 11027,mediamarkt-pl,ok,98.22 PLN
@@ -159,8 +159,8 @@ set_num,shop,status,detail
 11373,mediamarkt-pl,ok,271.99 PLN
 11375,mediamarkt-pl,ok,322.99 PLN
 11376,mediamarkt-pl,ok,487.99 PLN
-11377,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 11377 Icons | Władca Pierścieni: Minas Tirith - sprawdź cenę i opini', 1311396 chars)"
-11378,mediamarkt-pl,ok,1169.2 PLN
+11377,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 11377 Icons | Władca Pierścieni: Minas Tirith - sprawdź cenę i opini', 1311387 chars)"
+11378,mediamarkt-pl,ok,1165.76 PLN
 11379,mediamarkt-pl,ok,558.99 PLN
 11381,mediamarkt-pl,ok,524.0 PLN
 11382,mediamarkt-pl,ok,439.0 PLN
@@ -177,10 +177,10 @@ set_num,shop,status,detail
 11510,mediamarkt-pl,ok,186.99 PLN
 11511,mediamarkt-pl,ok,151.99 PLN
 11513,mediamarkt-pl,ok,293.0 PLN
-21054,mediamarkt-pl,ok,824.25 PLN
+21054,mediamarkt-pl,ok,821.82 PLN
 21057,mediamarkt-pl,ok,260.0 PLN
 21061,mediamarkt-pl,ok,886.99 PLN
-21062,mediamarkt-pl,ok,685.99 PLN
+21062,mediamarkt-pl,ok,683.99 PLN
 21063,mediamarkt-pl,ok,1008.99 PLN
 21064,mediamarkt-pl,ok,291.99 PLN
 21066,mediamarkt-pl,ok,598.99 PLN
@@ -204,7 +204,7 @@ set_num,shop,status,detail
 21188,mediamarkt-pl,ok,549.0 PLN
 21189,mediamarkt-pl,ok,129.99 PLN
 21190,mediamarkt-pl,ok,209.0 PLN
-21226,mediamarkt-pl,ok,676.41 PLN
+21226,mediamarkt-pl,ok,674.42 PLN
 21242,mediamarkt-pl,ok,99.99 PLN
 21243,mediamarkt-pl,ok,49.99 PLN
 21245,mediamarkt-pl,ok,197.99 PLN
@@ -215,10 +215,10 @@ set_num,shop,status,detail
 21251,mediamarkt-pl,ok,49.09 PLN
 21253,mediamarkt-pl,ok,74.99 PLN
 21254,mediamarkt-pl,ok,80.99 PLN
-21255,mediamarkt-pl,ok,223.05 PLN
+21255,mediamarkt-pl,ok,222.4 PLN
 21256,mediamarkt-pl,ok,305.92 PLN
 21257,mediamarkt-pl,ok,169.99 PLN
-21260,mediamarkt-pl,ok,173.77 PLN
+21260,mediamarkt-pl,ok,173.26 PLN
 21263,mediamarkt-pl,ok,330.49 PLN
 21267,mediamarkt-pl,ok,66.0 PLN
 21268,mediamarkt-pl,ok,82.0 PLN
@@ -230,26 +230,26 @@ set_num,shop,status,detail
 21321,mediamarkt-pl,ok,870.96 PLN
 21322,mediamarkt-pl,ok,2246.69 PLN
 21323,mediamarkt-pl,ok,2492.36 PLN
-21324,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Ideas 123 Sesame Street Wielobarwny | sprawdź cenę i opinie w MediaM', 1304799 chars)"
+21324,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Ideas 123 Sesame Street Wielobarwny | sprawdź cenę i opinie w MediaM', 1304790 chars)"
 21325,mediamarkt-pl,ok,1264.02 PLN
-21326,mediamarkt-pl,ok,920.09 PLN
+21326,mediamarkt-pl,ok,920.1 PLN
 21330,mediamarkt-pl,ok,1365.0 PLN
 21331,mediamarkt-pl,ok,428.76 PLN
 21336,mediamarkt-pl,ok,1264.02 PLN
-21338,mediamarkt-pl,ok,1267.75 PLN
+21338,mediamarkt-pl,ok,1264.02 PLN
 21340,mediamarkt-pl,ok,527.02 PLN
 21342,mediamarkt-pl,ok,527.02 PLN
 21344,mediamarkt-pl,ok,2156.0 PLN
 21345,mediamarkt-pl,ok,281.99 PLN
-21346,mediamarkt-pl,ok,627.13 PLN
+21346,mediamarkt-pl,ok,625.29 PLN
 21347,mediamarkt-pl,ok,772.69 PLN
 21357,mediamarkt-pl,ok,208.97 PLN
 21362,mediamarkt-pl,ok,267.99 PLN
-21366,mediamarkt-pl,ok,498.99 PLN
+21366,mediamarkt-pl,ok,496.99 PLN
 21367,mediamarkt-pl,ok,539.0 PLN
 21368,mediamarkt-pl,ok,269.0 PLN
 21370,mediamarkt-pl,ok,489.99 PLN
-21372,mediamarkt-pl,ok,537.99 PLN
+21372,mediamarkt-pl,ok,535.99 PLN
 21376,mediamarkt-pl,ok,484.0 PLN
 21582,mediamarkt-pl,ok,108.99 PLN
 21583,mediamarkt-pl,ok,27.57 PLN
@@ -265,73 +265,73 @@ set_num,shop,status,detail
 21596,mediamarkt-pl,ok,299.0 PLN
 21597,mediamarkt-pl,ok,339.0 PLN
 30333,mediamarkt-pl,ok,24.52 PLN
-30389,mediamarkt-pl,ok,24.59 PLN
+30389,mediamarkt-pl,ok,24.52 PLN
 30390,mediamarkt-pl,ok,24.52 PLN
-30413,mediamarkt-pl,ok,24.59 PLN
-30414,mediamarkt-pl,ok,24.59 PLN
-30416,mediamarkt-pl,ok,24.59 PLN
-30417,mediamarkt-pl,ok,24.59 PLN
+30413,mediamarkt-pl,ok,24.52 PLN
+30414,mediamarkt-pl,ok,24.52 PLN
+30416,mediamarkt-pl,ok,24.52 PLN
+30417,mediamarkt-pl,ok,24.52 PLN
 30435,mediamarkt-pl,ok,24.52 PLN
 30455,mediamarkt-pl,ok,24.52 PLN
-30463,mediamarkt-pl,ok,24.59 PLN
+30463,mediamarkt-pl,ok,24.52 PLN
 30503,mediamarkt-pl,ok,24.52 PLN
 30548,mediamarkt-pl,ok,24.52 PLN
 30556,mediamarkt-pl,ok,24.52 PLN
 30560,mediamarkt-pl,ok,24.52 PLN
-30563,mediamarkt-pl,ok,24.59 PLN
-30567,mediamarkt-pl,ok,24.59 PLN
-30570,mediamarkt-pl,ok,24.59 PLN
+30563,mediamarkt-pl,ok,24.52 PLN
+30567,mediamarkt-pl,ok,24.52 PLN
+30570,mediamarkt-pl,ok,24.52 PLN
 30582,mediamarkt-pl,ok,24.52 PLN
-30588,mediamarkt-pl,ok,24.59 PLN
+30588,mediamarkt-pl,ok,24.52 PLN
 30589,mediamarkt-pl,ok,24.52 PLN
-30591,mediamarkt-pl,ok,24.59 PLN
+30591,mediamarkt-pl,ok,24.52 PLN
 30592,mediamarkt-pl,ok,23.89 PLN
-30593,mediamarkt-pl,ok,24.59 PLN
+30593,mediamarkt-pl,ok,24.52 PLN
 30594,mediamarkt-pl,ok,24.52 PLN
 30635,mediamarkt-pl,ok,20.19 PLN
-30636,mediamarkt-pl,ok,24.59 PLN
-30638,mediamarkt-pl,ok,24.59 PLN
+30636,mediamarkt-pl,ok,24.52 PLN
+30638,mediamarkt-pl,ok,24.52 PLN
 30640,mediamarkt-pl,ok,24.52 PLN
 30641,mediamarkt-pl,ok,24.52 PLN
-30644,mediamarkt-pl,ok,24.59 PLN
+30644,mediamarkt-pl,ok,24.52 PLN
 30648,mediamarkt-pl,ok,24.52 PLN
 30650,mediamarkt-pl,ok,0.99 PLN
 30652,mediamarkt-pl,ok,24.52 PLN
-30657,mediamarkt-pl,ok,24.59 PLN
-30658,mediamarkt-pl,ok,24.59 PLN
+30657,mediamarkt-pl,ok,24.52 PLN
+30658,mediamarkt-pl,ok,24.52 PLN
 30659,mediamarkt-pl,ok,23.09 PLN
 30660,mediamarkt-pl,ok,20.19 PLN
-30661,mediamarkt-pl,ok,24.59 PLN
-30662,mediamarkt-pl,ok,24.59 PLN
+30661,mediamarkt-pl,ok,24.52 PLN
+30662,mediamarkt-pl,ok,24.52 PLN
 30663,mediamarkt-pl,ok,24.52 PLN
 30664,mediamarkt-pl,ok,24.52 PLN
 30665,mediamarkt-pl,ok,23.19 PLN
 30670,mediamarkt-pl,ok,24.52 PLN
-30671,mediamarkt-pl,ok,24.59 PLN
-30672,mediamarkt-pl,ok,24.59 PLN
-30674,mediamarkt-pl,ok,24.59 PLN
+30671,mediamarkt-pl,ok,24.52 PLN
+30672,mediamarkt-pl,ok,24.52 PLN
+30674,mediamarkt-pl,ok,24.52 PLN
 30675,mediamarkt-pl,ok,23.79 PLN
-30676,mediamarkt-pl,ok,24.59 PLN
+30676,mediamarkt-pl,ok,24.52 PLN
 30677,mediamarkt-pl,ok,24.52 PLN
-30679,mediamarkt-pl,ok,24.59 PLN
-30680,mediamarkt-pl,ok,24.59 PLN
-30682,mediamarkt-pl,ok,24.59 PLN
+30679,mediamarkt-pl,ok,24.52 PLN
+30680,mediamarkt-pl,ok,24.52 PLN
+30682,mediamarkt-pl,ok,24.52 PLN
 30685,mediamarkt-pl,ok,24.52 PLN
 30686,mediamarkt-pl,ok,24.52 PLN
 30690,mediamarkt-pl,ok,22.79 PLN
 30691,mediamarkt-pl,ok,24.52 PLN
 30693,mediamarkt-pl,ok,24.49 PLN
-30695,mediamarkt-pl,ok,24.59 PLN
-30698,mediamarkt-pl,ok,24.59 PLN
-30699,mediamarkt-pl,ok,24.59 PLN
+30695,mediamarkt-pl,ok,24.52 PLN
+30698,mediamarkt-pl,ok,24.52 PLN
+30699,mediamarkt-pl,ok,24.52 PLN
 30702,mediamarkt-pl,ok,24.52 PLN
-30704,mediamarkt-pl,ok,24.59 PLN
+30704,mediamarkt-pl,ok,24.52 PLN
 30705,mediamarkt-pl,ok,24.52 PLN
 30706,mediamarkt-pl,ok,24.52 PLN
 30708,mediamarkt-pl,ok,24.52 PLN
-30709,mediamarkt-pl,ok,24.59 PLN
-30710,mediamarkt-pl,ok,24.59 PLN
-30711,mediamarkt-pl,ok,24.59 PLN
+30709,mediamarkt-pl,ok,24.52 PLN
+30710,mediamarkt-pl,ok,24.52 PLN
+30711,mediamarkt-pl,ok,24.52 PLN
 30723,mediamarkt-pl,ok,21.99 PLN
 30724,mediamarkt-pl,ok,22.49 PLN
 30726,mediamarkt-pl,ok,22.49 PLN
@@ -342,11 +342,11 @@ set_num,shop,status,detail
 30735,mediamarkt-pl,ok,16.99 PLN
 30736,mediamarkt-pl,ok,14.9 PLN
 31102,mediamarkt-pl,ok,74.99 PLN
-31103,mediamarkt-pl,ok,98.51 PLN
-31109,mediamarkt-pl,ok,676.41 PLN
+31103,mediamarkt-pl,ok,98.22 PLN
+31109,mediamarkt-pl,ok,674.42 PLN
 31111,mediamarkt-pl,ok,29.99 PLN
 31114,mediamarkt-pl,ok,74.99 PLN
-31120,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Creator Medieval Castle Wielobarwny | sprawdź cenę i opinie w MediaM', 1291248 chars)"
+31120,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Creator Medieval Castle Wielobarwny | sprawdź cenę i opinie w MediaM', 1291240 chars)"
 31125,mediamarkt-pl,ok,49.99 PLN
 31126,mediamarkt-pl,ok,150.0 PLN
 31127,mediamarkt-pl,ok,74.99 PLN
@@ -373,31 +373,31 @@ set_num,shop,status,detail
 31163,mediamarkt-pl,ok,67.99 PLN
 31165,mediamarkt-pl,ok,127.99 PLN
 31166,mediamarkt-pl,ok,180.99 PLN
-31167,mediamarkt-pl,ok,379.99 PLN
+31167,mediamarkt-pl,ok,378.99 PLN
 31168,mediamarkt-pl,ok,444.0 PLN
 31169,mediamarkt-pl,ok,114.99 PLN
 31170,mediamarkt-pl,ok,67.99 PLN
 31171,mediamarkt-pl,ok,298.0 PLN
-31173,mediamarkt-pl,ok,58.99 PLN
+31173,mediamarkt-pl,ok,58.89 PLN
 31174,mediamarkt-pl,ok,81.99 PLN
 31197,mediamarkt-pl,ok,772.69 PLN
-31198,mediamarkt-pl,ok,1366.31 PLN
-31199,mediamarkt-pl,ok,1119.92 PLN
-31202,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 31202 ART | Disney&#x27;S Mickey Mouse Wielokolorowy - sprawdź cenę ', 1286235 chars)"
-31204,mediamarkt-pl,ok,1021.36 PLN
+31198,mediamarkt-pl,ok,1362.29 PLN
+31199,mediamarkt-pl,ok,1116.62 PLN
+31202,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 31202 ART | Disney&#x27;S Mickey Mouse Wielokolorowy - sprawdź cenę ', 1286226 chars)"
+31204,mediamarkt-pl,ok,1018.36 PLN
 31205,mediamarkt-pl,ok,499.0 PLN
 31206,mediamarkt-pl,ok,639.0 PLN
 31212,mediamarkt-pl,ok,668.94 PLN
 31213,mediamarkt-pl,ok,576.16 PLN
 31214,mediamarkt-pl,ok,290.99 PLN
 31215,mediamarkt-pl,ok,619.0 PLN
-31216,mediamarkt-pl,ok,521.99 PLN
+31216,mediamarkt-pl,ok,542.99 PLN
 31217,mediamarkt-pl,ok,298.99 PLN
 31218,mediamarkt-pl,ok,454.0 PLN
 31220,mediamarkt-pl,ok,869.99 PLN
 31376,mediamarkt-pl,ok,51.0 PLN
 31377,mediamarkt-pl,ok,32.99 PLN
-31378,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 31378 | Creator 3 w 1, Teleskop do badań kosmicznych, 278 el., od 8 ', 1298601 chars)"
+31378,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 31378 | Creator 3 w 1, Teleskop do badań kosmicznych, 278 el., od 8 ', 1298591 chars)"
 31379,mediamarkt-pl,ok,107.99 PLN
 31380,mediamarkt-pl,ok,52.89 PLN
 31381,mediamarkt-pl,ok,99.99 PLN
@@ -411,116 +411,116 @@ set_num,shop,status,detail
 31390,mediamarkt-pl,ok,127.99 PLN
 31391,mediamarkt-pl,ok,113.99 PLN
 31392,mediamarkt-pl,ok,136.99 PLN
-40373,mediamarkt-pl,ok,73.87 PLN
-40377,mediamarkt-pl,ok,98.51 PLN
-40378,mediamarkt-pl,ok,158.99 PLN
-40391,mediamarkt-pl,ok,158.99 PLN
-40409,mediamarkt-pl,ok,208.27 PLN
-40411,mediamarkt-pl,ok,158.99 PLN
+40373,mediamarkt-pl,ok,73.66 PLN
+40377,mediamarkt-pl,ok,98.22 PLN
+40378,mediamarkt-pl,ok,158.52 PLN
+40391,mediamarkt-pl,ok,158.52 PLN
+40409,mediamarkt-pl,ok,207.66 PLN
+40411,mediamarkt-pl,ok,158.52 PLN
 40416,mediamarkt-pl,ok,232.22 PLN
-40421,mediamarkt-pl,ok,183.63 PLN
-40443,mediamarkt-pl,ok,158.99 PLN
+40421,mediamarkt-pl,ok,183.09 PLN
+40443,mediamarkt-pl,ok,158.52 PLN
 40448,mediamarkt-pl,ok,207.66 PLN
 40460,mediamarkt-pl,ok,39.99 PLN
-40466,mediamarkt-pl,ok,183.63 PLN
-40476,mediamarkt-pl,ok,98.51 PLN
+40466,mediamarkt-pl,ok,183.09 PLN
+40476,mediamarkt-pl,ok,98.22 PLN
 40483,mediamarkt-pl,ok,622.0 PLN
-40486,mediamarkt-pl,ok,282.19 PLN
-40487,mediamarkt-pl,ok,282.19 PLN
-40491,mediamarkt-pl,ok,98.51 PLN
-40492,mediamarkt-pl,ok,158.99 PLN
+40486,mediamarkt-pl,ok,281.36 PLN
+40487,mediamarkt-pl,ok,281.36 PLN
+40491,mediamarkt-pl,ok,98.22 PLN
+40492,mediamarkt-pl,ok,158.52 PLN
 40496,mediamarkt-pl,ok,207.66 PLN
-40497,mediamarkt-pl,ok,158.99 PLN
+40497,mediamarkt-pl,ok,158.52 PLN
 40499,mediamarkt-pl,error,HTTP Error 410: Gone
-40517,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 40517 | Creator, 40517, 118 szt., 9 lat Wielokolorowy - sprawdź cenę', 1308384 chars)"
-40521,mediamarkt-pl,ok,306.82 PLN
-40524,mediamarkt-pl,ok,59.09 PLN
+40517,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 40517 | Creator, 40517, 118 szt., 9 lat Wielokolorowy - sprawdź cenę', 1308375 chars)"
+40521,mediamarkt-pl,ok,305.92 PLN
+40524,mediamarkt-pl,ok,58.89 PLN
 40528,mediamarkt-pl,ok,197.0 PLN
-40529,mediamarkt-pl,ok,183.63 PLN
-40548,mediamarkt-pl,ok,380.74 PLN
+40529,mediamarkt-pl,ok,183.09 PLN
+40548,mediamarkt-pl,ok,379.62 PLN
 40553,mediamarkt-pl,ok,183.09 PLN
 40554,mediamarkt-pl,ok,158.52 PLN
-40569,mediamarkt-pl,ok,158.99 PLN
-40571,mediamarkt-pl,ok,149.13 PLN
+40569,mediamarkt-pl,ok,158.52 PLN
+40571,mediamarkt-pl,ok,148.7 PLN
 40573,mediamarkt-pl,error,HTTP Error 410: Gone
-40575,mediamarkt-pl,ok,98.51 PLN
-40578,mediamarkt-pl,ok,183.63 PLN
-40580,mediamarkt-pl,ok,380.74 PLN
-40588,mediamarkt-pl,ok,331.46 PLN
-40589,mediamarkt-pl,ok,208.27 PLN
-40593,mediamarkt-pl,ok,158.99 PLN
+40575,mediamarkt-pl,ok,98.22 PLN
+40578,mediamarkt-pl,ok,183.09 PLN
+40580,mediamarkt-pl,ok,379.62 PLN
+40588,mediamarkt-pl,ok,330.49 PLN
+40589,mediamarkt-pl,ok,207.66 PLN
+40593,mediamarkt-pl,ok,158.52 PLN
 40595,mediamarkt-pl,ok,252.0 PLN
 40597,mediamarkt-pl,ok,177.0 PLN
-40601,mediamarkt-pl,ok,282.19 PLN
+40601,mediamarkt-pl,ok,281.36 PLN
 40602,mediamarkt-pl,ok,207.66 PLN
 40603,mediamarkt-pl,ok,177.0 PLN
-40613,mediamarkt-pl,ok,282.19 PLN
+40613,mediamarkt-pl,ok,281.36 PLN
 40616,mediamarkt-pl,ok,183.09 PLN
 40617,mediamarkt-pl,ok,183.09 PLN
-40618,mediamarkt-pl,ok,183.63 PLN
+40618,mediamarkt-pl,ok,183.09 PLN
 40620,mediamarkt-pl,ok,158.52 PLN
 40621,mediamarkt-pl,ok,183.09 PLN
-40622,mediamarkt-pl,ok,282.19 PLN
-40623,mediamarkt-pl,ok,380.74 PLN
-40634,mediamarkt-pl,ok,527.02 PLN
+40622,mediamarkt-pl,ok,281.36 PLN
+40623,mediamarkt-pl,ok,379.62 PLN
+40634,mediamarkt-pl,ok,527.03 PLN
 40638,mediamarkt-pl,ok,37.98 PLN
-40640,mediamarkt-pl,ok,149.13 PLN
+40640,mediamarkt-pl,ok,148.7 PLN
 40644,mediamarkt-pl,ok,73.66 PLN
 40647,mediamarkt-pl,ok,55.99 PLN
 40650,mediamarkt-pl,ok,158.52 PLN
-40668,mediamarkt-pl,ok,183.63 PLN
+40668,mediamarkt-pl,ok,183.09 PLN
 40669,mediamarkt-pl,ok,98.22 PLN
-40673,mediamarkt-pl,ok,98.51 PLN
-40675,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 40675 Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1289259 chars)"
-40678,mediamarkt-pl,ok,183.63 PLN
-40682,mediamarkt-pl,ok,183.63 PLN
-40683,mediamarkt-pl,ok,232.91 PLN
-40689,mediamarkt-pl,ok,158.99 PLN
-40701,mediamarkt-pl,ok,232.91 PLN
+40673,mediamarkt-pl,ok,98.22 PLN
+40675,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 40675 Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1289251 chars)"
+40678,mediamarkt-pl,ok,183.09 PLN
+40682,mediamarkt-pl,ok,183.09 PLN
+40683,mediamarkt-pl,ok,232.22 PLN
+40689,mediamarkt-pl,ok,158.52 PLN
+40701,mediamarkt-pl,ok,232.22 PLN
 40712,mediamarkt-pl,ok,200.0 PLN
-40716,mediamarkt-pl,ok,158.99 PLN
+40716,mediamarkt-pl,ok,158.52 PLN
 40725,mediamarkt-pl,ok,39.99 PLN
 40743,mediamarkt-pl,ok,138.99 PLN
 40747,mediamarkt-pl,ok,67.99 PLN
 40757,mediamarkt-pl,ok,330.49 PLN
 40760,mediamarkt-pl,ok,207.66 PLN
-40763,mediamarkt-pl,ok,183.63 PLN
+40763,mediamarkt-pl,ok,183.09 PLN
 40772,mediamarkt-pl,ok,158.52 PLN
 40775,mediamarkt-pl,ok,185.0 PLN
-40779,mediamarkt-pl,ok,98.51 PLN
-40783,mediamarkt-pl,ok,232.91 PLN
-40785,mediamarkt-pl,ok,208.27 PLN
-40788,mediamarkt-pl,ok,331.46 PLN
-40796,mediamarkt-pl,ok,380.74 PLN
-40798,mediamarkt-pl,ok,98.51 PLN
+40779,mediamarkt-pl,ok,98.22 PLN
+40783,mediamarkt-pl,ok,232.22 PLN
+40785,mediamarkt-pl,ok,207.66 PLN
+40788,mediamarkt-pl,ok,330.49 PLN
+40796,mediamarkt-pl,ok,379.62 PLN
+40798,mediamarkt-pl,ok,98.22 PLN
 40799,mediamarkt-pl,ok,281.36 PLN
 40806,mediamarkt-pl,ok,213.99 PLN
 40809,mediamarkt-pl,ok,169.0 PLN
 40811,mediamarkt-pl,ok,57.99 PLN
 40812,mediamarkt-pl,ok,61.0 PLN
-40816,mediamarkt-pl,ok,83.69 PLN
-40820,mediamarkt-pl,ok,214.0 PLN
+40816,mediamarkt-pl,ok,83.39 PLN
+40820,mediamarkt-pl,ok,212.0 PLN
 40822,mediamarkt-pl,ok,57.99 PLN
 40824,mediamarkt-pl,ok,141.99 PLN
 40825,mediamarkt-pl,ok,122.0 PLN
-40915,mediamarkt-pl,ok,232.91 PLN
-41250,mediamarkt-pl,ok,88.66 PLN
-41400,mediamarkt-pl,ok,64.02 PLN
+40915,mediamarkt-pl,ok,232.22 PLN
+41250,mediamarkt-pl,ok,88.4 PLN
+41400,mediamarkt-pl,ok,63.83 PLN
 41405,mediamarkt-pl,ok,49.09 PLN
 41406,mediamarkt-pl,ok,49.09 PLN
-41408,mediamarkt-pl,ok,49.23 PLN
+41408,mediamarkt-pl,ok,49.09 PLN
 41409,mediamarkt-pl,ok,49.09 PLN
-41410,mediamarkt-pl,ok,49.23 PLN
-41411,mediamarkt-pl,ok,49.23 PLN
-41413,mediamarkt-pl,ok,49.23 PLN
+41410,mediamarkt-pl,ok,49.09 PLN
+41411,mediamarkt-pl,ok,49.09 PLN
+41413,mediamarkt-pl,ok,49.09 PLN
 41433,mediamarkt-pl,ok,310.84 PLN
 41439,mediamarkt-pl,ok,45.99 PLN
 41443,mediamarkt-pl,ok,59.99 PLN
-41447,mediamarkt-pl,ok,173.77 PLN
+41447,mediamarkt-pl,ok,173.26 PLN
 41448,mediamarkt-pl,ok,229.99 PLN
 41449,mediamarkt-pl,ok,279.99 PLN
-41667,mediamarkt-pl,ok,49.23 PLN
-41668,mediamarkt-pl,ok,49.23 PLN
+41667,mediamarkt-pl,ok,49.09 PLN
+41668,mediamarkt-pl,ok,49.09 PLN
 41671,mediamarkt-pl,ok,49.09 PLN
 41677,mediamarkt-pl,ok,49.09 PLN
 41679,mediamarkt-pl,ok,107.99 PLN
@@ -529,7 +529,7 @@ set_num,shop,status,detail
 41684,mediamarkt-pl,ok,399.99 PLN
 41689,mediamarkt-pl,ok,229.99 PLN
 41694,mediamarkt-pl,ok,45.99 PLN
-41695,mediamarkt-pl,ok,98.51 PLN
+41695,mediamarkt-pl,ok,98.22 PLN
 41696,mediamarkt-pl,ok,18.99 PLN
 41697,mediamarkt-pl,ok,49.09 PLN
 41699,mediamarkt-pl,ok,109.99 PLN
@@ -540,7 +540,7 @@ set_num,shop,status,detail
 41704,mediamarkt-pl,ok,259.99 PLN
 41705,mediamarkt-pl,ok,39.99 PLN
 41706,mediamarkt-pl,ok,77.99 PLN
-41707,mediamarkt-pl,ok,183.63 PLN
+41707,mediamarkt-pl,ok,183.09 PLN
 41708,mediamarkt-pl,ok,219.99 PLN
 41709,mediamarkt-pl,ok,379.62 PLN
 41710,mediamarkt-pl,ok,183.09 PLN
@@ -549,11 +549,11 @@ set_num,shop,status,detail
 41713,mediamarkt-pl,ok,249.99 PLN
 41714,mediamarkt-pl,ok,399.99 PLN
 41715,mediamarkt-pl,ok,29.99 PLN
-41716,mediamarkt-pl,ok,257.55 PLN
-41717,mediamarkt-pl,ok,207.99 PLN
+41716,mediamarkt-pl,ok,256.79 PLN
+41717,mediamarkt-pl,ok,206.99 PLN
 41718,mediamarkt-pl,ok,259.0 PLN
 41719,mediamarkt-pl,ok,39.99 PLN
-41721,mediamarkt-pl,ok,577.86 PLN
+41721,mediamarkt-pl,ok,576.16 PLN
 41723,mediamarkt-pl,ok,39.99 PLN
 41724,mediamarkt-pl,ok,194.99 PLN
 41725,mediamarkt-pl,ok,42.99 PLN
@@ -593,42 +593,42 @@ set_num,shop,status,detail
 41806,mediamarkt-pl,ok,79.99 PLN
 41807,mediamarkt-pl,ok,117.99 PLN
 41809,mediamarkt-pl,ok,74.99 PLN
-41811,mediamarkt-pl,ok,257.55 PLN
-41921,mediamarkt-pl,ok,19.67 PLN
-41931,mediamarkt-pl,ok,19.67 PLN
-41932,mediamarkt-pl,ok,19.67 PLN
+41811,mediamarkt-pl,ok,256.79 PLN
+41921,mediamarkt-pl,ok,19.61 PLN
+41931,mediamarkt-pl,ok,19.61 PLN
+41932,mediamarkt-pl,ok,19.61 PLN
 41935,mediamarkt-pl,ok,74.99 PLN
 41936,mediamarkt-pl,ok,98.22 PLN
 41942,mediamarkt-pl,ok,24.99 PLN
-41943,mediamarkt-pl,ok,34.45 PLN
-41946,mediamarkt-pl,ok,19.67 PLN
+41943,mediamarkt-pl,ok,34.35 PLN
+41946,mediamarkt-pl,ok,19.61 PLN
 41947,mediamarkt-pl,ok,54.99 PLN
 41949,mediamarkt-pl,ok,138.87 PLN
 41950,mediamarkt-pl,ok,39.99 PLN
 41951,mediamarkt-pl,ok,74.99 PLN
 41952,mediamarkt-pl,ok,147.99 PLN
-41954,mediamarkt-pl,ok,34.45 PLN
+41954,mediamarkt-pl,ok,34.35 PLN
 41955,mediamarkt-pl,ok,34.35 PLN
 41957,mediamarkt-pl,ok,89.99 PLN
-41960,mediamarkt-pl,ok,158.99 PLN
+41960,mediamarkt-pl,ok,158.52 PLN
 41962,mediamarkt-pl,ok,281.36 PLN
-41963,mediamarkt-pl,ok,34.45 PLN
-41964,mediamarkt-pl,ok,257.55 PLN
-42103,mediamarkt-pl,ok,149.13 PLN
+41963,mediamarkt-pl,ok,34.35 PLN
+41964,mediamarkt-pl,ok,256.79 PLN
+42103,mediamarkt-pl,ok,148.7 PLN
 42107,mediamarkt-pl,ok,625.29 PLN
 42111,mediamarkt-pl,ok,1264.02 PLN
-42112,mediamarkt-pl,ok,920.09 PLN
+42112,mediamarkt-pl,ok,399.99 PLN
 42114,mediamarkt-pl,ok,2088.0 PLN
-42115,mediamarkt-pl,ok,2246.69 PLN
+42115,mediamarkt-pl,ok,2246.71 PLN
 42116,mediamarkt-pl,ok,45.99 PLN
 42117,mediamarkt-pl,ok,39.99 PLN
 42122,mediamarkt-pl,ok,209.99 PLN
 42123,mediamarkt-pl,ok,197.99 PLN
-42125,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Technic 42125 Ferrari 488 GTE “AF Corse #51” Wielobarwny | sprawdź c', 1296464 chars)"
-42126,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Technic Ford F-150 Raptor Wielobarwny | sprawdź cenę i opinie w Medi', 1300617 chars)"
-42129,mediamarkt-pl,ok,1661.98 PLN
+42125,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Technic 42125 Ferrari 488 GTE “AF Corse #51” Wielobarwny | sprawdź c', 1296455 chars)"
+42126,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Technic Ford F-150 Raptor Wielobarwny | sprawdź cenę i opinie w Medi', 1300607 chars)"
+42129,mediamarkt-pl,ok,1657.09 PLN
 42130,mediamarkt-pl,ok,1401.99 PLN
-42131,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Technic App-Controlled Cat D11 Bulldozer Wielobarwny | sprawdź cenę ', 1307420 chars)"
+42131,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Technic App-Controlled Cat D11 Bulldozer Wielobarwny | sprawdź cenę ', 1307411 chars)"
 42132,mediamarkt-pl,ok,30.99 PLN
 42133,mediamarkt-pl,ok,39.99 PLN
 42134,mediamarkt-pl,ok,74.99 PLN
@@ -638,8 +638,8 @@ set_num,shop,status,detail
 42138,mediamarkt-pl,ok,219.99 PLN
 42139,mediamarkt-pl,ok,309.99 PLN
 42140,mediamarkt-pl,ok,599.0 PLN
-42141,mediamarkt-pl,ok,1021.36 PLN
-42143,mediamarkt-pl,ok,2253.32 PLN
+42141,mediamarkt-pl,ok,1018.36 PLN
+42143,mediamarkt-pl,ok,2246.69 PLN
 42144,mediamarkt-pl,ok,1018.36 PLN
 42145,mediamarkt-pl,ok,749.0 PLN
 42147,mediamarkt-pl,ok,39.99 PLN
@@ -648,16 +648,16 @@ set_num,shop,status,detail
 42151,mediamarkt-pl,ok,281.36 PLN
 42153,mediamarkt-pl,ok,281.36 PLN
 42154,mediamarkt-pl,ok,454.0 PLN
-42155,mediamarkt-pl,ok,306.82 PLN
-42156,mediamarkt-pl,ok,1021.36 PLN
+42155,mediamarkt-pl,ok,305.92 PLN
+42156,mediamarkt-pl,ok,1018.36 PLN
 42157,mediamarkt-pl,ok,1165.76 PLN
-42159,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Yamaha MT-10 SP Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1306701 chars)"
+42159,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Yamaha MT-10 SP Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1306692 chars)"
 42160,mediamarkt-pl,ok,870.96 PLN
 42161,mediamarkt-pl,ok,227.99 PLN
 42166,mediamarkt-pl,ok,168.35 PLN
 42167,mediamarkt-pl,ok,207.66 PLN
 42168,mediamarkt-pl,ok,246.96 PLN
-42169,mediamarkt-pl,ok,296.97 PLN
+42169,mediamarkt-pl,ok,296.1 PLN
 42170,mediamarkt-pl,ok,365.99 PLN
 42171,mediamarkt-pl,ok,1057.99 PLN
 42172,mediamarkt-pl,ok,1695.0 PLN
@@ -665,7 +665,7 @@ set_num,shop,status,detail
 42174,mediamarkt-pl,ok,625.29 PLN
 42175,mediamarkt-pl,ok,1018.36 PLN
 42179,mediamarkt-pl,ok,363.99 PLN
-42180,mediamarkt-pl,ok,772.69 PLN
+42180,mediamarkt-pl,ok,772.7 PLN
 42196,mediamarkt-pl,ok,261.0 PLN
 42198,mediamarkt-pl,ok,81.99 PLN
 42199,mediamarkt-pl,ok,75.58 PLN
@@ -684,13 +684,13 @@ set_num,shop,status,detail
 42213,mediamarkt-pl,ok,173.97 PLN
 42214,mediamarkt-pl,ok,677.99 PLN
 42215,mediamarkt-pl,ok,1909.99 PLN
-42218,mediamarkt-pl,ok,44.29 PLN
+42218,mediamarkt-pl,ok,44.09 PLN
 42219,mediamarkt-pl,ok,134.99 PLN
 42220,mediamarkt-pl,ok,113.99 PLN
 42221,mediamarkt-pl,ok,173.97 PLN
 42222,mediamarkt-pl,ok,233.99 PLN
 42223,mediamarkt-pl,ok,219.97 PLN
-42224,mediamarkt-pl,ok,621.99 PLN
+42224,mediamarkt-pl,ok,619.99 PLN
 42226,mediamarkt-pl,ok,234.99 PLN
 42227,mediamarkt-pl,ok,237.99 PLN
 42231,mediamarkt-pl,ok,565.99 PLN
@@ -703,11 +703,11 @@ set_num,shop,status,detail
 42239,mediamarkt-pl,ok,713.0 PLN
 42240,mediamarkt-pl,ok,866.99 PLN
 42242,mediamarkt-pl,ok,601.0 PLN
-42610,mediamarkt-pl,ok,98.51 PLN
+42610,mediamarkt-pl,ok,98.22 PLN
 42612,mediamarkt-pl,ok,29.99 PLN
 42614,mediamarkt-pl,ok,231.99 PLN
 42615,mediamarkt-pl,ok,305.92 PLN
-42616,mediamarkt-pl,ok,356.1 PLN
+42616,mediamarkt-pl,ok,355.06 PLN
 42649,mediamarkt-pl,ok,112.99 PLN
 42662,mediamarkt-pl,ok,247.99 PLN
 42675,mediamarkt-pl,ok,29.99 PLN
@@ -721,9 +721,9 @@ set_num,shop,status,detail
 42684,mediamarkt-pl,ok,171.99 PLN
 42685,mediamarkt-pl,ok,180.99 PLN
 42686,mediamarkt-pl,ok,210.99 PLN
-42687,mediamarkt-pl,ok,330.49 PLN
+42687,mediamarkt-pl,ok,397.39 PLN
 42688,mediamarkt-pl,ok,239.99 PLN
-42689,mediamarkt-pl,ok,414.99 PLN
+42689,mediamarkt-pl,ok,413.99 PLN
 42692,mediamarkt-pl,ok,27.0 PLN
 42693,mediamarkt-pl,ok,126.99 PLN
 42695,mediamarkt-pl,ok,129.99 PLN
@@ -733,7 +733,7 @@ set_num,shop,status,detail
 42699,mediamarkt-pl,ok,180.99 PLN
 42700,mediamarkt-pl,ok,210.99 PLN
 42702,mediamarkt-pl,ok,149.99 PLN
-42703,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Friends 42703 | Syrenkowa Kolejka Górska - sprawdź cenę i opinie w M', 1298819 chars)"
+42703,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Friends 42703 | Syrenkowa Kolejka Górska - sprawdź cenę i opinie w M', 1298810 chars)"
 42704,mediamarkt-pl,ok,591.99 PLN
 42705,mediamarkt-pl,ok,447.99 PLN
 43011,mediamarkt-pl,ok,94.99 PLN
@@ -744,31 +744,31 @@ set_num,shop,status,detail
 43016,mediamarkt-pl,ok,232.97 PLN
 43017,mediamarkt-pl,ok,327.99 PLN
 43018,mediamarkt-pl,ok,596.0 PLN
-43019,mediamarkt-pl,ok,537.99 PLN
+43019,mediamarkt-pl,ok,535.99 PLN
 43020,mediamarkt-pl,ok,569.0 PLN
 43022,mediamarkt-pl,ok,322.99 PLN
 43023,mediamarkt-pl,ok,323.0 PLN
 43024,mediamarkt-pl,ok,322.99 PLN
-43025,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Nike 43025 | Zestaw Nike Air Max 95 - sprawdź cenę i opinie w MediaM', 1291992 chars)"
+43025,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Nike 43025 | Zestaw Nike Air Max 95 - sprawdź cenę i opinie w MediaM', 1291983 chars)"
 43027,mediamarkt-pl,ok,82.97 PLN
 43028,mediamarkt-pl,ok,114.0 PLN
 43029,mediamarkt-pl,ok,182.99 PLN
 43030,mediamarkt-pl,ok,338.99 PLN
 43031,mediamarkt-pl,ok,412.0 PLN
-43101,mediamarkt-pl,ok,24.59 PLN
-43102,mediamarkt-pl,ok,49.23 PLN
-43103,mediamarkt-pl,ok,49.23 PLN
-43104,mediamarkt-pl,ok,49.23 PLN
-43105,mediamarkt-pl,ok,49.23 PLN
-43106,mediamarkt-pl,ok,49.23 PLN
-43107,mediamarkt-pl,ok,49.23 PLN
-43110,mediamarkt-pl,ok,49.23 PLN
-43111,mediamarkt-pl,ok,98.51 PLN
-43112,mediamarkt-pl,ok,98.51 PLN
-43113,mediamarkt-pl,ok,158.99 PLN
+43101,mediamarkt-pl,ok,24.52 PLN
+43102,mediamarkt-pl,ok,49.09 PLN
+43103,mediamarkt-pl,ok,49.09 PLN
+43104,mediamarkt-pl,ok,49.09 PLN
+43105,mediamarkt-pl,ok,49.09 PLN
+43106,mediamarkt-pl,ok,49.09 PLN
+43107,mediamarkt-pl,ok,49.09 PLN
+43110,mediamarkt-pl,ok,49.09 PLN
+43111,mediamarkt-pl,ok,98.22 PLN
+43112,mediamarkt-pl,ok,98.22 PLN
+43113,mediamarkt-pl,ok,158.52 PLN
 43114,mediamarkt-pl,ok,207.66 PLN
-43115,mediamarkt-pl,ok,282.19 PLN
-43179,mediamarkt-pl,ok,1267.75 PLN
+43115,mediamarkt-pl,ok,281.36 PLN
+43179,mediamarkt-pl,ok,1264.02 PLN
 43181,mediamarkt-pl,ok,428.76 PLN
 43185,mediamarkt-pl,ok,281.36 PLN
 43189,mediamarkt-pl,ok,79.99 PLN
@@ -776,7 +776,7 @@ set_num,shop,status,detail
 43198,mediamarkt-pl,ok,17.99 PLN
 43199,mediamarkt-pl,ok,39.99 PLN
 43204,mediamarkt-pl,ok,137.99 PLN
-43206,mediamarkt-pl,ok,454.66 PLN
+43206,mediamarkt-pl,ok,453.32 PLN
 43207,mediamarkt-pl,ok,399.0 PLN
 43208,mediamarkt-pl,ok,69.99 PLN
 43209,mediamarkt-pl,ok,59.99 PLN
@@ -786,25 +786,25 @@ set_num,shop,status,detail
 43216,mediamarkt-pl,ok,219.99 PLN
 43217,mediamarkt-pl,ok,305.92 PLN
 43219,mediamarkt-pl,ok,49.99 PLN
-43220,mediamarkt-pl,ok,73.79 PLN
+43220,mediamarkt-pl,ok,73.59 PLN
 43221,mediamarkt-pl,ok,234.99 PLN
 43223,mediamarkt-pl,ok,138.87 PLN
 43224,mediamarkt-pl,ok,418.99 PLN
-43225,mediamarkt-pl,ok,1267.75 PLN
-43227,mediamarkt-pl,ok,1169.2 PLN
+43225,mediamarkt-pl,ok,1264.02 PLN
+43227,mediamarkt-pl,ok,1165.76 PLN
 43229,mediamarkt-pl,ok,271.53 PLN
-43231,mediamarkt-pl,ok,296.97 PLN
-43232,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Peter Pan &amp; Wendy&#x27;s Flight over London Wielobarwny | sprawd', 1285932 chars)"
+43231,mediamarkt-pl,ok,296.1 PLN
+43232,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Peter Pan &amp; Wendy&#x27;s Flight over London Wielobarwny | sprawd', 1285923 chars)"
 43234,mediamarkt-pl,ok,48.99 PLN
-43239,mediamarkt-pl,ok,149.13 PLN
+43239,mediamarkt-pl,ok,148.7 PLN
 43242,mediamarkt-pl,ok,1755.36 PLN
 43247,mediamarkt-pl,ok,674.42 PLN
-43248,mediamarkt-pl,ok,208.27 PLN
+43248,mediamarkt-pl,ok,207.66 PLN
 43249,mediamarkt-pl,ok,234.99 PLN
 43257,mediamarkt-pl,ok,247.99 PLN
-43258,mediamarkt-pl,ok,424.99 PLN
+43258,mediamarkt-pl,ok,422.99 PLN
 43260,mediamarkt-pl,ok,78.49 PLN
-43264,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Disney 43264 | Toy Story - Okolicznościowy pociąg i Pan Sterowany Wi', 1308962 chars)"
+43264,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Disney 43264 | Toy Story - Okolicznościowy pociąg i Pan Sterowany Wi', 1308953 chars)"
 43268,mediamarkt-pl,ok,322.99 PLN
 43269,mediamarkt-pl,ok,523.0 PLN
 43270,mediamarkt-pl,ok,217.0 PLN
@@ -835,7 +835,7 @@ set_num,shop,status,detail
 60241,mediamarkt-pl,ok,39.99 PLN
 60245,mediamarkt-pl,ok,167.99 PLN
 60247,mediamarkt-pl,ok,39.99 PLN
-60248,mediamarkt-pl,ok,158.99 PLN
+60248,mediamarkt-pl,ok,158.52 PLN
 60253,mediamarkt-pl,ok,67.99 PLN
 60255,mediamarkt-pl,ok,34.99 PLN
 60256,mediamarkt-pl,ok,99.99 PLN
@@ -844,20 +844,20 @@ set_num,shop,status,detail
 60261,mediamarkt-pl,ok,197.99 PLN
 60263,mediamarkt-pl,ok,39.99 PLN
 60265,mediamarkt-pl,ok,239.99 PLN
-60271,mediamarkt-pl,ok,922.8 PLN
+60271,mediamarkt-pl,ok,920.09 PLN
 60275,mediamarkt-pl,ok,45.99 PLN
 60281,mediamarkt-pl,ok,107.99 PLN
 60282,mediamarkt-pl,ok,229.99 PLN
 60283,mediamarkt-pl,ok,64.99 PLN
 60287,mediamarkt-pl,ok,79.99 PLN
 60293,mediamarkt-pl,ok,183.09 PLN
-60294,mediamarkt-pl,ok,331.46 PLN
+60294,mediamarkt-pl,ok,330.49 PLN
 60296,mediamarkt-pl,ok,29.99 PLN
 60297,mediamarkt-pl,ok,29.99 PLN
 60299,mediamarkt-pl,ok,158.52 PLN
 60300,mediamarkt-pl,ok,45.99 PLN
 60301,mediamarkt-pl,ok,207.0 PLN
-60304,mediamarkt-pl,ok,78.79 PLN
+60304,mediamarkt-pl,ok,78.49 PLN
 60309,mediamarkt-pl,ok,29.99 PLN
 60310,mediamarkt-pl,ok,29.99 PLN
 60311,mediamarkt-pl,ok,29.99 PLN
@@ -878,11 +878,11 @@ set_num,shop,status,detail
 60331,mediamarkt-pl,ok,24.99 PLN
 60332,mediamarkt-pl,ok,9.99 PLN
 60333,mediamarkt-pl,ok,39.26 PLN
-60336,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO City Freight Train Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1297749 chars)"
+60336,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO City Freight Train Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1297740 chars)"
 60337,mediamarkt-pl,ok,591.99 PLN
 60338,mediamarkt-pl,ok,207.66 PLN
-60339,mediamarkt-pl,ok,528.58 PLN
-60340,mediamarkt-pl,ok,158.99 PLN
+60339,mediamarkt-pl,ok,527.03 PLN
+60340,mediamarkt-pl,ok,158.52 PLN
 60341,mediamarkt-pl,ok,98.22 PLN
 60342,mediamarkt-pl,ok,98.22 PLN
 60343,mediamarkt-pl,ok,107.99 PLN
@@ -891,13 +891,13 @@ set_num,shop,status,detail
 60349,mediamarkt-pl,ok,197.99 PLN
 60350,mediamarkt-pl,ok,399.0 PLN
 60352,mediamarkt-pl,ok,107.99 PLN
-60353,mediamarkt-pl,ok,183.63 PLN
+60353,mediamarkt-pl,ok,183.09 PLN
 60354,mediamarkt-pl,ok,91.99 PLN
-60355,mediamarkt-pl,ok,183.63 PLN
+60355,mediamarkt-pl,ok,183.09 PLN
 60356,mediamarkt-pl,ok,14.99 PLN
 60357,mediamarkt-pl,ok,229.99 PLN
 60358,mediamarkt-pl,ok,12.99 PLN
-60359,mediamarkt-pl,ok,98.51 PLN
+60359,mediamarkt-pl,ok,98.22 PLN
 60360,mediamarkt-pl,ok,114.99 PLN
 60361,mediamarkt-pl,ok,345.23 PLN
 60363,mediamarkt-pl,ok,79.99 PLN
@@ -927,20 +927,20 @@ set_num,shop,status,detail
 60411,mediamarkt-pl,ok,34.99 PLN
 60413,mediamarkt-pl,ok,187.99 PLN
 60414,mediamarkt-pl,ok,504.99 PLN
-60415,mediamarkt-pl,ok,49.99 PLN
-60434,mediamarkt-pl,ok,725.69 PLN
+60415,mediamarkt-pl,ok,80.0 PLN
+60434,mediamarkt-pl,ok,723.56 PLN
 60436,mediamarkt-pl,ok,109.99 PLN
 60441,mediamarkt-pl,ok,232.22 PLN
 60442,mediamarkt-pl,ok,34.97 PLN
 60443,mediamarkt-pl,ok,110.99 PLN
 60444,mediamarkt-pl,ok,428.76 PLN
 60445,mediamarkt-pl,ok,350.99 PLN
-60446,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO City 60446 | Modułowy galaktyczny statek kosmiczny Wielobarwny - spr', 1304677 chars)"
+60446,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO City 60446 | Modułowy galaktyczny statek kosmiczny Wielobarwny - spr', 1304668 chars)"
 60451,mediamarkt-pl,ok,80.0 PLN
 60452,mediamarkt-pl,ok,98.22 PLN
 60455,mediamarkt-pl,ok,26.97 PLN
 60456,mediamarkt-pl,ok,81.99 PLN
-60463,mediamarkt-pl,ok,98.51 PLN
+60463,mediamarkt-pl,ok,98.22 PLN
 60464,mediamarkt-pl,ok,69.99 PLN
 60469,mediamarkt-pl,ok,314.0 PLN
 60470,mediamarkt-pl,ok,746.0 PLN
@@ -952,16 +952,16 @@ set_num,shop,status,detail
 60483,mediamarkt-pl,ok,42.49 PLN
 60484,mediamarkt-pl,ok,42.29 PLN
 60485,mediamarkt-pl,ok,42.49 PLN
-60486,mediamarkt-pl,ok,44.29 PLN
+60486,mediamarkt-pl,ok,44.09 PLN
 60487,mediamarkt-pl,ok,65.0 PLN
 60488,mediamarkt-pl,ok,81.0 PLN
 60489,mediamarkt-pl,ok,110.99 PLN
-60490,mediamarkt-pl,ok,158.99 PLN
+60490,mediamarkt-pl,ok,158.52 PLN
 60491,mediamarkt-pl,ok,98.19 PLN
 60492,mediamarkt-pl,ok,124.99 PLN
 60493,mediamarkt-pl,ok,192.99 PLN
 60494,mediamarkt-pl,ok,449.99 PLN
-60495,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 60495 | City, Śmieciarka do recyklingu, 434 szt., 7 lat - sprawdź ce', 1301352 chars)"
+60495,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 60495 | City, Śmieciarka do recyklingu, 434 szt., 7 lat - sprawdź ce', 1301345 chars)"
 60496,mediamarkt-pl,ok,208.99 PLN
 60497,mediamarkt-pl,ok,198.99 PLN
 60498,mediamarkt-pl,ok,82.69 PLN
@@ -972,10 +972,10 @@ set_num,shop,status,detail
 60504,mediamarkt-pl,ok,349.99 PLN
 60505,mediamarkt-pl,ok,209.99 PLN
 60506,mediamarkt-pl,ok,251.99 PLN
-60508,mediamarkt-pl,ok,872.99 PLN
+60508,mediamarkt-pl,ok,869.99 PLN
 60511,mediamarkt-pl,ok,317.99 PLN
 70428,mediamarkt-pl,ok,68.74 PLN
-70430,mediamarkt-pl,ok,139.28 PLN
+70430,mediamarkt-pl,ok,138.87 PLN
 70689,mediamarkt-pl,ok,45.99 PLN
 70690,mediamarkt-pl,ok,45.99 PLN
 71029,mediamarkt-pl,ok,14.99 PLN
@@ -986,21 +986,21 @@ set_num,shop,status,detail
 71051,mediamarkt-pl,ok,17.52 PLN
 71360,mediamarkt-pl,ok,257.0 PLN
 71362,mediamarkt-pl,ok,330.49 PLN
-71365,mediamarkt-pl,ok,183.63 PLN
+71365,mediamarkt-pl,ok,183.09 PLN
 71366,mediamarkt-pl,ok,217.47 PLN
 71368,mediamarkt-pl,ok,305.92 PLN
 71369,mediamarkt-pl,ok,772.69 PLN
 71372,mediamarkt-pl,ok,39.99 PLN
-71374,mediamarkt-pl,ok,2253.32 PLN
-71376,mediamarkt-pl,ok,232.91 PLN
+71374,mediamarkt-pl,ok,2246.69 PLN
+71376,mediamarkt-pl,ok,232.22 PLN
 71377,mediamarkt-pl,ok,355.06 PLN
 71382,mediamarkt-pl,ok,183.09 PLN
-71386,mediamarkt-pl,ok,49.23 PLN
+71386,mediamarkt-pl,ok,49.09 PLN
 71387,mediamarkt-pl,ok,330.49 PLN
-71388,mediamarkt-pl,ok,158.99 PLN
-71390,mediamarkt-pl,ok,277.26 PLN
+71388,mediamarkt-pl,ok,158.52 PLN
+71390,mediamarkt-pl,ok,276.44 PLN
 71393,mediamarkt-pl,ok,45.99 PLN
-71394,mediamarkt-pl,ok,49.23 PLN
+71394,mediamarkt-pl,ok,49.09 PLN
 71396,mediamarkt-pl,ok,45.99 PLN
 71397,mediamarkt-pl,ok,99.99 PLN
 71398,mediamarkt-pl,ok,137.99 PLN
@@ -1019,11 +1019,11 @@ set_num,shop,status,detail
 71416,mediamarkt-pl,ok,59.99 PLN
 71417,mediamarkt-pl,ok,299.99 PLN
 71418,mediamarkt-pl,ok,330.49 PLN
-71421,mediamarkt-pl,ok,168.85 PLN
+71421,mediamarkt-pl,ok,168.35 PLN
 71422,mediamarkt-pl,ok,169.99 PLN
-71426,mediamarkt-pl,ok,356.1 PLN
+71426,mediamarkt-pl,ok,355.06 PLN
 71433,mediamarkt-pl,ok,73.66 PLN
-71453,mediamarkt-pl,ok,139.28 PLN
+71453,mediamarkt-pl,ok,138.87 PLN
 71454,mediamarkt-pl,ok,74.99 PLN
 71455,mediamarkt-pl,ok,117.99 PLN
 71456,mediamarkt-pl,error,HTTP Error 410: Gone
@@ -1040,11 +1040,11 @@ set_num,shop,status,detail
 71700,mediamarkt-pl,ok,45.99 PLN
 71730,mediamarkt-pl,ok,49.09 PLN
 71740,mediamarkt-pl,ok,89.99 PLN
-71741,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO NINJAGO 71741 Ogrody miasta Wielobarwny | sprawdź cenę i opinie w Me', 1303373 chars)"
+71741,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO NINJAGO 71741 Ogrody miasta Wielobarwny | sprawdź cenę i opinie w Me', 1303364 chars)"
 71749,mediamarkt-pl,ok,177.99 PLN
 71754,mediamarkt-pl,ok,299.0 PLN
 71757,mediamarkt-pl,ok,39.99 PLN
-71759,mediamarkt-pl,ok,257.55 PLN
+71759,mediamarkt-pl,ok,256.79 PLN
 71760,mediamarkt-pl,ok,79.99 PLN
 71761,mediamarkt-pl,ok,43.99 PLN
 71762,mediamarkt-pl,ok,109.99 PLN
@@ -1057,7 +1057,7 @@ set_num,shop,status,detail
 71780,mediamarkt-pl,ok,63.99 PLN
 71781,mediamarkt-pl,ok,61.99 PLN
 71782,mediamarkt-pl,ok,107.99 PLN
-71783,mediamarkt-pl,ok,257.55 PLN
+71783,mediamarkt-pl,ok,256.79 PLN
 71784,mediamarkt-pl,ok,39.99 PLN
 71785,mediamarkt-pl,ok,99.99 PLN
 71786,mediamarkt-pl,ok,399.0 PLN
@@ -1069,19 +1069,19 @@ set_num,shop,status,detail
 71793,mediamarkt-pl,ok,296.1 PLN
 71794,mediamarkt-pl,ok,453.32 PLN
 71796,mediamarkt-pl,ok,359.99 PLN
-71798,mediamarkt-pl,ok,242.76 PLN
-71799,mediamarkt-pl,ok,2492.36 PLN
+71798,mediamarkt-pl,ok,242.05 PLN
+71799,mediamarkt-pl,ok,2492.38 PLN
 71804,mediamarkt-pl,ok,73.66 PLN
 71805,mediamarkt-pl,ok,49.09 PLN
 71813,mediamarkt-pl,ok,723.56 PLN
 71816,mediamarkt-pl,ok,49.09 PLN
-71819,mediamarkt-pl,ok,725.69 PLN
+71819,mediamarkt-pl,ok,723.56 PLN
 71826,mediamarkt-pl,ok,69.99 PLN
 71828,mediamarkt-pl,ok,89.99 PLN
 71831,mediamarkt-pl,ok,211.99 PLN
-71833,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Ninjago 71833 | Ras i burzowy superodrzutowiec Arina Wielobarwny - s', 1306748 chars)"
+71833,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Ninjago 71833 | Ras i burzowy superodrzutowiec Arina Wielobarwny - s', 1306739 chars)"
 71834,mediamarkt-pl,ok,454.99 PLN
-71844,mediamarkt-pl,ok,478.99 PLN
+71844,mediamarkt-pl,ok,476.99 PLN
 71846,mediamarkt-pl,ok,572.99 PLN
 71847,mediamarkt-pl,ok,703.99 PLN
 71849,mediamarkt-pl,ok,29.99 PLN
@@ -1108,7 +1108,7 @@ set_num,shop,status,detail
 72036,mediamarkt-pl,ok,355.99 PLN
 72037,mediamarkt-pl,ok,539.0 PLN
 72043,mediamarkt-pl,ok,330.78 PLN
-72050,mediamarkt-pl,ok,788.99 PLN
+72050,mediamarkt-pl,ok,786.99 PLN
 72150,mediamarkt-pl,ok,255.99 PLN
 72151,mediamarkt-pl,ok,197.99 PLN
 72152,mediamarkt-pl,ok,499.0 PLN
@@ -1120,20 +1120,20 @@ set_num,shop,status,detail
 75265,mediamarkt-pl,ok,84.99 PLN
 75277,mediamarkt-pl,ok,279.99 PLN
 75286,mediamarkt-pl,ok,279.99 PLN
-75288,mediamarkt-pl,ok,1514.14 PLN
+75288,mediamarkt-pl,ok,1509.69 PLN
 75290,mediamarkt-pl,ok,2394.09 PLN
 75295,mediamarkt-pl,ok,45.99 PLN
 75300,mediamarkt-pl,ok,177.99 PLN
 75301,mediamarkt-pl,ok,209.0 PLN
-75309,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Star Wars Kanonierka Republiki 75309 Wielobarwny | sprawdź cenę i op', 1302791 chars)"
+75309,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Star Wars Kanonierka Republiki 75309 Wielobarwny | sprawdź cenę i op', 1302782 chars)"
 75312,mediamarkt-pl,ok,209.99 PLN
 75317,mediamarkt-pl,ok,71.99 PLN
 75320,mediamarkt-pl,ok,89.99 PLN
 75322,mediamarkt-pl,ok,239.99 PLN
-75323,mediamarkt-pl,ok,873.53 PLN
+75323,mediamarkt-pl,ok,870.96 PLN
 75324,mediamarkt-pl,ok,137.99 PLN
 75325,mediamarkt-pl,ok,355.06 PLN
-75327,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 75327 Star Wars Hełm Luke’a Skywalkera — Czerwony Pięć | sprawdź cen', 1295514 chars)"
+75327,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 75327 Star Wars Hełm Luke’a Skywalkera — Czerwony Pięć | sprawdź cen', 1295504 chars)"
 75328,mediamarkt-pl,ok,312.99 PLN
 75329,mediamarkt-pl,ok,209.99 PLN
 75330,mediamarkt-pl,ok,369.99 PLN
@@ -1141,16 +1141,16 @@ set_num,shop,status,detail
 75333,mediamarkt-pl,ok,107.99 PLN
 75334,mediamarkt-pl,ok,209.0 PLN
 75336,mediamarkt-pl,ok,419.0 PLN
-75337,mediamarkt-pl,ok,824.25 PLN
+75337,mediamarkt-pl,ok,821.82 PLN
 75340,mediamarkt-pl,ok,157.99 PLN
 75342,mediamarkt-pl,ok,379.62 PLN
-75343,mediamarkt-pl,ok,774.97 PLN
+75343,mediamarkt-pl,ok,772.69 PLN
 75344,mediamarkt-pl,ok,39.99 PLN
 75345,mediamarkt-pl,ok,98.22 PLN
 75346,mediamarkt-pl,ok,59.99 PLN
-75347,mediamarkt-pl,ok,356.1 PLN
-75348,mediamarkt-pl,ok,528.58 PLN
-75349,mediamarkt-pl,ok,379.62 PLN
+75347,mediamarkt-pl,ok,355.06 PLN
+75348,mediamarkt-pl,ok,527.02 PLN
+75349,mediamarkt-pl,ok,379.63 PLN
 75350,mediamarkt-pl,ok,239.99 PLN
 75351,mediamarkt-pl,ok,428.76 PLN
 75353,mediamarkt-pl,ok,349.99 PLN
@@ -1159,7 +1159,7 @@ set_num,shop,status,detail
 75359,mediamarkt-pl,ok,138.87 PLN
 75360,mediamarkt-pl,ok,127.99 PLN
 75363,mediamarkt-pl,ok,74.99 PLN
-75364,mediamarkt-pl,ok,553.22 PLN
+75364,mediamarkt-pl,ok,551.59 PLN
 75366,mediamarkt-pl,ok,222.4 PLN
 75368,mediamarkt-pl,ok,69.99 PLN
 75369,mediamarkt-pl,ok,47.99 PLN
@@ -1168,14 +1168,14 @@ set_num,shop,status,detail
 75372,mediamarkt-pl,ok,114.0 PLN
 75374,mediamarkt-pl,ok,429.99 PLN
 75375,mediamarkt-pl,ok,402.99 PLN
-75376,mediamarkt-pl,ok,430.02 PLN
+75376,mediamarkt-pl,ok,428.76 PLN
 75378,mediamarkt-pl,ok,183.09 PLN
-75379,mediamarkt-pl,ok,425.09 PLN
-75380,mediamarkt-pl,ok,430.02 PLN
+75379,mediamarkt-pl,ok,423.84 PLN
+75380,mediamarkt-pl,ok,428.76 PLN
 75381,mediamarkt-pl,ok,355.06 PLN
 75382,mediamarkt-pl,ok,1086.0 PLN
-75383,mediamarkt-pl,ok,430.02 PLN
-75385,mediamarkt-pl,ok,380.74 PLN
+75383,mediamarkt-pl,ok,428.76 PLN
+75385,mediamarkt-pl,ok,379.62 PLN
 75397,mediamarkt-pl,ok,2472.0 PLN
 75398,mediamarkt-pl,ok,429.99 PLN
 75399,mediamarkt-pl,ok,310.99 PLN
@@ -1183,7 +1183,7 @@ set_num,shop,status,detail
 75403,mediamarkt-pl,ok,362.99 PLN
 75405,mediamarkt-pl,ok,175.97 PLN
 75407,mediamarkt-pl,ok,219.99 PLN
-75408,mediamarkt-pl,ok,350.99 PLN
+75408,mediamarkt-pl,ok,349.99 PLN
 75410,mediamarkt-pl,ok,109.99 PLN
 75411,mediamarkt-pl,ok,40.99 PLN
 75413,mediamarkt-pl,ok,726.99 PLN
@@ -1192,8 +1192,8 @@ set_num,shop,status,detail
 75417,mediamarkt-pl,ok,755.99 PLN
 75421,mediamarkt-pl,ok,428.76 PLN
 75431,mediamarkt-pl,ok,151.99 PLN
-75432,mediamarkt-pl,ok,291.99 PLN
-75433,mediamarkt-pl,ok,310.99 PLN
+75432,mediamarkt-pl,ok,290.99 PLN
+75433,mediamarkt-pl,ok,309.99 PLN
 75434,mediamarkt-pl,ok,323.0 PLN
 75435,mediamarkt-pl,ok,669.99 PLN
 75436,mediamarkt-pl,ok,43.09 PLN
@@ -1204,7 +1204,7 @@ set_num,shop,status,detail
 75441,mediamarkt-pl,ok,232.97 PLN
 75443,mediamarkt-pl,ok,54.99 PLN
 75444,mediamarkt-pl,ok,167.99 PLN
-75445,mediamarkt-pl,ok,189.99 PLN
+75445,mediamarkt-pl,ok,268.99 PLN
 75446,mediamarkt-pl,ok,455.0 PLN
 75447,mediamarkt-pl,ok,519.0 PLN
 75448,mediamarkt-pl,ok,65.0 PLN
@@ -1221,29 +1221,29 @@ set_num,shop,status,detail
 75576,mediamarkt-pl,ok,117.99 PLN
 75578,mediamarkt-pl,ok,299.0 PLN
 75579,mediamarkt-pl,ok,157.99 PLN
-75583,mediamarkt-pl,ok,528.58 PLN
-75640,mediamarkt-pl,ok,1252.97 PLN
+75583,mediamarkt-pl,ok,527.02 PLN
+75640,mediamarkt-pl,ok,1249.28 PLN
 75641,mediamarkt-pl,ok,113.99 PLN
 75642,mediamarkt-pl,ok,214.99 PLN
 75643,mediamarkt-pl,ok,312.99 PLN
 75644,mediamarkt-pl,ok,290.99 PLN
 75645,mediamarkt-pl,ok,452.99 PLN
-75646,mediamarkt-pl,ok,749.99 PLN
+75646,mediamarkt-pl,ok,747.99 PLN
 75681,mediamarkt-pl,ok,105.99 PLN
 75682,mediamarkt-pl,ok,189.0 PLN
 75683,mediamarkt-pl,ok,245.0 PLN
 75684,mediamarkt-pl,ok,360.99 PLN
 75967,mediamarkt-pl,ok,281.36 PLN
 75968,mediamarkt-pl,ok,329.0 PLN
-75978,mediamarkt-pl,ok,3238.88 PLN
+75978,mediamarkt-pl,ok,3229.36 PLN
 76143,mediamarkt-pl,ok,330.49 PLN
 76154,mediamarkt-pl,ok,74.99 PLN
 76155,mediamarkt-pl,ok,329.99 PLN
 76156,mediamarkt-pl,ok,281.36 PLN
-76157,mediamarkt-pl,ok,232.91 PLN
+76157,mediamarkt-pl,ok,232.22 PLN
 76160,mediamarkt-pl,ok,339.99 PLN
-76161,mediamarkt-pl,ok,1514.14 PLN
-76176,mediamarkt-pl,ok,208.27 PLN
+76161,mediamarkt-pl,ok,1509.7 PLN
+76176,mediamarkt-pl,ok,207.66 PLN
 76177,mediamarkt-pl,ok,256.79 PLN
 76181,mediamarkt-pl,ok,59.99 PLN
 76183,mediamarkt-pl,ok,329.99 PLN
@@ -1261,7 +1261,7 @@ set_num,shop,status,detail
 76211,mediamarkt-pl,ok,239.99 PLN
 76212,mediamarkt-pl,ok,49.09 PLN
 76213,mediamarkt-pl,ok,158.99 PLN
-76214,mediamarkt-pl,ok,528.58 PLN
+76214,mediamarkt-pl,ok,527.02 PLN
 76216,mediamarkt-pl,ok,157.99 PLN
 76217,mediamarkt-pl,ok,209.0 PLN
 76218,mediamarkt-pl,ok,1049.0 PLN
@@ -1269,16 +1269,16 @@ set_num,shop,status,detail
 76226,mediamarkt-pl,ok,107.99 PLN
 76230,mediamarkt-pl,ok,92.99 PLN
 76231,mediamarkt-pl,ok,207.66 PLN
-76232,mediamarkt-pl,ok,503.94 PLN
-76240,mediamarkt-pl,ok,1908.37 PLN
+76232,mediamarkt-pl,ok,502.46 PLN
+76240,mediamarkt-pl,ok,1902.76 PLN
 76241,mediamarkt-pl,ok,59.99 PLN
 76242,mediamarkt-pl,ok,59.99 PLN
 76243,mediamarkt-pl,ok,45.99 PLN
 76244,mediamarkt-pl,ok,120.0 PLN
-76245,mediamarkt-pl,ok,208.27 PLN
+76245,mediamarkt-pl,ok,207.66 PLN
 76247,mediamarkt-pl,ok,199.99 PLN
 76248,mediamarkt-pl,ok,419.99 PLN
-76249,mediamarkt-pl,ok,379.62 PLN
+76249,mediamarkt-pl,ok,379.63 PLN
 76253,mediamarkt-pl,ok,34.99 PLN
 76254,mediamarkt-pl,ok,149.99 PLN
 76255,mediamarkt-pl,ok,479.99 PLN
@@ -1288,7 +1288,7 @@ set_num,shop,status,detail
 76263,mediamarkt-pl,ok,98.22 PLN
 76264,mediamarkt-pl,ok,49.99 PLN
 76265,mediamarkt-pl,ok,127.99 PLN
-76267,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Avengers Advent Calendar Wielobarwny | sprawdź cenę i opinie w Media', 1309433 chars)"
+76267,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Avengers Advent Calendar Wielobarwny | sprawdź cenę i opinie w Media', 1309424 chars)"
 76277,mediamarkt-pl,error,HTTP Error 410: Gone
 76284,mediamarkt-pl,ok,181.99 PLN
 76293,mediamarkt-pl,ok,139.99 PLN
@@ -1299,11 +1299,11 @@ set_num,shop,status,detail
 76319,mediamarkt-pl,ok,158.99 PLN
 76320,mediamarkt-pl,ok,64.97 PLN
 76321,mediamarkt-pl,ok,281.36 PLN
-76324,mediamarkt-pl,ok,772.69 PLN
+76324,mediamarkt-pl,ok,772.7 PLN
 76327,mediamarkt-pl,ok,233.99 PLN
 76330,mediamarkt-pl,ok,289.99 PLN
 76331,mediamarkt-pl,ok,135.99 PLN
-76332,mediamarkt-pl,ok,163.92 PLN
+76332,mediamarkt-pl,ok,163.44 PLN
 76334,mediamarkt-pl,ok,143.78 PLN
 76335,mediamarkt-pl,ok,44.69 PLN
 76336,mediamarkt-pl,ok,86.79 PLN
@@ -1318,7 +1318,7 @@ set_num,shop,status,detail
 76345,mediamarkt-pl,ok,233.99 PLN
 76346,mediamarkt-pl,ok,352.99 PLN
 76347,mediamarkt-pl,ok,260.99 PLN
-76348,mediamarkt-pl,ok,454.66 PLN
+76348,mediamarkt-pl,ok,453.32 PLN
 76349,mediamarkt-pl,ok,224.99 PLN
 76350,mediamarkt-pl,ok,412.99 PLN
 76354,mediamarkt-pl,ok,1391.99 PLN
@@ -1327,17 +1327,17 @@ set_num,shop,status,detail
 76387,mediamarkt-pl,ok,157.99 PLN
 76388,mediamarkt-pl,ok,369.0 PLN
 76389,mediamarkt-pl,ok,569.0 PLN
-76391,mediamarkt-pl,ok,2253.32 PLN
+76391,mediamarkt-pl,ok,2246.69 PLN
 76395,mediamarkt-pl,ok,59.99 PLN
 76398,mediamarkt-pl,ok,209.0 PLN
-76399,mediamarkt-pl,ok,356.1 PLN
+76399,mediamarkt-pl,ok,355.06 PLN
 76400,mediamarkt-pl,ok,74.99 PLN
 76401,mediamarkt-pl,ok,209.99 PLN
 76402,mediamarkt-pl,ok,369.0 PLN
 76403,mediamarkt-pl,ok,399.99 PLN
 76404,mediamarkt-pl,ok,207.66 PLN
-76405,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Harry Potter 76405 Ekspres do Hogwartu (S) Wielobarwny | sprawdź cen', 1301976 chars)"
-76407,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Harry Potter The Shrieking Shack &amp; Whomping Willow Wielobarwny |', 1301461 chars)"
+76405,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Harry Potter 76405 Ekspres do Hogwartu (S) Wielobarwny | sprawdź cen', 1301967 chars)"
+76407,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Harry Potter The Shrieking Shack &amp; Whomping Willow Wielobarwny |', 1301452 chars)"
 76409,mediamarkt-pl,ok,129.99 PLN
 76410,mediamarkt-pl,ok,129.99 PLN
 76411,mediamarkt-pl,ok,59.99 PLN
@@ -1350,12 +1350,12 @@ set_num,shop,status,detail
 76425,mediamarkt-pl,ok,129.99 PLN
 76433,mediamarkt-pl,ok,336.99 PLN
 76438,mediamarkt-pl,ok,139.99 PLN
-76440,mediamarkt-pl,ok,1021.36 PLN
+76440,mediamarkt-pl,ok,1018.36 PLN
 76442,mediamarkt-pl,ok,54.99 PLN
 76443,mediamarkt-pl,ok,228.99 PLN
 76444,mediamarkt-pl,ok,756.0 PLN
 76445,mediamarkt-pl,ok,149.99 PLN
-76449,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Harry Potter 76449 | Potworna księga potworów z zębami Wielobarwny -', 1303668 chars)"
+76449,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Harry Potter 76449 | Potworna księga potworów z zębami Wielobarwny -', 1303659 chars)"
 76454,mediamarkt-pl,ok,986.99 PLN
 76459,mediamarkt-pl,ok,54.99 PLN
 76461,mediamarkt-pl,ok,82.99 PLN
@@ -1380,8 +1380,8 @@ set_num,shop,status,detail
 76904,mediamarkt-pl,ok,239.99 PLN
 76906,mediamarkt-pl,ok,110.0 PLN
 76907,mediamarkt-pl,ok,89.99 PLN
-76909,mediamarkt-pl,ok,380.74 PLN
-76910,mediamarkt-pl,ok,380.74 PLN
+76909,mediamarkt-pl,ok,379.62 PLN
+76910,mediamarkt-pl,ok,379.62 PLN
 76911,mediamarkt-pl,ok,65.99 PLN
 76912,mediamarkt-pl,ok,79.99 PLN
 76914,mediamarkt-pl,ok,109.99 PLN
@@ -1393,7 +1393,7 @@ set_num,shop,status,detail
 76921,mediamarkt-pl,ok,168.35 PLN
 76922,mediamarkt-pl,ok,281.36 PLN
 76924,mediamarkt-pl,ok,183.99 PLN
-76925,mediamarkt-pl,ok,331.46 PLN
+76925,mediamarkt-pl,ok,330.49 PLN
 76935,mediamarkt-pl,ok,167.99 PLN
 76939,mediamarkt-pl,ok,256.79 PLN
 76941,mediamarkt-pl,ok,239.99 PLN
@@ -1408,31 +1408,31 @@ set_num,shop,status,detail
 76959,mediamarkt-pl,ok,167.99 PLN
 76963,mediamarkt-pl,ok,127.99 PLN
 76964,mediamarkt-pl,ok,137.99 PLN
-76967,mediamarkt-pl,ok,158.99 PLN
+76967,mediamarkt-pl,ok,158.52 PLN
 76969,mediamarkt-pl,ok,135.3 PLN
 76970,mediamarkt-pl,ok,118.99 PLN
 76972,mediamarkt-pl,ok,207.66 PLN
 76973,mediamarkt-pl,ok,527.02 PLN
 76975,mediamarkt-pl,ok,232.22 PLN
-76976,mediamarkt-pl,ok,645.99 PLN
+76976,mediamarkt-pl,ok,643.99 PLN
 76989,mediamarkt-pl,ok,369.0 PLN
-76992,mediamarkt-pl,ok,247.69 PLN
+76992,mediamarkt-pl,ok,246.96 PLN
 76997,mediamarkt-pl,ok,380.91 PLN
 77000,mediamarkt-pl,ok,428.76 PLN
 77001,mediamarkt-pl,ok,90.69 PLN
-77002,mediamarkt-pl,ok,141.99 PLN
+77002,mediamarkt-pl,ok,133.99 PLN
 77005,mediamarkt-pl,ok,124.99 PLN
-77006,mediamarkt-pl,ok,380.74 PLN
+77006,mediamarkt-pl,ok,379.62 PLN
 77012,mediamarkt-pl,ok,175.0 PLN
 77013,mediamarkt-pl,ok,127.99 PLN
 77037,mediamarkt-pl,ok,189.99 PLN
-77046,mediamarkt-pl,ok,73.87 PLN
+77046,mediamarkt-pl,ok,73.66 PLN
 77047,mediamarkt-pl,ok,82.89 PLN
 77048,mediamarkt-pl,ok,113.99 PLN
 77049,mediamarkt-pl,ok,164.89 PLN
 77050,mediamarkt-pl,ok,293.99 PLN
 77051,mediamarkt-pl,ok,86.97 PLN
-77053,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Stargazing with Celeste Wielobarwny | sprawdź cenę i opinie w MediaM', 1314941 chars)"
+77053,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Stargazing with Celeste Wielobarwny | sprawdź cenę i opinie w MediaM', 1314933 chars)"
 77055,mediamarkt-pl,ok,148.99 PLN
 77056,mediamarkt-pl,ok,281.99 PLN
 77058,mediamarkt-pl,ok,73.49 PLN
@@ -1446,7 +1446,7 @@ set_num,shop,status,detail
 77080,mediamarkt-pl,ok,151.99 PLN
 77081,mediamarkt-pl,ok,358.99 PLN
 77082,mediamarkt-pl,ok,765.99 PLN
-77092,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Great Deku Tree 2-in-1 Wielobarwny | sprawdź cenę i opinie w MediaMa', 1297614 chars)"
+77092,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Great Deku Tree 2-in-1 Wielobarwny | sprawdź cenę i opinie w MediaMa', 1297605 chars)"
 77117,mediamarkt-pl,ok,49.09 PLN
 77118,mediamarkt-pl,ok,129.99 PLN
 77119,mediamarkt-pl,ok,115.0 PLN
@@ -1480,14 +1480,14 @@ set_num,shop,status,detail
 77982,mediamarkt-pl,ok,254.99 PLN
 77983,mediamarkt-pl,ok,357.0 PLN
 77985,mediamarkt-pl,ok,353.0 PLN
-80108,mediamarkt-pl,ok,479.3 PLN
-80109,mediamarkt-pl,ok,774.97 PLN
-80116,mediamarkt-pl,ok,577.86 PLN
+80108,mediamarkt-pl,ok,477.89 PLN
+80109,mediamarkt-pl,ok,772.69 PLN
+80116,mediamarkt-pl,ok,576.16 PLN
 80118,mediamarkt-pl,ok,428.76 PLN
-88012,mediamarkt-pl,ok,430.02 PLN
+88012,mediamarkt-pl,ok,428.76 PLN
 88015,mediamarkt-pl,ok,59.99 PLN
-910030,mediamarkt-pl,ok,774.97 PLN
-92177,mediamarkt-pl,ok,1021.36 PLN
+910030,mediamarkt-pl,ok,772.69 PLN
+92177,mediamarkt-pl,ok,1018.36 PLN
 10273,neonet-pl,ok,1447.9 PLN
 10280,neonet-pl,ok,192.9 PLN
 10281,neonet-pl,ok,163.9 PLN
@@ -2011,7 +2011,7 @@ set_num,shop,status,detail
 60483,neonet-pl,ok,45.9 PLN
 60484,neonet-pl,ok,45.9 PLN
 60485,neonet-pl,ok,45.9 PLN
-60486,neonet-pl,ok,21.99 PLN
+60486,neonet-pl,ok,45.9 PLN
 60487,neonet-pl,ok,59.9 PLN
 60488,neonet-pl,ok,73.9 PLN
 60489,neonet-pl,ok,99.9 PLN
@@ -2150,7 +2150,7 @@ set_num,shop,status,detail
 75400,neonet-pl,ok,59.9 PLN
 75402,neonet-pl,ok,239.9 PLN
 75403,neonet-pl,ok,339.9 PLN
-75404,neonet-pl,error,HTTP Error 503: Service Unavailable
+75404,neonet-pl,ok,169.9 PLN
 75407,neonet-pl,ok,231.9 PLN
 75408,neonet-pl,ok,270.9 PLN
 75410,neonet-pl,ok,106.9 PLN
@@ -2200,7 +2200,7 @@ set_num,shop,status,detail
 75646,neonet-pl,ok,579.9 PLN
 75681,neonet-pl,ok,64.99 PLN
 75682,neonet-pl,ok,186.9 PLN
-75684,neonet-pl,ok,249.0 PLN
+75684,neonet-pl,ok,343.9 PLN
 75685,neonet-pl,ok,509.9 PLN
 75687,neonet-pl,ok,92.9 PLN
 75688,neonet-pl,ok,99.0 PLN
@@ -2365,10 +2365,10 @@ set_num,shop,status,detail
 10302,planetaklockow-pl,ok,769.99 PLN
 10311,planetaklockow-pl,ok,209.99 PLN
 10313,planetaklockow-pl,ok,225.05 PLN
-10315,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+10315,planetaklockow-pl,ok,439.99 PLN
 10328,planetaklockow-pl,ok,227.84 PLN
 10329,planetaklockow-pl,ok,209.99 PLN
-10330,planetaklockow-pl,ok,329.99 PLN
+10330,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 10331,planetaklockow-pl,ok,209.99 PLN
 10337,planetaklockow-pl,ok,779.99 PLN
 10342,planetaklockow-pl,ok,241.99 PLN
@@ -2389,35 +2389,35 @@ set_num,shop,status,detail
 10369,planetaklockow-pl,ok,123.99 PLN
 10374,planetaklockow-pl,ok,244.99 PLN
 10412,planetaklockow-pl,ok,75.99 PLN
-10413,planetaklockow-pl,ok,35.14 PLN
+10413,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 10414,planetaklockow-pl,ok,119.99 PLN
 10415,planetaklockow-pl,ok,107.99 PLN
-10416,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+10416,planetaklockow-pl,ok,224.99 PLN
 10418,planetaklockow-pl,ok,132.99 PLN
 10419,planetaklockow-pl,ok,74.99 PLN
-10421,planetaklockow-pl,ok,146.69 PLN
+10421,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 10422,planetaklockow-pl,ok,269.99 PLN
 10423,planetaklockow-pl,ok,130.99 PLN
-10425,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+10425,planetaklockow-pl,ok,71.24 PLN
 10426,planetaklockow-pl,ok,151.99 PLN
 10427,planetaklockow-pl,ok,316.19 PLN
 10428,planetaklockow-pl,ok,548.69 PLN
-10432,planetaklockow-pl,ok,118.99 PLN
+10432,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 10433,planetaklockow-pl,ok,184.99 PLN
 10434,planetaklockow-pl,ok,294.99 PLN
-10435,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+10435,planetaklockow-pl,ok,334.39 PLN
 10440,planetaklockow-pl,ok,74.39 PLN
 10441,planetaklockow-pl,ok,117.99 PLN
 10442,planetaklockow-pl,ok,34.87 PLN
 10443,planetaklockow-pl,ok,117.99 PLN
-10444,planetaklockow-pl,ok,75.99 PLN
-10445,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+10444,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+10445,planetaklockow-pl,ok,175.74 PLN
 10446,planetaklockow-pl,ok,339.99 PLN
 10447,planetaklockow-pl,ok,69.74 PLN
 10448,planetaklockow-pl,ok,130.19 PLN
 10450,planetaklockow-pl,ok,169.99 PLN
 10451,planetaklockow-pl,ok,289.99 PLN
-10452,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+10452,planetaklockow-pl,ok,80.99 PLN
 10453,planetaklockow-pl,ok,205.19 PLN
 10456,planetaklockow-pl,ok,118.99 PLN
 10457,planetaklockow-pl,ok,80.99 PLN
@@ -2428,35 +2428,35 @@ set_num,shop,status,detail
 10463,planetaklockow-pl,ok,70.39 PLN
 10464,planetaklockow-pl,ok,199.99 PLN
 10465,planetaklockow-pl,ok,188.31 PLN
-10467,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+10467,planetaklockow-pl,ok,255.19 PLN
 10468,planetaklockow-pl,ok,79.99 PLN
 10469,planetaklockow-pl,ok,164.99 PLN
 10470,planetaklockow-pl,ok,319.99 PLN
 10471,planetaklockow-pl,ok,35.8 PLN
-10472,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+10472,planetaklockow-pl,ok,199.99 PLN
 10473,planetaklockow-pl,ok,106.94 PLN
 10474,planetaklockow-pl,ok,74.99 PLN
 10475,planetaklockow-pl,ok,90.24 PLN
-10476,planetaklockow-pl,ok,369.99 PLN
-10477,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+10476,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+10477,planetaklockow-pl,ok,38.49 PLN
 10478,planetaklockow-pl,ok,279.99 PLN
 10479,planetaklockow-pl,ok,74.99 PLN
 10480,planetaklockow-pl,ok,297.59 PLN
-10776,planetaklockow-pl,ok,219.99 PLN
+10776,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 10788,planetaklockow-pl,ok,306.89 PLN
-10913,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+10913,planetaklockow-pl,ok,106.94 PLN
 10914,planetaklockow-pl,ok,185.99 PLN
 10941,planetaklockow-pl,ok,143.99 PLN
 10954,planetaklockow-pl,ok,69.74 PLN
 10966,planetaklockow-pl,ok,161.99 PLN
-10967,planetaklockow-pl,ok,28.82 PLN
+10967,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 10969,planetaklockow-pl,ok,159.99 PLN
-10977,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+10977,planetaklockow-pl,ok,179.99 PLN
 10983,planetaklockow-pl,ok,107.99 PLN
 10989,planetaklockow-pl,ok,172.99 PLN
-11023,planetaklockow-pl,ok,36.99 PLN
+11023,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 11024,planetaklockow-pl,ok,57.99 PLN
-11025,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+11025,planetaklockow-pl,ok,36.99 PLN
 11026,planetaklockow-pl,ok,34.4 PLN
 11034,planetaklockow-pl,ok,139.99 PLN
 11036,planetaklockow-pl,ok,224.99 PLN
@@ -2465,10 +2465,10 @@ set_num,shop,status,detail
 11041,planetaklockow-pl,ok,132.99 PLN
 11045,planetaklockow-pl,ok,185.99 PLN
 11198,planetaklockow-pl,ok,80.99 PLN
-11199,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+11199,planetaklockow-pl,ok,159.99 PLN
 11200,planetaklockow-pl,ok,218.49 PLN
 11201,planetaklockow-pl,ok,71.6 PLN
-11202,planetaklockow-pl,ok,123.99 PLN
+11202,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 11203,planetaklockow-pl,ok,289.99 PLN
 11205,planetaklockow-pl,ok,214.99 PLN
 11206,planetaklockow-pl,ok,38.99 PLN
@@ -2479,90 +2479,90 @@ set_num,shop,status,detail
 11212,planetaklockow-pl,ok,53.93 PLN
 11215,planetaklockow-pl,ok,179.51 PLN
 11216,planetaklockow-pl,ok,53.93 PLN
-11217,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-11221,planetaklockow-pl,ok,97.99 PLN
+11217,planetaklockow-pl,ok,269.69 PLN
+11221,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 11372,planetaklockow-pl,ok,441.74 PLN
 11373,planetaklockow-pl,ok,288.29 PLN
 11374,planetaklockow-pl,ok,859.99 PLN
 11375,planetaklockow-pl,ok,344.09 PLN
-11376,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+11376,planetaklockow-pl,ok,492.79 PLN
 11378,planetaklockow-pl,ok,559.99 PLN
 11379,planetaklockow-pl,ok,549.99 PLN
 11380,planetaklockow-pl,ok,448.79 PLN
-11381,planetaklockow-pl,ok,548.69 PLN
+11381,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 11382,planetaklockow-pl,ok,549.99 PLN
 11383,planetaklockow-pl,ok,469.99 PLN
 11384,planetaklockow-pl,ok,614.99 PLN
 11385,planetaklockow-pl,ok,559.99 PLN
 11386,planetaklockow-pl,ok,899.99 PLN
-11387,planetaklockow-pl,ok,9999.99 PLN
+11387,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 11501,planetaklockow-pl,ok,218.54 PLN
 11502,planetaklockow-pl,ok,244.99 PLN
 11503,planetaklockow-pl,ok,259.99 PLN
 11504,planetaklockow-pl,ok,231.56 PLN
-11505,planetaklockow-pl,ok,297.59 PLN
+11505,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 11506,planetaklockow-pl,ok,69.74 PLN
-11507,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+11507,planetaklockow-pl,ok,167.39 PLN
 11508,planetaklockow-pl,ok,53.0 PLN
 11509,planetaklockow-pl,ok,114.99 PLN
-11510,planetaklockow-pl,ok,219.99 PLN
+11510,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 11511,planetaklockow-pl,ok,148.79 PLN
 11514,planetaklockow-pl,ok,53.0 PLN
 21060,planetaklockow-pl,ok,649.99 PLN
 21061,planetaklockow-pl,ok,999.99 PLN
-21062,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+21062,planetaklockow-pl,ok,699.99 PLN
 21063,planetaklockow-pl,ok,1149.99 PLN
 21064,planetaklockow-pl,ok,306.89 PLN
-21065,planetaklockow-pl,ok,3559.99 PLN
+21065,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 21066,planetaklockow-pl,ok,548.69 PLN
 21067,planetaklockow-pl,ok,1249.99 PLN
 21256,planetaklockow-pl,ok,253.79 PLN
-21260,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+21260,planetaklockow-pl,ok,110.66 PLN
 21266,planetaklockow-pl,ok,36.26 PLN
-21267,planetaklockow-pl,ok,57.94 PLN
+21267,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 21268,planetaklockow-pl,ok,71.6 PLN
 21269,planetaklockow-pl,ok,123.99 PLN
 21270,planetaklockow-pl,ok,199.94 PLN
 21272,planetaklockow-pl,ok,199.94 PLN
 21273,planetaklockow-pl,ok,274.34 PLN
-21274,planetaklockow-pl,ok,79.97 PLN
+21274,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 21275,planetaklockow-pl,ok,123.99 PLN
 21276,planetaklockow-pl,ok,169.99 PLN
 21277,planetaklockow-pl,ok,218.54 PLN
-21278,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-21279,planetaklockow-pl,ok,387.19 PLN
+21278,planetaklockow-pl,ok,339.99 PLN
+21279,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 21339,planetaklockow-pl,ok,479.99 PLN
 21345,planetaklockow-pl,ok,339.99 PLN
 21357,planetaklockow-pl,ok,294.99 PLN
 21362,planetaklockow-pl,ok,246.44 PLN
-21366,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-21367,planetaklockow-pl,ok,598.39 PLN
+21366,planetaklockow-pl,ok,417.99 PLN
+21367,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 21368,planetaklockow-pl,ok,302.24 PLN
 21370,planetaklockow-pl,ok,511.49 PLN
 21372,planetaklockow-pl,ok,474.29 PLN
 21582,planetaklockow-pl,ok,108.8 PLN
-21583,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-21584,planetaklockow-pl,ok,53.93 PLN
+21583,planetaklockow-pl,ok,36.26 PLN
+21584,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 21585,planetaklockow-pl,ok,71.6 PLN
 21586,planetaklockow-pl,ok,71.6 PLN
 21587,planetaklockow-pl,ok,108.8 PLN
-21588,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+21588,planetaklockow-pl,ok,172.04 PLN
 21589,planetaklockow-pl,ok,223.19 PLN
-21590,planetaklockow-pl,ok,233.19 PLN
+21590,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 21592,planetaklockow-pl,ok,91.13 PLN
 21593,planetaklockow-pl,ok,108.8 PLN
 21594,planetaklockow-pl,ok,172.04 PLN
-21595,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+21595,planetaklockow-pl,ok,223.19 PLN
 21596,planetaklockow-pl,ok,344.09 PLN
-21597,planetaklockow-pl,ok,376.64 PLN
+21597,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 30503,planetaklockow-pl,ok,23.24 PLN
 30560,planetaklockow-pl,ok,29.99 PLN
-30645,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+30645,planetaklockow-pl,ok,24.99 PLN
 30653,planetaklockow-pl,ok,23.24 PLN
 30660,planetaklockow-pl,ok,23.24 PLN
 30661,planetaklockow-pl,ok,24.99 PLN
 30670,planetaklockow-pl,ok,24.99 PLN
-30672,planetaklockow-pl,ok,23.24 PLN
+30672,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 30673,planetaklockow-pl,ok,23.24 PLN
 30675,planetaklockow-pl,ok,23.24 PLN
 30685,planetaklockow-pl,ok,23.24 PLN
@@ -2570,15 +2570,15 @@ set_num,shop,status,detail
 30687,planetaklockow-pl,ok,23.24 PLN
 30689,planetaklockow-pl,ok,23.24 PLN
 30690,planetaklockow-pl,ok,23.24 PLN
-30692,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+30692,planetaklockow-pl,ok,23.24 PLN
 30694,planetaklockow-pl,ok,23.24 PLN
 30695,planetaklockow-pl,ok,23.24 PLN
-30696,planetaklockow-pl,ok,23.24 PLN
+30696,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 30697,planetaklockow-pl,ok,23.24 PLN
 30698,planetaklockow-pl,ok,23.24 PLN
-30699,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+30699,planetaklockow-pl,ok,23.24 PLN
 30700,planetaklockow-pl,ok,23.24 PLN
-30701,planetaklockow-pl,ok,23.24 PLN
+30701,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 30702,planetaklockow-pl,ok,23.24 PLN
 30703,planetaklockow-pl,ok,23.24 PLN
 30704,planetaklockow-pl,ok,24.99 PLN
@@ -2587,64 +2587,64 @@ set_num,shop,status,detail
 30709,planetaklockow-pl,ok,24.99 PLN
 30710,planetaklockow-pl,ok,24.99 PLN
 30711,planetaklockow-pl,ok,23.24 PLN
-30712,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+30712,planetaklockow-pl,ok,15.99 PLN
 30713,planetaklockow-pl,ok,14.87 PLN
 30715,planetaklockow-pl,ok,16.99 PLN
-30717,planetaklockow-pl,ok,15.99 PLN
+30717,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 30718,planetaklockow-pl,ok,15.99 PLN
 30719,planetaklockow-pl,ok,14.87 PLN
 30720,planetaklockow-pl,ok,16.49 PLN
-30721,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+30721,planetaklockow-pl,ok,14.87 PLN
 30722,planetaklockow-pl,ok,16.49 PLN
-30723,planetaklockow-pl,ok,14.87 PLN
+30723,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 30727,planetaklockow-pl,ok,14.87 PLN
 30728,planetaklockow-pl,ok,14.87 PLN
 30729,planetaklockow-pl,ok,14.87 PLN
-30730,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+30730,planetaklockow-pl,ok,14.87 PLN
 30731,planetaklockow-pl,ok,16.49 PLN
-30733,planetaklockow-pl,ok,24.99 PLN
+30733,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 30734,planetaklockow-pl,ok,23.24 PLN
 30735,planetaklockow-pl,ok,14.87 PLN
 30736,planetaklockow-pl,ok,23.24 PLN
-31109,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+31109,planetaklockow-pl,ok,549.99 PLN
 31129,planetaklockow-pl,ok,204.99 PLN
-31134,planetaklockow-pl,ok,37.99 PLN
+31134,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 31136,planetaklockow-pl,ok,109.99 PLN
 31140,planetaklockow-pl,ok,35.33 PLN
-31141,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+31141,planetaklockow-pl,ok,634.99 PLN
 31146,planetaklockow-pl,ok,69.74 PLN
-31147,planetaklockow-pl,ok,69.74 PLN
+31147,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 31148,planetaklockow-pl,ok,121.99 PLN
 31149,planetaklockow-pl,ok,119.99 PLN
 31150,planetaklockow-pl,ok,269.99 PLN
-31151,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-31152,planetaklockow-pl,ok,204.99 PLN
+31151,planetaklockow-pl,ok,249.99 PLN
+31152,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 31159,planetaklockow-pl,ok,46.49 PLN
 31161,planetaklockow-pl,ok,249.99 PLN
 31162,planetaklockow-pl,ok,79.99 PLN
-31163,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+31163,planetaklockow-pl,ok,94.99 PLN
 31164,planetaklockow-pl,ok,102.99 PLN
 31165,planetaklockow-pl,ok,148.79 PLN
 31166,planetaklockow-pl,ok,185.99 PLN
 31167,planetaklockow-pl,ok,389.99 PLN
-31168,planetaklockow-pl,ok,439.99 PLN
+31168,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 31169,planetaklockow-pl,ok,116.84 PLN
 31170,planetaklockow-pl,ok,89.27 PLN
 31173,planetaklockow-pl,ok,53.0 PLN
-31174,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+31174,planetaklockow-pl,ok,121.99 PLN
 31209,planetaklockow-pl,ok,849.99 PLN
-31212,planetaklockow-pl,ok,869.99 PLN
+31212,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 31213,planetaklockow-pl,ok,429.99 PLN
 31214,planetaklockow-pl,ok,339.99 PLN
 31215,planetaklockow-pl,ok,879.99 PLN
-31216,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+31216,planetaklockow-pl,ok,466.39 PLN
 31217,planetaklockow-pl,ok,246.44 PLN
-31218,planetaklockow-pl,ok,514.99 PLN
+31218,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 31220,planetaklockow-pl,ok,869.99 PLN
 31221,planetaklockow-pl,ok,1298.99 PLN
 31376,planetaklockow-pl,ok,35.8 PLN
 31377,planetaklockow-pl,ok,35.8 PLN
-31379,planetaklockow-pl,ok,89.27 PLN
+31379,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 31380,planetaklockow-pl,ok,78.99 PLN
 31381,planetaklockow-pl,ok,132.99 PLN
 31382,planetaklockow-pl,ok,114.99 PLN
@@ -2655,80 +2655,80 @@ set_num,shop,status,detail
 31387,planetaklockow-pl,ok,371.99 PLN
 31388,planetaklockow-pl,ok,939.99 PLN
 31389,planetaklockow-pl,ok,334.79 PLN
-31390,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+31390,planetaklockow-pl,ok,106.94 PLN
 31391,planetaklockow-pl,ok,106.94 PLN
 31392,planetaklockow-pl,ok,148.79 PLN
-40460,planetaklockow-pl,ok,53.0 PLN
+40460,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 40499,planetaklockow-pl,ok,158.09 PLN
 40524,planetaklockow-pl,ok,60.99 PLN
-40570,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+40570,planetaklockow-pl,ok,129.99 PLN
 40573,planetaklockow-pl,ok,184.99 PLN
 40634,planetaklockow-pl,ok,629.99 PLN
-40638,planetaklockow-pl,ok,49.99 PLN
+40638,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 40647,planetaklockow-pl,ok,60.99 PLN
-40678,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+40678,planetaklockow-pl,ok,121.99 PLN
 40709,planetaklockow-pl,ok,47.42 PLN
 40721,planetaklockow-pl,ok,56.72 PLN
 40725,planetaklockow-pl,ok,59.99 PLN
-40743,planetaklockow-pl,ok,148.79 PLN
-40744,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+40743,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+40744,planetaklockow-pl,ok,54.99 PLN
 40746,planetaklockow-pl,ok,79.99 PLN
 40747,planetaklockow-pl,ok,57.65 PLN
 40806,planetaklockow-pl,ok,225.98 PLN
-40807,planetaklockow-pl,ok,69.74 PLN
+40807,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 40808,planetaklockow-pl,ok,50.99 PLN
-40809,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+40809,planetaklockow-pl,ok,159.99 PLN
 40811,planetaklockow-pl,ok,53.0 PLN
 40812,planetaklockow-pl,ok,46.49 PLN
-40813,planetaklockow-pl,ok,114.99 PLN
+40813,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 40814,planetaklockow-pl,ok,106.94 PLN
 40815,planetaklockow-pl,ok,53.0 PLN
-40816,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+40816,planetaklockow-pl,ok,79.99 PLN
 40820,planetaklockow-pl,ok,222.26 PLN
 40822,planetaklockow-pl,ok,53.0 PLN
-40824,planetaklockow-pl,ok,139.99 PLN
+40824,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 40825,planetaklockow-pl,ok,148.79 PLN
 40863,planetaklockow-pl,ok,99.99 PLN
-40864,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+40864,planetaklockow-pl,ok,99.99 PLN
 40867,planetaklockow-pl,ok,99.99 PLN
 40871,planetaklockow-pl,ok,99.99 PLN
 40872,planetaklockow-pl,ok,99.99 PLN
 40873,planetaklockow-pl,ok,99.99 PLN
-40883,planetaklockow-pl,ok,99.99 PLN
+40883,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 40920,planetaklockow-pl,ok,999.99 PLN
-41447,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+41447,planetaklockow-pl,ok,174.99 PLN
 41688,planetaklockow-pl,ok,197.99 PLN
 41705,planetaklockow-pl,ok,60.29 PLN
-41713,planetaklockow-pl,ok,319.99 PLN
+41713,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 41715,planetaklockow-pl,ok,80.99 PLN
 41716,planetaklockow-pl,ok,170.99 PLN
-41717,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+41717,planetaklockow-pl,ok,197.99 PLN
 41724,planetaklockow-pl,ok,175.49 PLN
-41726,planetaklockow-pl,ok,97.64 PLN
+41726,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 41728,planetaklockow-pl,ok,118.99 PLN
 41729,planetaklockow-pl,ok,385.94 PLN
 41734,planetaklockow-pl,ok,358.04 PLN
 41739,planetaklockow-pl,ok,80.9 PLN
-41744,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-41751,planetaklockow-pl,ok,202.49 PLN
+41744,planetaklockow-pl,ok,371.99 PLN
+41751,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 41752,planetaklockow-pl,ok,79.97 PLN
 41754,planetaklockow-pl,ok,80.9 PLN
 41758,planetaklockow-pl,ok,278.99 PLN
 41760,planetaklockow-pl,no_price,"price not found (page: 'Recenzja zestawu LEGO 41760 Friends Przygoda w Igloo - Planeta Klocków Sklep z k', 149350 chars)"
-41806,planetaklockow-pl,ok,219.99 PLN
+41806,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 41811,planetaklockow-pl,ok,194.99 PLN
-41838,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+41838,planetaklockow-pl,ok,659.99 PLN
 41916,planetaklockow-pl,ok,21.38 PLN
 41931,planetaklockow-pl,ok,15.8 PLN
 41932,planetaklockow-pl,ok,16.99 PLN
-41946,planetaklockow-pl,ok,15.8 PLN
+41946,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 41954,planetaklockow-pl,ok,25.19 PLN
-41957,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+41957,planetaklockow-pl,ok,124.99 PLN
 41958,planetaklockow-pl,ok,15.8 PLN
 41963,planetaklockow-pl,ok,26.03 PLN
 41964,planetaklockow-pl,ok,170.99 PLN
 42129,planetaklockow-pl,ok,1424.99 PLN
-42137,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+42137,planetaklockow-pl,ok,218.54 PLN
 42141,planetaklockow-pl,ok,902.49 PLN
 42143,planetaklockow-pl,ok,1949.99 PLN
 42151,planetaklockow-pl,ok,195.29 PLN
@@ -2754,79 +2754,79 @@ set_num,shop,status,detail
 42198,planetaklockow-pl,ok,113.99 PLN
 42199,planetaklockow-pl,ok,106.01 PLN
 42200,planetaklockow-pl,ok,106.01 PLN
-42201,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-42202,planetaklockow-pl,ok,869.99 PLN
+42201,planetaklockow-pl,ok,169.99 PLN
+42202,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 42203,planetaklockow-pl,ok,214.99 PLN
 42204,planetaklockow-pl,ok,225.98 PLN
 42205,planetaklockow-pl,ok,246.44 PLN
-42206,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-42207,planetaklockow-pl,ok,999.99 PLN
+42206,planetaklockow-pl,ok,999.99 PLN
+42207,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 42208,planetaklockow-pl,ok,223.19 PLN
 42209,planetaklockow-pl,ok,399.89 PLN
 42210,planetaklockow-pl,ok,619.99 PLN
 42211,planetaklockow-pl,ok,378.39 PLN
-42212,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+42212,planetaklockow-pl,ok,223.19 PLN
 42213,planetaklockow-pl,ok,239.99 PLN
 42214,planetaklockow-pl,ok,789.99 PLN
-42215,planetaklockow-pl,ok,1649.99 PLN
+42215,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 42217,planetaklockow-pl,ok,249.99 PLN
 42218,planetaklockow-pl,ok,38.99 PLN
-42219,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+42219,planetaklockow-pl,ok,108.8 PLN
 42220,planetaklockow-pl,ok,108.8 PLN
-42221,planetaklockow-pl,ok,239.99 PLN
+42221,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 42222,planetaklockow-pl,ok,246.44 PLN
 42223,planetaklockow-pl,ok,283.64 PLN
 42224,planetaklockow-pl,ok,614.99 PLN
 42225,planetaklockow-pl,ok,36.26 PLN
 42226,planetaklockow-pl,ok,264.99 PLN
-42227,planetaklockow-pl,ok,246.44 PLN
+42227,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 42228,planetaklockow-pl,ok,979.99 PLN
 42229,planetaklockow-pl,ok,246.44 PLN
 42231,planetaklockow-pl,ok,595.19 PLN
 42232,planetaklockow-pl,ok,1949.99 PLN
 42233,planetaklockow-pl,ok,18.13 PLN
 42234,planetaklockow-pl,ok,246.44 PLN
-42235,planetaklockow-pl,ok,246.44 PLN
-42236,planetaklockow-pl,ok,344.09 PLN
+42235,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+42236,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 42238,planetaklockow-pl,ok,199.99 PLN
 42239,planetaklockow-pl,ok,743.99 PLN
-42240,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+42240,planetaklockow-pl,ok,979.99 PLN
 42603,planetaklockow-pl,ok,119.99 PLN
-42605,planetaklockow-pl,ok,334.39 PLN
+42605,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 42609,planetaklockow-pl,ok,64.99 PLN
 42614,planetaklockow-pl,ok,148.49 PLN
-42616,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+42616,planetaklockow-pl,ok,269.99 PLN
 42618,planetaklockow-pl,ok,159.99 PLN
 42622,planetaklockow-pl,ok,60.99 PLN
-42624,planetaklockow-pl,ok,184.99 PLN
+42624,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 42625,planetaklockow-pl,ok,76.94 PLN
-42626,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+42626,planetaklockow-pl,ok,269.69 PLN
 42637,planetaklockow-pl,ok,139.49 PLN
 42641,planetaklockow-pl,ok,56.72 PLN
 42642,planetaklockow-pl,ok,60.99 PLN
-42644,planetaklockow-pl,ok,73.46 PLN
+42644,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 42646,planetaklockow-pl,ok,78.99 PLN
 42648,planetaklockow-pl,ok,114.99 PLN
 42649,planetaklockow-pl,ok,121.99 PLN
 42650,planetaklockow-pl,ok,169.99 PLN
 42652,planetaklockow-pl,ok,289.99 PLN
-42653,planetaklockow-pl,ok,201.15 PLN
+42653,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 42654,planetaklockow-pl,ok,289.99 PLN
 42659,planetaklockow-pl,ok,79.99 PLN
 42661,planetaklockow-pl,ok,169.99 PLN
-42662,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+42662,planetaklockow-pl,ok,181.34 PLN
 42663,planetaklockow-pl,ok,249.99 PLN
 42664,planetaklockow-pl,ok,297.59 PLN
-42665,planetaklockow-pl,ok,39.99 PLN
+42665,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 42666,planetaklockow-pl,ok,121.99 PLN
 42668,planetaklockow-pl,ok,112.99 PLN
-42669,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+42669,planetaklockow-pl,ok,385.94 PLN
 42671,planetaklockow-pl,ok,362.69 PLN
 42673,planetaklockow-pl,ok,530.09 PLN
-42675,planetaklockow-pl,ok,35.8 PLN
+42675,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 42676,planetaklockow-pl,ok,106.94 PLN
 42677,planetaklockow-pl,ok,106.94 PLN
-42678,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+42678,planetaklockow-pl,ok,69.51 PLN
 42679,planetaklockow-pl,ok,101.99 PLN
 42680,planetaklockow-pl,ok,74.99 PLN
 42681,planetaklockow-pl,ok,35.8 PLN
@@ -2835,64 +2835,64 @@ set_num,shop,status,detail
 42685,planetaklockow-pl,ok,209.99 PLN
 42686,planetaklockow-pl,ok,231.56 PLN
 42687,planetaklockow-pl,ok,284.99 PLN
-42688,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-42689,planetaklockow-pl,ok,372.99 PLN
+42688,planetaklockow-pl,ok,302.24 PLN
+42689,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 42690,planetaklockow-pl,ok,35.8 PLN
 42691,planetaklockow-pl,ok,519.99 PLN
 42692,planetaklockow-pl,ok,35.8 PLN
 42693,planetaklockow-pl,ok,114.99 PLN
-42694,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+42694,planetaklockow-pl,ok,53.0 PLN
 42695,planetaklockow-pl,ok,114.99 PLN
-42696,planetaklockow-pl,ok,114.99 PLN
+42696,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 42697,planetaklockow-pl,ok,199.99 PLN
 42698,planetaklockow-pl,ok,104.99 PLN
 42699,planetaklockow-pl,ok,175.99 PLN
-42700,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+42700,planetaklockow-pl,ok,222.26 PLN
 42702,planetaklockow-pl,ok,148.79 PLN
 42703,planetaklockow-pl,ok,399.99 PLN
 42704,planetaklockow-pl,ok,629.99 PLN
 42705,planetaklockow-pl,ok,371.99 PLN
 43011,planetaklockow-pl,ok,116.99 PLN
-43012,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+43012,planetaklockow-pl,ok,116.99 PLN
 43013,planetaklockow-pl,ok,108.8 PLN
 43014,planetaklockow-pl,ok,325.59 PLN
-43015,planetaklockow-pl,ok,329.99 PLN
+43015,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 43016,planetaklockow-pl,ok,296.99 PLN
 43017,planetaklockow-pl,ok,344.09 PLN
-43018,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+43018,planetaklockow-pl,ok,716.09 PLN
 43019,planetaklockow-pl,ok,478.94 PLN
 43020,planetaklockow-pl,ok,685.51 PLN
 43022,planetaklockow-pl,ok,325.59 PLN
-43023,planetaklockow-pl,ok,344.09 PLN
+43023,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 43024,planetaklockow-pl,ok,325.59 PLN
-43027,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+43027,planetaklockow-pl,ok,108.8 PLN
 43028,planetaklockow-pl,ok,116.99 PLN
 43029,planetaklockow-pl,ok,189.71 PLN
 43030,planetaklockow-pl,ok,306.89 PLN
 43031,planetaklockow-pl,ok,478.94 PLN
-43102,planetaklockow-pl,ok,86.99 PLN
+43102,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 43103,planetaklockow-pl,ok,43.5 PLN
 43104,planetaklockow-pl,ok,43.5 PLN
 43105,planetaklockow-pl,ok,43.5 PLN
-43106,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+43106,planetaklockow-pl,ok,43.5 PLN
 43107,planetaklockow-pl,ok,43.5 PLN
-43113,planetaklockow-pl,ok,209.99 PLN
+43113,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 43114,planetaklockow-pl,ok,202.99 PLN
 43185,planetaklockow-pl,ok,224.99 PLN
-43204,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+43204,planetaklockow-pl,ok,154.99 PLN
 43206,planetaklockow-pl,ok,362.69 PLN
-43212,planetaklockow-pl,ok,174.99 PLN
+43212,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 43216,planetaklockow-pl,ok,294.99 PLN
 43217,planetaklockow-pl,ok,211.49 PLN
-43219,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+43219,planetaklockow-pl,ok,156.99 PLN
 43220,planetaklockow-pl,ok,79.97 PLN
 43221,planetaklockow-pl,ok,231.99 PLN
-43224,planetaklockow-pl,ok,371.99 PLN
+43224,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 43231,planetaklockow-pl,ok,211.49 PLN
 43235,planetaklockow-pl,ok,59.39 PLN
 43239,planetaklockow-pl,ok,119.69 PLN
-43240,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-43245,planetaklockow-pl,ok,699.99 PLN
+43240,planetaklockow-pl,ok,344.99 PLN
+43245,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 43246,planetaklockow-pl,ok,429.99 PLN
 43247,planetaklockow-pl,ok,569.99 PLN
 43248,planetaklockow-pl,ok,143.99 PLN
@@ -2902,20 +2902,20 @@ set_num,shop,status,detail
 43260,planetaklockow-pl,ok,79.99 PLN
 43262,planetaklockow-pl,ok,274.34 PLN
 43264,planetaklockow-pl,ok,171.99 PLN
-43265,planetaklockow-pl,ok,115.31 PLN
-43266,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+43265,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+43266,planetaklockow-pl,ok,161.49 PLN
 43267,planetaklockow-pl,ok,502.19 PLN
 43268,planetaklockow-pl,ok,343.19 PLN
 43269,planetaklockow-pl,ok,619.99 PLN
-43270,planetaklockow-pl,ok,251.74 PLN
+43270,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 43271,planetaklockow-pl,ok,97.64 PLN
-43272,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+43272,planetaklockow-pl,ok,158.09 PLN
 43273,planetaklockow-pl,ok,132.98 PLN
 43276,planetaklockow-pl,ok,204.99 PLN
-43279,planetaklockow-pl,ok,269.69 PLN
+43279,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 43280,planetaklockow-pl,ok,71.6 PLN
 43281,planetaklockow-pl,ok,214.99 PLN
-43282,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+43282,planetaklockow-pl,ok,71.6 PLN
 43283,planetaklockow-pl,ok,108.8 PLN
 43284,planetaklockow-pl,ok,39.99 PLN
 43285,planetaklockow-pl,ok,79.99 PLN
@@ -2925,73 +2925,73 @@ set_num,shop,status,detail
 43289,planetaklockow-pl,ok,164.99 PLN
 43290,planetaklockow-pl,ok,249.99 PLN
 43291,planetaklockow-pl,ok,145.19 PLN
-43292,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+43292,planetaklockow-pl,ok,289.99 PLN
 43293,planetaklockow-pl,ok,164.99 PLN
-43294,planetaklockow-pl,ok,76.99 PLN
+43294,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 43295,planetaklockow-pl,ok,199.99 PLN
 43296,planetaklockow-pl,ok,289.99 PLN
 43297,planetaklockow-pl,ok,371.99 PLN
-43298,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+43298,planetaklockow-pl,ok,179.99 PLN
 43299,planetaklockow-pl,ok,269.69 PLN
 43300,planetaklockow-pl,ok,649.99 PLN
 43301,planetaklockow-pl,ok,644.99 PLN
 43303,planetaklockow-pl,ok,35.19 PLN
 43304,planetaklockow-pl,ok,202.99 PLN
-43306,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+43306,planetaklockow-pl,ok,219.99 PLN
 43307,planetaklockow-pl,ok,219.99 PLN
-53701,planetaklockow-pl,ok,22.99 PLN
+53701,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 53705,planetaklockow-pl,ok,22.99 PLN
 53707,planetaklockow-pl,ok,34.99 PLN
 53708,planetaklockow-pl,ok,42.99 PLN
 60293,planetaklockow-pl,ok,124.99 PLN
 60294,planetaklockow-pl,ok,259.99 PLN
-60295,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+60295,planetaklockow-pl,ok,449.99 PLN
 60304,planetaklockow-pl,ok,80.99 PLN
-60312,planetaklockow-pl,ok,35.8 PLN
+60312,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 60316,planetaklockow-pl,ok,259.99 PLN
 60337,planetaklockow-pl,ok,659.99 PLN
-60338,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+60338,planetaklockow-pl,ok,223.19 PLN
 60339,planetaklockow-pl,ok,499.97 PLN
 60341,planetaklockow-pl,ok,75.32 PLN
-60355,planetaklockow-pl,ok,124.99 PLN
+60355,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 60357,planetaklockow-pl,ok,224.99 PLN
 60360,planetaklockow-pl,ok,144.99 PLN
 60361,planetaklockow-pl,ok,409.99 PLN
 60367,planetaklockow-pl,ok,455.69 PLN
-60368,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+60368,planetaklockow-pl,ok,799.99 PLN
 60373,planetaklockow-pl,ok,75.32 PLN
 60397,planetaklockow-pl,ok,64.99 PLN
-60400,planetaklockow-pl,ok,37.19 PLN
+60400,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 60402,planetaklockow-pl,ok,60.99 PLN
 60403,planetaklockow-pl,ok,85.99 PLN
 60404,planetaklockow-pl,ok,75.32 PLN
-60407,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-60411,planetaklockow-pl,ok,35.8 PLN
+60407,planetaklockow-pl,ok,119.99 PLN
+60411,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 60414,planetaklockow-pl,ok,339.99 PLN
 60415,planetaklockow-pl,ok,75.32 PLN
 60419,planetaklockow-pl,ok,409.99 PLN
 60423,planetaklockow-pl,ok,374.99 PLN
-60430,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+60430,planetaklockow-pl,ok,75.32 PLN
 60433,planetaklockow-pl,ok,419.99 PLN
-60436,planetaklockow-pl,ok,299.99 PLN
+60436,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 60442,planetaklockow-pl,ok,46.49 PLN
 60443,planetaklockow-pl,ok,114.99 PLN
-60444,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+60444,planetaklockow-pl,ok,316.19 PLN
 60445,planetaklockow-pl,ok,385.94 PLN
-60447,planetaklockow-pl,ok,74.39 PLN
+60447,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 60451,planetaklockow-pl,ok,74.39 PLN
 60452,planetaklockow-pl,ok,74.39 PLN
 60453,planetaklockow-pl,ok,102.99 PLN
 60454,planetaklockow-pl,ok,106.94 PLN
 60455,planetaklockow-pl,ok,35.33 PLN
-60456,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+60456,planetaklockow-pl,ok,114.99 PLN
 60458,planetaklockow-pl,ok,37.19 PLN
-60459,planetaklockow-pl,ok,37.19 PLN
+60459,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 60462,planetaklockow-pl,ok,232.49 PLN
 60463,planetaklockow-pl,ok,71.99 PLN
 60464,planetaklockow-pl,ok,74.39 PLN
-60465,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-60466,planetaklockow-pl,ok,232.49 PLN
+60465,planetaklockow-pl,ok,199.99 PLN
+60466,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 60469,planetaklockow-pl,ok,362.69 PLN
 60470,planetaklockow-pl,ok,829.99 PLN
 60475,planetaklockow-pl,ok,199.99 PLN
@@ -3008,13 +3008,13 @@ set_num,shop,status,detail
 60488,planetaklockow-pl,ok,69.74 PLN
 60489,planetaklockow-pl,ok,106.94 PLN
 60490,planetaklockow-pl,ok,101.99 PLN
-60491,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+60491,planetaklockow-pl,ok,78.99 PLN
 60492,planetaklockow-pl,ok,114.99 PLN
 60493,planetaklockow-pl,ok,158.39 PLN
 60494,planetaklockow-pl,ok,499.99 PLN
 60496,planetaklockow-pl,ok,185.99 PLN
-60497,planetaklockow-pl,ok,208.31 PLN
-60498,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+60497,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+60498,planetaklockow-pl,ok,69.74 PLN
 60499,planetaklockow-pl,ok,266.9 PLN
 60500,planetaklockow-pl,ok,106.94 PLN
 60502,planetaklockow-pl,ok,399.99 PLN
@@ -3031,43 +3031,43 @@ set_num,shop,status,detail
 71052,planetaklockow-pl,ok,179.99 PLN
 71053,planetaklockow-pl,ok,16.49 PLN
 71388,planetaklockow-pl,ok,124.99 PLN
-71390,planetaklockow-pl,ok,299.99 PLN
+71390,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 71404,planetaklockow-pl,ok,38.69 PLN
 71405,planetaklockow-pl,ok,106.94 PLN
-71406,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+71406,planetaklockow-pl,ok,139.49 PLN
 71407,planetaklockow-pl,ok,302.24 PLN
 71408,planetaklockow-pl,ok,619.99 PLN
-71409,planetaklockow-pl,ok,302.24 PLN
+71409,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 71414,planetaklockow-pl,ok,66.99 PLN
 71417,planetaklockow-pl,ok,278.99 PLN
-71418,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+71418,planetaklockow-pl,ok,279.99 PLN
 71420,planetaklockow-pl,ok,43.99 PLN
 71421,planetaklockow-pl,ok,103.49 PLN
-71422,planetaklockow-pl,ok,153.44 PLN
+71422,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 71424,planetaklockow-pl,ok,299.99 PLN
 71425,planetaklockow-pl,ok,439.99 PLN
-71426,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+71426,planetaklockow-pl,ok,279.99 PLN
 71438,planetaklockow-pl,ok,539.39 PLN
 71440,planetaklockow-pl,ok,217.99 PLN
 71441,planetaklockow-pl,ok,214.99 PLN
 71453,planetaklockow-pl,ok,91.99 PLN
 71455,planetaklockow-pl,ok,159.99 PLN
 71457,planetaklockow-pl,ok,183.99 PLN
-71458,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+71458,planetaklockow-pl,ok,269.69 PLN
 71459,planetaklockow-pl,ok,348.74 PLN
 71460,planetaklockow-pl,ok,400.39 PLN
 71476,planetaklockow-pl,ok,205.99 PLN
-71479,planetaklockow-pl,ok,79.99 PLN
+71479,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 71481,planetaklockow-pl,ok,148.49 PLN
 71483,planetaklockow-pl,ok,184.99 PLN
-71484,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+71484,planetaklockow-pl,ok,334.99 PLN
 71485,planetaklockow-pl,ok,512.99 PLN
-71489,planetaklockow-pl,ok,79.99 PLN
+71489,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 71490,planetaklockow-pl,ok,63.99 PLN
 71491,planetaklockow-pl,ok,199.49 PLN
 71492,planetaklockow-pl,ok,195.29 PLN
 71495,planetaklockow-pl,ok,113.45 PLN
-71497,planetaklockow-pl,ok,395.24 PLN
+71497,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 71499,planetaklockow-pl,ok,395.24 PLN
 71500,planetaklockow-pl,ok,576.59 PLN
 71508,planetaklockow-pl,ok,302.24 PLN
@@ -3077,8 +3077,8 @@ set_num,shop,status,detail
 71515,planetaklockow-pl,ok,599.99 PLN
 71759,planetaklockow-pl,ok,199.99 PLN
 71780,planetaklockow-pl,ok,37.19 PLN
-71783,planetaklockow-pl,ok,194.99 PLN
-71804,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+71783,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+71804,planetaklockow-pl,ok,60.99 PLN
 71807,planetaklockow-pl,ok,78.99 PLN
 71808,planetaklockow-pl,ok,116.24 PLN
 71811,planetaklockow-pl,ok,190.64 PLN
@@ -3094,7 +3094,7 @@ set_num,shop,status,detail
 71831,planetaklockow-pl,ok,161.49 PLN
 71834,planetaklockow-pl,ok,395.24 PLN
 71836,planetaklockow-pl,ok,419.99 PLN
-71838,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+71838,planetaklockow-pl,ok,37.19 PLN
 71839,planetaklockow-pl,ok,73.46 PLN
 71842,planetaklockow-pl,ok,199.99 PLN
 71843,planetaklockow-pl,ok,289.99 PLN
@@ -3111,10 +3111,10 @@ set_num,shop,status,detail
 71857,planetaklockow-pl,ok,302.24 PLN
 71858,planetaklockow-pl,ok,381.29 PLN
 71859,planetaklockow-pl,ok,381.29 PLN
-71860,planetaklockow-pl,ok,483.99 PLN
+71860,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 71861,planetaklockow-pl,ok,939.99 PLN
 71863,planetaklockow-pl,ok,35.33 PLN
-71864,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+71864,planetaklockow-pl,ok,69.74 PLN
 71866,planetaklockow-pl,ok,148.79 PLN
 71867,planetaklockow-pl,ok,297.59 PLN
 71868,planetaklockow-pl,ok,106.94 PLN
@@ -3123,8 +3123,8 @@ set_num,shop,status,detail
 71871,planetaklockow-pl,ok,539.39 PLN
 71872,planetaklockow-pl,ok,334.79 PLN
 72032,planetaklockow-pl,ok,80.74 PLN
-72034,planetaklockow-pl,ok,122.99 PLN
-72035,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+72034,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+72035,planetaklockow-pl,ok,161.49 PLN
 72036,planetaklockow-pl,ok,316.19 PLN
 72037,planetaklockow-pl,ok,749.99 PLN
 72038,planetaklockow-pl,ok,214.99 PLN
@@ -3133,12 +3133,12 @@ set_num,shop,status,detail
 72041,planetaklockow-pl,ok,123.99 PLN
 72043,planetaklockow-pl,ok,214.99 PLN
 72046,planetaklockow-pl,ok,264.99 PLN
-72050,planetaklockow-pl,ok,769.99 PLN
+72050,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 72051,planetaklockow-pl,ok,709.99 PLN
 72150,planetaklockow-pl,ok,269.69 PLN
 72151,planetaklockow-pl,ok,242.99 PLN
-72152,planetaklockow-pl,ok,859.99 PLN
-72153,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+72152,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+72153,planetaklockow-pl,ok,9999.99 PLN
 72154,planetaklockow-pl,ok,1099.99 PLN
 72155,planetaklockow-pl,ok,81.99 PLN
 72156,planetaklockow-pl,ok,124.99 PLN
@@ -3148,68 +3148,68 @@ set_num,shop,status,detail
 72160,planetaklockow-pl,ok,371.99 PLN
 72161,planetaklockow-pl,ok,209.99 PLN
 72162,planetaklockow-pl,ok,249.99 PLN
-72163,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+72163,planetaklockow-pl,ok,299.99 PLN
 72164,planetaklockow-pl,ok,299.99 PLN
 72165,planetaklockow-pl,ok,339.99 PLN
 72166,planetaklockow-pl,ok,379.99 PLN
 72167,planetaklockow-pl,ok,519.99 PLN
-72306,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-72423,planetaklockow-pl,ok,679.99 PLN
+72306,planetaklockow-pl,ok,511.49 PLN
+72423,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 72537,planetaklockow-pl,ok,269.69 PLN
 75328,planetaklockow-pl,ok,302.24 PLN
 75333,planetaklockow-pl,ok,142.99 PLN
 75356,planetaklockow-pl,ok,9999.99 PLN
-75358,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-75371,planetaklockow-pl,ok,827.99 PLN
+75358,planetaklockow-pl,ok,172.04 PLN
+75371,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 75372,planetaklockow-pl,ok,108.8 PLN
 75374,planetaklockow-pl,ok,576.59 PLN
 75375,planetaklockow-pl,ok,321.19 PLN
-75376,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+75376,planetaklockow-pl,ok,320.84 PLN
 75379,planetaklockow-pl,ok,391.49 PLN
 75380,planetaklockow-pl,ok,344.99 PLN
 75384,planetaklockow-pl,ok,206.99 PLN
 75388,planetaklockow-pl,ok,164.99 PLN
-75389,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+75389,planetaklockow-pl,ok,779.99 PLN
 75393,planetaklockow-pl,ok,479.99 PLN
 75398,planetaklockow-pl,ok,557.99 PLN
 75399,planetaklockow-pl,ok,289.99 PLN
 75400,planetaklockow-pl,ok,57.65 PLN
-75401,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-75402,planetaklockow-pl,ok,274.34 PLN
+75401,planetaklockow-pl,ok,194.99 PLN
+75402,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 75403,planetaklockow-pl,ok,378.39 PLN
 75404,planetaklockow-pl,ok,204.24 PLN
 75405,planetaklockow-pl,ok,269.69 PLN
 75407,planetaklockow-pl,ok,260.99 PLN
 75408,planetaklockow-pl,ok,316.19 PLN
-75410,planetaklockow-pl,ok,114.38 PLN
+75410,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 75411,planetaklockow-pl,ok,61.99 PLN
 75412,planetaklockow-pl,ok,84.99 PLN
 75413,planetaklockow-pl,ok,679.99 PLN
 75414,planetaklockow-pl,ok,193.49 PLN
-75416,planetaklockow-pl,ok,446.39 PLN
+75416,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 75417,planetaklockow-pl,ok,879.99 PLN
-75418,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+75418,planetaklockow-pl,ok,199.99 PLN
 75420,planetaklockow-pl,ok,79.99 PLN
 75424,planetaklockow-pl,ok,79.99 PLN
 75425,planetaklockow-pl,ok,79.99 PLN
 75427,planetaklockow-pl,ok,689.99 PLN
 75431,planetaklockow-pl,ok,162.74 PLN
 75432,planetaklockow-pl,ok,260.39 PLN
-75433,planetaklockow-pl,ok,269.69 PLN
+75433,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 75434,planetaklockow-pl,ok,343.19 PLN
-75436,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+75436,planetaklockow-pl,ok,36.26 PLN
 75437,planetaklockow-pl,ok,102.95 PLN
 75438,planetaklockow-pl,ok,153.44 PLN
 75439,planetaklockow-pl,ok,189.71 PLN
-75440,planetaklockow-pl,ok,253.88 PLN
+75440,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 75443,planetaklockow-pl,ok,70.39 PLN
-75444,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+75444,planetaklockow-pl,ok,172.04 PLN
 75445,planetaklockow-pl,ok,274.49 PLN
 75446,planetaklockow-pl,ok,494.99 PLN
-75447,planetaklockow-pl,ok,639.99 PLN
+75447,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 75448,planetaklockow-pl,ok,53.93 PLN
 75449,planetaklockow-pl,ok,71.6 PLN
-75451,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+75451,planetaklockow-pl,ok,189.71 PLN
 75452,planetaklockow-pl,ok,353.39 PLN
 75453,planetaklockow-pl,ok,849.99 PLN
 75454,planetaklockow-pl,ok,689.99 PLN
@@ -3219,11 +3219,11 @@ set_num,shop,status,detail
 75461,planetaklockow-pl,ok,419.99 PLN
 75573,planetaklockow-pl,ok,441.74 PLN
 75579,planetaklockow-pl,ok,479.99 PLN
-75636,planetaklockow-pl,ok,123.99 PLN
+75636,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 75637,planetaklockow-pl,ok,214.99 PLN
 75638,planetaklockow-pl,ok,330.14 PLN
 75639,planetaklockow-pl,ok,579.99 PLN
-75640,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+75640,planetaklockow-pl,ok,1299.99 PLN
 75641,planetaklockow-pl,ok,108.8 PLN
 75642,planetaklockow-pl,ok,223.19 PLN
 75643,planetaklockow-pl,ok,269.69 PLN
@@ -3232,36 +3232,36 @@ set_num,shop,status,detail
 75646,planetaklockow-pl,ok,709.99 PLN
 75647,planetaklockow-pl,ok,729.99 PLN
 75681,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-75682,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+75682,planetaklockow-pl,ok,234.99 PLN
 75683,planetaklockow-pl,ok,304.99 PLN
 75684,planetaklockow-pl,ok,382.79 PLN
 75685,planetaklockow-pl,ok,679.99 PLN
 75687,planetaklockow-pl,ok,104.99 PLN
 75688,planetaklockow-pl,ok,174.99 PLN
-75689,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+75689,planetaklockow-pl,ok,312.39 PLN
 75981,planetaklockow-pl,ok,299.99 PLN
 76155,planetaklockow-pl,ok,254.99 PLN
 76156,planetaklockow-pl,ok,423.14 PLN
 76157,planetaklockow-pl,ok,199.99 PLN
-76213,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-76231,planetaklockow-pl,ok,278.99 PLN
+76213,planetaklockow-pl,ok,154.99 PLN
+76231,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76240,planetaklockow-pl,ok,1299.99 PLN
 76253,planetaklockow-pl,ok,43.99 PLN
 76254,planetaklockow-pl,ok,134.99 PLN
 76255,planetaklockow-pl,ok,399.49 PLN
 76257,planetaklockow-pl,ok,155.3 PLN
-76258,planetaklockow-pl,ok,155.3 PLN
+76258,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76262,planetaklockow-pl,ok,999.99 PLN
 76263,planetaklockow-pl,ok,116.24 PLN
-76273,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+76273,planetaklockow-pl,ok,324.99 PLN
 76278,planetaklockow-pl,ok,159.99 PLN
 76279,planetaklockow-pl,ok,132.99 PLN
-76281,planetaklockow-pl,ok,331.49 PLN
+76281,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76282,planetaklockow-pl,ok,254.99 PLN
 76284,planetaklockow-pl,ok,169.99 PLN
 76288,planetaklockow-pl,ok,89.99 PLN
 76296,planetaklockow-pl,ok,144.99 PLN
-76297,planetaklockow-pl,ok,194.99 PLN
+76297,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76301,planetaklockow-pl,ok,84.99 PLN
 76303,planetaklockow-pl,ok,239.99 PLN
 76304,planetaklockow-pl,ok,378.39 PLN
@@ -3271,20 +3271,20 @@ set_num,shop,status,detail
 76311,planetaklockow-pl,ok,204.24 PLN
 76312,planetaklockow-pl,ok,124.99 PLN
 76313,planetaklockow-pl,ok,429.99 PLN
-76314,planetaklockow-pl,ok,499.99 PLN
-76315,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+76314,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+76315,planetaklockow-pl,ok,234.99 PLN
 76316,planetaklockow-pl,ok,259.99 PLN
 76319,planetaklockow-pl,ok,142.99 PLN
 76320,planetaklockow-pl,ok,85.99 PLN
-76321,planetaklockow-pl,ok,214.99 PLN
+76321,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76322,planetaklockow-pl,ok,214.99 PLN
-76323,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+76323,planetaklockow-pl,ok,429.99 PLN
 76324,planetaklockow-pl,ok,584.99 PLN
 76325,planetaklockow-pl,ok,529.99 PLN
 76326,planetaklockow-pl,ok,264.99 PLN
-76327,planetaklockow-pl,ok,264.99 PLN
+76327,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76330,planetaklockow-pl,ok,290.39 PLN
-76331,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+76331,planetaklockow-pl,ok,116.99 PLN
 76332,planetaklockow-pl,ok,116.99 PLN
 76334,planetaklockow-pl,ok,102.99 PLN
 76335,planetaklockow-pl,ok,36.26 PLN
@@ -3306,19 +3306,19 @@ set_num,shop,status,detail
 76355,planetaklockow-pl,ok,2589.99 PLN
 76403,planetaklockow-pl,ok,459.99 PLN
 76404,planetaklockow-pl,ok,199.99 PLN
-76416,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+76416,planetaklockow-pl,ok,527.99 PLN
 76418,planetaklockow-pl,ok,278.99 PLN
 76419,planetaklockow-pl,ok,739.99 PLN
-76424,planetaklockow-pl,ok,53.93 PLN
+76424,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76425,planetaklockow-pl,ok,84.99 PLN
 76429,planetaklockow-pl,ok,434.99 PLN
 76433,planetaklockow-pl,ok,278.99 PLN
 76440,planetaklockow-pl,ok,679.99 PLN
-76441,planetaklockow-pl,ok,97.64 PLN
+76441,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76442,planetaklockow-pl,ok,71.6 PLN
 76443,planetaklockow-pl,ok,199.94 PLN
-76444,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-76445,planetaklockow-pl,ok,189.71 PLN
+76444,planetaklockow-pl,ok,879.99 PLN
+76445,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76446,planetaklockow-pl,ok,189.71 PLN
 76448,planetaklockow-pl,ok,84.99 PLN
 76449,planetaklockow-pl,ok,264.99 PLN
@@ -3331,105 +3331,105 @@ set_num,shop,status,detail
 76460,planetaklockow-pl,ok,53.93 PLN
 76461,planetaklockow-pl,ok,108.8 PLN
 76462,planetaklockow-pl,ok,189.71 PLN
-76463,planetaklockow-pl,ok,385.94 PLN
+76463,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76464,planetaklockow-pl,ok,223.19 PLN
-76466,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+76466,planetaklockow-pl,ok,689.99 PLN
 76467,planetaklockow-pl,ok,385.94 PLN
 76469,planetaklockow-pl,ok,125.54 PLN
 76470,planetaklockow-pl,ok,306.89 PLN
-76471,planetaklockow-pl,ok,371.99 PLN
+76471,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76473,planetaklockow-pl,ok,1049.99 PLN
-76474,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+76474,planetaklockow-pl,ok,376.64 PLN
 76475,planetaklockow-pl,ok,108.8 PLN
 76476,planetaklockow-pl,ok,2049.99 PLN
-76781,planetaklockow-pl,ok,394.99 PLN
+76781,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76784,planetaklockow-pl,ok,104.99 PLN
 76785,planetaklockow-pl,ok,330.14 PLN
 76787,planetaklockow-pl,ok,153.44 PLN
 76788,planetaklockow-pl,ok,289.99 PLN
-76831,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+76831,planetaklockow-pl,ok,139.49 PLN
 76900,planetaklockow-pl,ok,179.99 PLN
 76901,planetaklockow-pl,ok,299.99 PLN
-76906,planetaklockow-pl,ok,149.99 PLN
+76906,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76907,planetaklockow-pl,ok,149.99 PLN
 76917,planetaklockow-pl,ok,104.99 PLN
-76919,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+76919,planetaklockow-pl,ok,106.94 PLN
 76923,planetaklockow-pl,ok,113.99 PLN
-76924,planetaklockow-pl,ok,189.71 PLN
+76924,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76925,planetaklockow-pl,ok,244.99 PLN
 76934,planetaklockow-pl,ok,106.01 PLN
-76935,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+76935,planetaklockow-pl,ok,106.01 PLN
 76967,planetaklockow-pl,ok,104.99 PLN
 76969,planetaklockow-pl,ok,181.34 PLN
-76970,planetaklockow-pl,ok,97.64 PLN
+76970,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76972,planetaklockow-pl,ok,142.99 PLN
 76973,planetaklockow-pl,ok,439.99 PLN
-76975,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+76975,planetaklockow-pl,ok,214.99 PLN
 76976,planetaklockow-pl,ok,669.99 PLN
 76992,planetaklockow-pl,ok,227.84 PLN
 76997,planetaklockow-pl,ok,234.99 PLN
-76998,planetaklockow-pl,ok,142.99 PLN
+76998,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76999,planetaklockow-pl,ok,349.99 PLN
-77001,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+77001,planetaklockow-pl,ok,79.04 PLN
 77002,planetaklockow-pl,ok,117.79 PLN
 77003,planetaklockow-pl,ok,194.99 PLN
-77005,planetaklockow-pl,ok,174.99 PLN
+77005,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 77006,planetaklockow-pl,ok,289.99 PLN
 77037,planetaklockow-pl,ok,185.24 PLN
-77046,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+77046,planetaklockow-pl,ok,61.99 PLN
 77047,planetaklockow-pl,ok,80.99 PLN
 77048,planetaklockow-pl,ok,110.69 PLN
-77049,planetaklockow-pl,ok,153.44 PLN
+77049,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 77050,planetaklockow-pl,ok,297.59 PLN
 77051,planetaklockow-pl,ok,127.99 PLN
-77052,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+77052,planetaklockow-pl,ok,264.98 PLN
 77053,planetaklockow-pl,ok,42.99 PLN
 77054,planetaklockow-pl,ok,116.84 PLN
-77055,planetaklockow-pl,ok,166.24 PLN
+77055,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 77056,planetaklockow-pl,ok,389.99 PLN
-77057,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+77057,planetaklockow-pl,ok,389.99 PLN
 77058,planetaklockow-pl,ok,84.99 PLN
 77059,planetaklockow-pl,ok,223.19 PLN
 77071,planetaklockow-pl,ok,139.99 PLN
-77073,planetaklockow-pl,ok,360.79 PLN
+77073,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 77075,planetaklockow-pl,ok,84.99 PLN
-77076,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+77076,planetaklockow-pl,ok,246.44 PLN
 77077,planetaklockow-pl,ok,439.99 PLN
 77078,planetaklockow-pl,ok,989.99 PLN
-77079,planetaklockow-pl,ok,53.93 PLN
+77079,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 77080,planetaklockow-pl,ok,153.44 PLN
 77081,planetaklockow-pl,ok,371.99 PLN
 77082,planetaklockow-pl,ok,747.99 PLN
-77093,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+77093,planetaklockow-pl,ok,434.99 PLN
 77117,planetaklockow-pl,ok,36.26 PLN
-77118,planetaklockow-pl,ok,164.99 PLN
+77118,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 77119,planetaklockow-pl,ok,108.8 PLN
 77237,planetaklockow-pl,ok,99.5 PLN
 77238,planetaklockow-pl,ok,199.94 PLN
 77239,planetaklockow-pl,ok,106.01 PLN
 77240,planetaklockow-pl,ok,106.99 PLN
-77241,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+77241,planetaklockow-pl,ok,154.99 PLN
 77242,planetaklockow-pl,ok,99.5 PLN
 77243,planetaklockow-pl,ok,99.5 PLN
 77244,planetaklockow-pl,ok,99.5 PLN
-77245,planetaklockow-pl,ok,106.01 PLN
+77245,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 77246,planetaklockow-pl,ok,99.5 PLN
-77248,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+77248,planetaklockow-pl,ok,99.5 PLN
 77249,planetaklockow-pl,ok,99.5 PLN
 77250,planetaklockow-pl,ok,106.01 PLN
-77251,planetaklockow-pl,ok,99.5 PLN
+77251,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 77252,planetaklockow-pl,ok,119.99 PLN
 77253,planetaklockow-pl,ok,99.5 PLN
 77254,planetaklockow-pl,ok,99.5 PLN
-77255,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
+77255,planetaklockow-pl,ok,99.5 PLN
 77256,planetaklockow-pl,ok,99.5 PLN
-77257,planetaklockow-pl,ok,106.99 PLN
+77257,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 77258,planetaklockow-pl,ok,99.5 PLN
 77259,planetaklockow-pl,ok,99.5 PLN
 77261,planetaklockow-pl,ok,99.5 PLN
 77262,planetaklockow-pl,ok,106.99 PLN
-77263,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
-77977,planetaklockow-pl,ok,91.13 PLN
+77263,planetaklockow-pl,ok,99.5 PLN
+77977,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 77978,planetaklockow-pl,ok,106.94 PLN
 77981,planetaklockow-pl,ok,299.99 PLN
 77982,planetaklockow-pl,ok,269.69 PLN
