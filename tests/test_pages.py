@@ -70,6 +70,36 @@ class BuildTest(unittest.TestCase):
         self.assertIn("Cena za klocek</span><strong>0,66 zł", page)
         self.assertNotIn("Najniższa cena z 30 dni", page)  # the test set has no history
 
+    def test_set_page_answers_searches_by_number(self):
+        page = self.read("zestaw/60510/index.html")
+        self.assertIn('content="LEGO 60510 Set 60510: cena od 165,82 zł, 252 klocki, 5+, City 2026.', page)  # price first in the snippet
+        self.assertIn("<h3>Ile kosztuje LEGO 60510?</h3>", page)
+        self.assertIn("<h3>Ile klocków ma LEGO 60510?</h3>", page)
+        self.assertIn('"@type": "FAQPage"', page)
+        self.assertIn('"@type": "Product"', page)
+        self.assertIn('href="../../klocki/250-500/"', page)  # links to the landing pages the set is on
+        self.assertIn('href="../../wiek/5/"', page)
+        self.assertIn('href="../../prezent/do-200-zl/"', page)
+
+    def test_piece_page_has_stats_and_faq(self):
+        page = self.read("klocki/250-500/index.html")
+        self.assertIn("<title>LEGO od 250 do 500 klocków – 1 zestaw od 165,82 zł | Klockownik</title>", page)
+        self.assertIn("Najmniej za klocek płacisz dziś w LEGO 60510 Set 60510: 0,66 zł za klocek", page)
+        self.assertIn('href="../../klocki/ponad-1000/"', page)
+        self.assertIn('"@type": "FAQPage"', page)
+
+    def test_gift_budget_pages(self):
+        sets = [make_set("60510", 252, 5, offers=[OFFER])]
+        out = pages.seasonal_pages(sets, "https://example.org", 2026, dt.date(2026, 12, 1))
+        page = out["prezent/do-200-zl/"]
+        self.assertIn("<title>LEGO do 200 zł – prezent na święta 2026, ceny | Klockownik</title>", page)
+        self.assertIn("Kiedy kupić LEGO na prezent na święta 2026?", page)
+        self.assertIn('href="../../prezent/do-500-zl/"', page)
+        self.assertIn("prezent/do-300-zl/", out)
+        summer = pages.seasonal_pages(sets, "https://example.org", 2026, dt.date(2026, 7, 1))["prezent/do-200-zl/"]
+        self.assertIn("<title>LEGO na prezent do 200 zł – ceny i porównanie | Klockownik</title>", summer)
+        self.assertNotIn("na święta 2026", summer)
+
     def test_set_page_preview_image(self):
         s = make_set("60510", 252)
         s["img"] = "https://cdn.example/60510.jpg"
