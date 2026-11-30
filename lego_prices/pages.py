@@ -30,6 +30,50 @@ PIECE_RANGES = [  # (slug, title, min, max)
     ("ponad-2000", "LEGO powyżej 2000 klocków", 2000, None),
     ("ponad-3000", "LEGO powyżej 3000 klocków", 3000, None),
 ]
+PIECE_COPY = {  # slug -> (lead, paragraphs under the list) for searches like "lego ponad 1000 klocków"
+    "do-250": ("Małe zestawy LEGO do 250 klocków: szybkie budowanie na jedno popołudnie i tani prezent dla młodszych dzieci.",
+               ("Zestawy do 250 klocków buduje się zwykle w 15–60 minut, więc to dobry wybór na pierwszy zestaw z małymi "
+                "klockami, prezent do paczki na Mikołajki albo drobny upominek. Najczęściej kosztują kilkadziesiąt złotych.",)),
+    "250-500": ("Zestawy LEGO od 250 do 500 klocków: popularny rozmiar na prezent dla dzieci w wieku 6–10 lat.",
+                ("Zestaw z 250–500 klockami składa się w 1–3 godziny, a po złożeniu daje dużo zabawy: pojazdy, budynki "
+                 "z wnętrzem, mechy Ninjago czy statki Star Wars. To najczęściej kupowany przedział na urodziny i święta.",)),
+    "500-1000": ("Zestawy LEGO od 500 do 1000 klocków: większe modele na kilka wieczorów budowania, dla dzieci od około 8 lat i dorosłych.",
+                 ("W tym przedziale są duże pojazdy Technic, zamki Harry Potter, statki Star Wars i pierwsze zestawy dla dorosłych. "
+                  "Budowa zajmuje zwykle od 3 do 6 godzin, a cena za klocek jest często niższa niż w małych zestawach.",)),
+    "ponad-1000": ("Duże zestawy LEGO powyżej 1000 klocków: modele kolekcjonerskie, samochody Technic, zamki i statki, "
+                   "które buduje się przez kilka dni.",
+                   ("Zestawy z ponad 1000 klockami to zwykle modele dla dorosłych i nastolatków (oznaczenia 12+, 16+ i 18+) z serii "
+                    "Icons, Technic, Star Wars, Harry Potter i Ideas. Budowa trwa od kilku do kilkunastu godzin, więc to dobry "
+                    "prezent na święta dla kogoś, kto lubi długie projekty.",
+                    "Duże zestawy LEGO często tanieją o kilkanaście procent w promocjach, dlatego przy każdym pokazujemy cenę za klocek "
+                    "i najniższą cenę z ostatnich 30 dni. Dzięki temu od razu widać, czy dzisiejsza cena to okazja.")),
+    "ponad-2000": ("Bardzo duże zestawy LEGO powyżej 2000 klocków: flagowe modele kolekcjonerskie Icons, Technic, Star Wars i Harry Potter.",
+                   ("Zestawy z ponad 2000 klockami to największe modele LEGO: supersamochody Technic w skali 1:8, statki z serii Ultimate "
+                    "Collector Series, zamki i budowle z filmów. Budowa zajmuje zwykle kilkanaście godzin, a gotowy model ma "
+                    "często ponad pół metra długości.",
+                    "Takie zestawy kosztują zwykle kilkaset do kilku tysięcy złotych, więc różnica cen między sklepami potrafi "
+                    "sięgać kilkuset złotych. Ceny porównujemy codziennie i pokazujemy historię najniższej ceny.")),
+    "ponad-3000": ("Największe zestawy LEGO powyżej 3000 klocków: rekordowe modele, które buduje się przez kilka dni lub tygodni.",
+                   ("Zestawy z ponad 3000 klockami to wyjątkowe modele dla dorosłych (18+): Minas Tirith, Zamek Hogwart, Sokół Millennium, "
+                    "Titanic czy Koloseum. Budowa trwa od kilkunastu do kilkudziesięciu godzin, a gotowy model zajmuje dużą półkę.",
+                    "Przy tak drogich zestawach warto poczekać na dobrą cenę. Na stronie każdego zestawu znajdziesz wykres najniższej "
+                    "ceny i najniższą cenę z 30 dni, a lista poniżej pokazuje cenę za klocek.")),
+}
+GIFT_PAGE_BUDGETS = [50, 100, 150, 200, 300, 500]  # PLN; /prezent/do-N-zl/ pages
+GIFT_COPY = {  # budget -> paragraph under the list
+    50: "Za 50 zł kupisz mały zestaw LEGO City, Friends, Ninjago, Minecraft czy Speed Champions. To dobry pomysł na prezent "
+        "na Mikołajki, do paczki pod choinkę albo dla kolegi z klasy, gdy budżet jest ustalony z góry.",
+    100: "Do 100 zł mieszczą się zestawy po 200–500 klocków: pojazdy City, domki Friends, mechy Ninjago, zestawy Minecraft "
+         "i małe kwiaty LEGO dla dorosłych. To najpopularniejszy budżet na prezent dla dziecka w wieku 5–10 lat.",
+    150: "Za 150 zł kupisz już średni zestaw LEGO: większy pojazd Technic, statek Star Wars, budynek City albo bukiet kwiatów LEGO. "
+         "To dobry wybór na prezent świąteczny dla dziecka w wieku 6–12 lat.",
+    200: "Do 200 zł znajdziesz zestawy po 400–1000 klocków: większe modele Technic, Harry Potter, Star Wars, Disney i Icons. "
+         "Na prezent dla starszego dziecka albo dorosłego fana LEGO to zwykle najlepszy stosunek ceny do liczby klocków.",
+    300: "Za 300 zł kupisz duży zestaw LEGO: samochód Technic, zamek, statek kosmiczny albo model dla dorosłych z serii Icons. "
+         "To prezent na święta dla kogoś, kto lubi dłuższe budowanie.",
+    500: "Do 500 zł mieszczą się duże zestawy kolekcjonerskie z ponad 1000 klocków: supersamochody Technic, budowle Architecture, "
+         "statki Star Wars i duże modele Harry Potter. To prezent dla nastolatka albo dorosłego, który buduje od lat.",
+}
 
 e = html.escape
 
@@ -167,6 +211,46 @@ def quick_nav(root: str) -> str:
     items = "".join(f'<a class="quick-btn{" quick-hot" if href == BLACK_FRIDAY_PATH else ""}" href="{root}{href}">'
                     f'<span aria-hidden="true">{icon}</span> {e(label)}</a>' for href, icon, label in links)
     return f'<nav class="quick" aria-label="Na skróty"><div class="wrap">{items}</div></nav>'
+
+
+def christmas_season(today: dt.date) -> bool:
+    """Gift pages talk about Christmas from November until Christmas Eve, when people search "prezent na święta"."""
+    return dt.date(today.year, 11, 1) <= today <= dt.date(today.year, 12, 24)
+
+
+def faq_html(faq: list[tuple[str, str]], heading: str = "Najczęstsze pytania") -> str:
+    return f"<h2>{e(heading)}</h2>" + "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq) if faq else ""
+
+
+def faq_jsonld(faq: list[tuple[str, str]]) -> dict:
+    return {"@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
+
+
+def see_also(root: str, links: list[tuple[str, str]]) -> str:
+    """A line of internal links to related landing pages, so visitors and crawlers move between them."""
+    items = " · ".join(f'<a href="{root}{href}">{e(label)}</a>' for label, href in links)
+    return f'<p class="see-also"><strong>Zobacz też:</strong> {items}</p>' if links else ""
+
+
+def count_text(n: int) -> str:
+    return f"{n} {plural(n, 'zestaw', 'zestawy', 'zestawów')}"
+
+
+def age_path(s: dict) -> tuple[str, str] | None:
+    """(label, path) of the age page a set belongs on."""
+    if s["age_min"] is None:
+        return None
+    if s["age_min"] >= 16:
+        return "LEGO dla dorosłych", "wiek/dorosli/"
+    if s["age_min"] in AGES:
+        return age_title(s["age_min"]), f"wiek/{s['age_min']}/"
+    return None
+
+
+def budget_for(cost: float | None) -> int | None:
+    """Smallest gift budget a price fits in."""
+    return next((b for b in GIFT_PAGE_BUDGETS if cost is not None and cost <= b), None)
 
 
 NOINDEX_META = '<meta name="robots" content="noindex, follow">'
@@ -338,15 +422,77 @@ def price_chart(history: list[list]) -> str:
       </figure>"""
 
 
+def age_phrase(s: dict) -> str:
+    """"dla dzieci w wieku 6–12 lat", "dla dorosłych (18+)", "od 9 lat"."""
+    if s["age_min"] is None:
+        return ""
+    if s["age_max"]:
+        return f"dla dzieci w wieku {age_text(s)}"
+    if s["age_min"] >= 16:
+        return f"dla dorosłych ({s['age_min']}+)"
+    return f"od {s['age_min']} lat"
+
+
+def set_faq(s: dict, cost: float | None, shop_names: list[str]) -> list[tuple[str, str]]:
+    """Questions people type with a set number ("lego 11377 cena", "ile klocków ma lego 11377"), answered from our data."""
+    name = f"LEGO {s['num']} {s['name']}"
+    faq = []
+    if cost is not None:
+        offers = len(s["offers"])
+        answer = (f"Najniższa cena {name} to dziś {pln(cost)} w sklepie {s['offers'][0]['shop']}"
+                  + (f" (porównujemy {offers} {plural(offers, 'ofertę', 'oferty', 'ofert')})" if offers > 1 else "") + ".")
+        low = s.get("low_30d")
+        if is_30d_low(cost, low):
+            answer += " To najniższa cena z ostatnich 30 dni."
+        elif low is not None:
+            answer += f" Najniższa cena z ostatnich 30 dni to {pln(low)}."
+        faq.append((f"Ile kosztuje LEGO {s['num']}?", answer + " Ceny sprawdzamy codziennie."))
+    else:
+        where = f" Sprawdź aktualną cenę na {join_names(shop_names)}." if shop_names else ""
+        faq.append((f"Ile kosztuje LEGO {s['num']}?",
+                    f"Nie mamy jeszcze ceny {name} z porównywanych sklepów. Ceny sprawdzamy codziennie.{where}"))
+    if s["pieces"]:
+        answer = f"Zestaw {name} ma {pieces_text(s['pieces'])}."
+        if per_piece(cost, s["pieces"]):
+            answer += f" Przy dzisiejszej najniższej cenie to {per_piece(cost, s['pieces'])}."
+        faq.append((f"Ile klocków ma LEGO {s['num']}?", answer))
+    if age_phrase(s):
+        faq.append((f"Dla jakiego wieku jest LEGO {s['num']}?",
+                    f"LEGO poleca zestaw {s['num']} {s['name']} {age_phrase(s)}. Wiek na pudełku oznacza, że dziecko zbuduje model samodzielnie."))
+    if s.get("exit_date") and s["exit_date"] >= dt.date.today().isoformat():
+        faq.append((f"Kiedy LEGO {s['num']} zostanie wycofany?",
+                    f"Według Brickset LEGO planuje zakończyć sprzedaż zestawu {name}: {month_text(s['exit_date'])}. "
+                    "Ta data może się zmienić, a po wycofaniu ceny często rosną."))
+    return faq
+
+
+def set_links(s: dict, cost: float | None) -> list[tuple[str, str]]:
+    """Landing pages this set appears on."""
+    links = [(f"LEGO {s['theme']}", f"seria/{slugify(s['theme'])}/")] if s["theme"] else []
+    pieces = [(t, f"klocki/{slug}/") for slug, t, lo, hi in PIECE_RANGES if s["pieces"] and in_range(s, lo, hi)]
+    links += pieces[-1:]  # the narrowest range: "powyżej 3000" rather than "powyżej 1000"
+    if age_path(s):
+        links.append(age_path(s))
+    budget = budget_for(cost)
+    if budget:
+        links.append((f"LEGO na prezent do {budget} zł", f"prezent/do-{budget}-zl/"))
+    return links
+
+
 def set_page(s: dict, related: list[dict], site_url: str, affiliates: dict | None = None) -> str:
     root = "../../"
     url = f"{site_url}/{set_path(s)}"
     facts = [f"Numer {s['num']}", pieces_text(s["pieces"]), age_text(s) and f"wiek {age_text(s)}", s["theme"], str(s["year"])]
     cost = best_cost(s)
     title = f"LEGO {s['num']} {s['name']} – {'cena od ' + pln(cost) if cost is not None else 'ceny'}, {pieces_text(s['pieces'])}"
-    description = (f"LEGO {s['num']} {s['name']} ({s['theme']}, {s['year']}): {pieces_text(s['pieces'])}"
-                   + (f", dla dzieci {age_text(s)}" if age_text(s) else "")
-                   + ". Porównaj ceny w Polsce i UE razem z dostawą do Polski.")
+    # the price goes first: it is what a searcher compares between results
+    shops = len(s["offers"])
+    price_part = (f"cena od {pln(cost)}" + (f" w {shops} sklepach" if shops > 1 else "") + ", " if cost is not None else "")
+    description = (f"LEGO {s['num']} {s['name']}: {price_part}{pieces_text(s['pieces'])}"
+                   + (f", {age_text(s)}" if age_text(s) else "") + f", {s['theme']} {s['year']}. "
+                   + ("Wykres i najniższa cena z 30 dni. " if s["history"] else "")
+                   + "Porównaj ceny w sklepach, sprawdzane codziennie.")
+    faq = set_faq(s, cost, [a["name"] for a in (affiliates or {}).values()])
 
     if s["offers"]:
         rows = "".join(
@@ -382,10 +528,14 @@ def set_page(s: dict, related: list[dict], site_url: str, affiliates: dict | Non
       {offers}
       {affiliate_buttons(s, affiliates or {})}
       {price_chart(s["history"])}
+      <section class="about">
+        {faq_html(faq, f"Najczęstsze pytania o LEGO {s['num']}")}
+        {see_also(root, set_links(s, cost))}
+      </section>
     </article>
     {f'<h2>Podobne zestawy</h2>{card_list(root, related)}' if related else ""}"""
 
-    product = {"@context": "https://schema.org", "@type": "Product", "name": f"LEGO {s['num']} {s['name']}",
+    product = {"@type": "Product", "name": f"LEGO {s['num']} {s['name']}",
                "sku": s["num"], "brand": {"@type": "Brand", "name": "LEGO"}, "url": url}
     if s["img"]:
         product["image"] = s["img"]
@@ -393,11 +543,13 @@ def set_page(s: dict, related: list[dict], site_url: str, affiliates: dict | Non
         prices = [o["pln"] for o in s["offers"]]
         product["offers"] = {"@type": "AggregateOffer", "priceCurrency": "PLN", "lowPrice": min(prices),
                              "highPrice": max(prices), "offerCount": len(prices)}
-    return layout(root, title, description, url, body, product, s["img"], noindex=not set_worth_indexing(s, dt.date.today()))
+    jsonld = {"@context": "https://schema.org", "@graph": [product, faq_jsonld(faq)]}
+    return layout(root, title, description, url, body, jsonld, s["img"], noindex=not set_worth_indexing(s, dt.date.today()))
 
 
 def landing_page(root: str, title: str, intro: str, sets: list[dict], search_query: str, canonical: str, trail_label: str,
-                 age: int | None = None, about: tuple[str, ...] = (), page_title: str | None = None) -> str:
+                 age: int | None = None, about: tuple[str, ...] = (), page_title: str | None = None,
+                 faq: list[tuple[str, str]] = (), links: list[tuple[str, str]] = (), description: str | None = None) -> str:
     """List page; `about` paragraphs go under the list, so the sets stay at the top and search engines get the text."""
     shown = ranked(sets, age)[:LIST_LIMIT]
     more = (f'<p><a class="more-link" href="{root}?{search_query}">Zobacz wszystkie ({len(sets)}) '
@@ -408,9 +560,12 @@ def landing_page(root: str, title: str, intro: str, sets: list[dict], search_que
     {more}
     {card_list(root, shown) if shown else '<p class="meta">Nie mamy jeszcze takich zestawów w katalogu.</p>'}
     {more if len(sets) > LIST_LIMIT else ""}
-    {"".join(f'<p class="about">{e(p)}</p>' for p in about)}"""
-    return layout(root, page_title or f"{title} – ceny i porównanie | {SITE_NAME}", intro, canonical, body,
-                  noindex=not any(has_price(s) for s in shown))
+    {"".join(f'<p class="about">{e(p)}</p>' for p in about)}
+    {f'<section class="about">{faq_html(list(faq))}</section>' if faq else ""}
+    {see_also(root, list(links))}"""
+    jsonld = {"@context": "https://schema.org", **faq_jsonld(list(faq))} if faq else None
+    return layout(root, page_title or f"{title} – ceny i porównanie | {SITE_NAME}", description or intro, canonical, body,
+                  jsonld=jsonld, noindex=not any(has_price(s) for s in shown))
 
 
 # Pages for popular searches that no single theme or filter covers (e.g. "lego kwiaty").
@@ -469,7 +624,7 @@ def browse_nav(themes: list[tuple[str, str]]) -> str:
             f'<p><strong>Okazje:</strong> <a href="promocje/">Promocje dnia</a> <a href="{BLACK_FRIDAY_PATH}">Black Friday LEGO</a> '
             f'<a href="{GIFT_FINDER_PATH}">Kreator prezentu</a> '
             f'<a href="kalendarz-adwentowy-{dt.date.today().year}/">Kalendarze adwentowe {dt.date.today().year}</a> '
-            + " ".join(f'<a href="prezent/do-{b}-zl/">Prezent do {b} zł</a>' for b in deals.GIFT_BUDGETS)
+            + " ".join(f'<a href="prezent/do-{b}-zl/">Prezent do {b} zł</a>' for b in GIFT_PAGE_BUDGETS)
             + f' <a href="{RETIRING_PATH}">Wycofywane wkrótce</a></p>'
             f'<p><strong>Popularne:</strong> <a href="{FLOWERS_PATH}">Kwiaty LEGO</a> <a href="seria/architecture/">LEGO Architecture</a> '
             f'<a href="wiek/dorosli/">LEGO dla dorosłych</a></p>'
@@ -651,7 +806,7 @@ def gift_finder_page(site_url: str) -> str:
                       for b in GIFT_FINDER_BUDGETS) + '<button type="button" data-value="" aria-pressed="false">bez limitu</button>'
     interests = "".join(f'<button type="button" data-value="{v}" aria-pressed="false">{e(label)}</button>' for v, label in GIFT_INTERESTS)
     age_links = " · ".join(f'<a href="{root}wiek/{a}/">{e(age_title(a))}</a>' for a in AGES)
-    budget_links = " · ".join(f'<a href="{root}prezent/do-{b}-zl/">LEGO na prezent do {b} zł</a>' for b in deals.GIFT_BUDGETS)
+    budget_links = " · ".join(f'<a href="{root}prezent/do-{b}-zl/">LEGO na prezent do {b} zł</a>' for b in GIFT_PAGE_BUDGETS)
     faq = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in GIFT_FAQ)
     body = f"""{breadcrumbs(root, [(title, None)])}
     <h1>🎁 {e(title)}</h1>
@@ -687,7 +842,8 @@ def gift_finder_page(site_url: str) -> str:
 
 
 def priced_list_page(title: str, intro: str, items: list[tuple[dict, float | None]], canonical: str, empty: str,
-                     about: tuple[str, ...] = (), page_title: str | None = None) -> str:
+                     about: tuple[str, ...] = (), page_title: str | None = None, faq: list[tuple[str, str]] = (),
+                     links: list[tuple[str, str]] = (), description: str | None = None) -> str:
     """A landing page whose cards show the given prices (the cheapest offer in stock) instead of the best cost."""
     root = "../../"
     notes = {s["num"]: (price, "") for s, price in items}
@@ -696,13 +852,18 @@ def priced_list_page(title: str, intro: str, items: list[tuple[dict, float | Non
     <h1>{e(title)}</h1>
     <p class="lead">{e(intro)}</p>
     {cards}
-    {"".join(f'<p class="about">{e(p)}</p>' for p in about)}"""
+    {"".join(f'<p class="about">{e(p)}</p>' for p in about)}
+    {f'<section class="about">{faq_html(list(faq))}</section>' if faq else ""}
+    {see_also(root, list(links))}"""
     image = next((s["img"] for s, _ in items if s["img"]), "")
-    return layout(root, page_title or f"{title} – ceny i porównanie | {SITE_NAME}", intro, canonical, body, image=image)
+    jsonld = {"@context": "https://schema.org", **faq_jsonld(list(faq))} if faq else None
+    return layout(root, page_title or f"{title} – ceny i porównanie | {SITE_NAME}", description or intro, canonical, body,
+                  jsonld=jsonld, image=image)
 
 
-def seasonal_pages(sets: list[dict], site_url: str, year: int) -> dict[str, str]:
+def seasonal_pages(sets: list[dict], site_url: str, year: int, today: dt.date | None = None) -> dict[str, str]:
     """Pages for the gift season: advent calendars and gifts within a budget. Maps path to HTML."""
+    today = today or dt.date.today()
     out = {}
     rel = f"kalendarz-adwentowy-{year}/"
     calendars = deals.advent_calendars(sets, year)
@@ -717,14 +878,60 @@ def seasonal_pages(sets: list[dict], site_url: str, year: int) -> dict[str, str]
         "Ceny z polskich sklepów aktualizujemy codziennie, więc łatwo złapiesz promocję przed grudniem.",
         calendars, f"{site_url}/{rel}", "Nie mamy jeszcze kalendarzy na ten rok.", about,
         f"Kalendarz adwentowy LEGO {year} (Advent Calendar) – ceny | {SITE_NAME}")
-    for budget in deals.GIFT_BUDGETS:
+    for budget in GIFT_PAGE_BUDGETS:
         rel = f"prezent/do-{budget}-zl/"
-        out[rel] = priced_list_page(
-            f"LEGO na prezent do {budget} zł",
-            f"Zestawy LEGO dostępne dziś za {budget} zł lub mniej, od tych z największą liczbą klocków. "
-            "Ceny z polskich sklepów, aktualizowane codziennie. Wiek dziecka sprawdzisz na karcie zestawu.",
-            deals.gifts(sets, budget), f"{site_url}/{rel}", "Dziś nie mamy zestawów w tej cenie.")
+        out[rel] = gift_budget_page(sets, budget, f"{site_url}/{rel}", today)
     return out
+
+
+def gift_budget_faq(items: list[tuple[dict, float]], budget: int, xmas: bool, year: int) -> list[tuple[str, str]]:
+    faq = []
+    if items:
+        top = ", ".join(f"LEGO {s['num']} {s['name']} ({pln(p)}, {pieces_text(s['pieces'])})" for s, p in items[:3])
+        faq.append((f"Jaki zestaw LEGO do {budget} zł wybrać?",
+                    f"Dziś najwięcej klocków za {budget} zł dają: {top}. Wybierając prezent, sprawdź też wiek podany na pudełku "
+                    "i serię, którą dziecko lubi."))
+        by_age: dict[str, int] = {}
+        for s, _ in items:
+            if s["age_min"] is not None:
+                group = "dorosłych" if s["age_min"] >= 16 else "dzieci do 6 lat" if s["age_min"] <= 5 else "dzieci od 6 lat"
+                by_age[group] = by_age.get(group, 0) + 1
+        if by_age:
+            faq.append((f"Czy za {budget} zł kupię LEGO dla dorosłego?",
+                        f"Tak, dziś w tej cenie mamy {count_text(by_age.get('dorosłych', 0))} dla dorosłych (16+ i 18+), "
+                        f"{by_age.get('dzieci od 6 lat', 0)} dla dzieci od 6 lat i {by_age.get('dzieci do 6 lat', 0)} dla młodszych dzieci."
+                        if by_age.get("dorosłych") else
+                        f"Dziś w tej cenie nie mamy zestawów 16+ i 18+. Zestawy dla dorosłych znajdziesz w wyższych budżetach."))
+    if xmas:
+        faq.append((f"Kiedy kupić LEGO na prezent na święta {year}?",
+                    "Najlepiej na początku grudnia: ceny są jeszcze po promocjach z Black Friday, a popularne zestawy nie są wyprzedane. "
+                    "Przed zamówieniem sprawdź w sklepie termin dostawy, bo tuż przed Wigilią kurierzy mają opóźnienia."))
+    faq.append(("Skąd są ceny?",
+                "Ceny sprawdzamy codziennie w sklepach internetowych i pokazujemy tylko zestawy dostępne w sprzedaży. "
+                "Cena może zmienić się w ciągu dnia, więc przed zakupem sprawdź ją w sklepie."))
+    return faq
+
+
+def gift_budget_page(sets: list[dict], budget: int, canonical: str, today: dt.date) -> str:
+    items = deals.gifts(sets, budget)
+    xmas = christmas_season(today)
+    year = today.year
+    occasion = f"na święta {year}" if xmas else "na urodziny i święta"
+    intro = (f"{count_text(len(items))} LEGO dostępnych dziś za {budget} zł lub mniej, od tych z największą liczbą klocków. "
+             f"Pomysły na prezent {occasion}, z cenami z polskich sklepów aktualizowanymi codziennie.")
+    title = f"LEGO na prezent do {budget} zł"
+    page_title = (f"LEGO do {budget} zł – prezent na święta {year}, ceny | {SITE_NAME}" if xmas
+                  else f"LEGO na prezent do {budget} zł – ceny i porównanie | {SITE_NAME}")
+    description = (f"{count_text(len(items))} LEGO do {budget} zł na prezent {occasion}: najwięcej klocków za Twój budżet, "
+                   "ceny z polskich sklepów sprawdzane codziennie" + (f", od {pln(min(p for _, p in items))}." if items else "."))
+    others = [(f"Prezent do {b} zł", f"prezent/do-{b}-zl/") for b in GIFT_PAGE_BUDGETS if b != budget]
+    links = ([("Kreator prezentu", GIFT_FINDER_PATH)] + others
+             + [(f"Kalendarze adwentowe {year}", f"kalendarz-adwentowy-{year}/"), ("LEGO dla dorosłych", "wiek/dorosli/")])
+    about = (GIFT_COPY.get(budget, ""),
+             "Wiek dziecka i liczbę klocków widać na każdej karcie. Jeśli szukasz zestawu dla konkretnego wieku albo "
+             "zainteresowań, użyj kreatora prezentu: dobierze 5 zestawów w Twoim budżecie.")
+    return priced_list_page(title, intro, items, canonical, "Dziś nie mamy zestawów w tej cenie.", tuple(p for p in about if p),
+                            page_title, gift_budget_faq(items, budget, xmas, year), links, description)
 
 
 def retiring_page(sets: list[dict], site_url: str, eur_rate: float | None, today: dt.date) -> str:
@@ -789,6 +996,45 @@ def about_page(site_url: str, shops: list[str], affiliates: dict) -> str:
     return layout(root, f"O stronie, kontakt i prywatność | {SITE_NAME}", intro, f"{site_url}/o-stronie/", body)
 
 
+def pieces_faq(title: str, sets: list[dict]) -> list[tuple[str, str]]:
+    """Questions for a piece count page, answered from today's prices: cheapest, best value per piece, biggest."""
+    priced = [(s, c) for s in sets if (c := best_cost(s)) is not None]
+    if not priced:
+        return []
+    name = title.replace("LEGO ", "zestaw LEGO ", 1)
+    cheapest = min(priced, key=lambda t: t[1])
+    value = min((t for t in priced if t[0]["pieces"]), key=lambda t: t[1] / t[0]["pieces"])
+    biggest = max(priced, key=lambda t: t[0]["pieces"])
+    faq = [(f"Ile kosztuje {name}?",
+            f"Dziś najtańszy jest LEGO {cheapest[0]['num']} {cheapest[0]['name']} za {pln(cheapest[1])}. "
+            f"W sprzedaży mamy {count_text(len(priced))} z tego przedziału."),
+           ("Który zestaw ma najtańszy klocek?",
+            f"Najmniej za klocek płacisz dziś w LEGO {value[0]['num']} {value[0]['name']}: {per_piece(value[1], value[0]['pieces'])} "
+            f"({pln(value[1])} za {pieces_text(value[0]['pieces'])}).")]
+    if biggest is not value:
+        faq.append(("Jaki jest największy zestaw z tej listy?",
+                    f"Najwięcej klocków ma LEGO {biggest[0]['num']} {biggest[0]['name']}: {pieces_text(biggest[0]['pieces'])}, "
+                    f"dziś od {pln(biggest[1])}."))
+    return faq
+
+
+def pieces_page(sets: list[dict], slug: str, title: str, lo: int | None, hi: int | None, site_url: str) -> str:
+    rel = f"klocki/{slug}/"
+    matching = [s for s in sets if in_range(s, lo, hi)]
+    priced = [c for s in matching if (c := best_cost(s)) is not None]
+    lead, about = PIECE_COPY.get(slug, (f"{title}: zestawy z cenami z polskich sklepów.", ()))
+    query = urlencode({k: v for k, v in (("od", lo), ("do", hi)) if v is not None})
+    price_from = f" od {pln(min(priced))}" if priced else ""
+    page_title = f"{title} – {count_text(len(priced))}{price_from} | {SITE_NAME}" if priced else None
+    description = (f"{title}: {count_text(len(priced))} w sprzedaży{price_from}, z ceną za klocek i najniższą ceną z 30 dni. "
+                   "Ceny z polskich sklepów sprawdzane codziennie." if priced else lead)
+    links = [(t, f"klocki/{s2}/") for s2, t, _, _ in PIECE_RANGES if s2 != slug]
+    if lo and lo >= 1000:
+        links += [("LEGO dla dorosłych", "wiek/dorosli/"), ("Prezent do 500 zł", "prezent/do-500-zl/")]
+    return landing_page("../../", title, lead, matching, query, f"{site_url}/{rel}", title, about=about,
+                        page_title=page_title, faq=pieces_faq(title, matching), links=links, description=description)
+
+
 def write(out_dir: str, rel: str, content: str) -> None:
     path = os.path.join(out_dir, rel, "index.html") if rel.endswith("/") or rel == "" else os.path.join(out_dir, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -822,14 +1068,19 @@ def build(sets: list[dict], out_dir: str, site_url: str = DEFAULT_SITE_URL, affi
         lastmod = last_price_change(s, today) if has_price(s) else f"{s['year']}-01-01"  # a fixed day, so the sitemap does not claim daily changes
         publish(set_path(s), set_page(s, related_sets(s, by_theme), site_url, affiliates), lastmod, set_urls)
 
+    xmas = christmas_season(dt.date.today())
     for age in AGES:
         rel = f"wiek/{age}/"
         matching = [s for s in sets if fits_age(s, age)]
+        occasion = "prezent na święta" if xmas else "prezent"
         intro = (f"Zestawy LEGO odpowiednie dla dziecka w wieku {age} {plural(age, 'roku', 'lat', 'lat')} według zaleceń producenta. "
-                 f"Porównaj ceny i wybierz prezent dla {age}-latka lub {age}-latki.")
+                 f"Porównaj ceny i wybierz {occasion} dla {age}-latka lub {age}-latki.")
+        links = ([("Kreator prezentu", GIFT_FINDER_PATH)] + [(age_title(a), f"wiek/{a}/") for a in (age - 1, age + 1) if a in AGES]
+                 + [(f"Prezent do {b} zł", f"prezent/do-{b}-zl/") for b in GIFT_PAGE_BUDGETS[:4]])
         publish(rel, landing_page("../../", age_title(age), intro, matching, urlencode({"wiek": age}), f"{site_url}/{rel}",
                                   f"Wiek {age} {plural(age, 'rok', 'lata', 'lat')}", age, about=age_about(age),
-                                  page_title=f"LEGO dla {age}-latka i {age}-latki – prezent, ceny | {SITE_NAME}"))
+                                  page_title=f"LEGO dla {age}-latka i {age}-latki – {occasion}, ceny | {SITE_NAME}",
+                                  links=links))
     adults = [s for s in sets if s["age_min"] is not None and s["age_min"] >= 16]
     publish("wiek/dorosli/", landing_page(
         "../../", "LEGO dla dorosłych", ADULTS_INTRO, adults, urlencode({"wiek": 18}), f"{site_url}/wiek/dorosli/", "Dla dorosłych",
@@ -838,10 +1089,7 @@ def build(sets: list[dict], out_dir: str, site_url: str = DEFAULT_SITE_URL, affi
                                        f"{site_url}/{FLOWERS_PATH}", "Kwiaty LEGO", about=FLOWERS_ABOUT))
 
     for slug, title, lo, hi in PIECE_RANGES:
-        rel = f"klocki/{slug}/"
-        query = urlencode({k: v for k, v in (("od", lo), ("do", hi)) if v is not None})
-        publish(rel, landing_page("../../", title, f"{title}: zestawy posortowane od tych z najlepszą ceną. Porównaj ceny w Polsce i UE.",
-                                  [s for s in sets if in_range(s, lo, hi)], query, f"{site_url}/{rel}", title))
+        publish(f"klocki/{slug}/", pieces_page(sets, slug, title, lo, hi, site_url))
 
     publish("promocje/", deals_page(sets, site_url, eur_rate))
     publish(BLACK_FRIDAY_PATH, black_friday_page(sets, site_url, eur_rate, dt.date.today(), shops or []))
