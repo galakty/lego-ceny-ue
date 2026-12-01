@@ -31,8 +31,8 @@ set_num,shop,status,detail
 10332,mediamarkt-pl,ok,1510.01 PLN
 10333,mediamarkt-pl,ok,2320.0 PLN
 10334,mediamarkt-pl,ok,772.85 PLN
-10342,mediamarkt-pl,ok,179.99 PLN
-10343,mediamarkt-pl,ok,81.99 PLN
+10342,mediamarkt-pl,ok,189.99 PLN
+10343,mediamarkt-pl,ok,92.99 PLN
 10344,mediamarkt-pl,ok,84.99 PLN
 10347,mediamarkt-pl,ok,81.97 PLN
 10348,mediamarkt-pl,ok,159.99 PLN
@@ -48,7 +48,7 @@ set_num,shop,status,detail
 10428,mediamarkt-pl,ok,513.99 PLN
 10431,mediamarkt-pl,ok,98.24 PLN
 10434,mediamarkt-pl,ok,379.7 PLN
-10442,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Duplo 10442 | Rodziny dzikich zwierząt: pingwiny i lwy Wielobarwny -', 1082448 chars)"
+10442,mediamarkt-pl,ok,35.89 PLN
 10444,mediamarkt-pl,ok,80.0 PLN
 10446,mediamarkt-pl,ok,428.85 PLN
 10447,mediamarkt-pl,ok,78.49 PLN
@@ -112,7 +112,7 @@ set_num,shop,status,detail
 10980,mediamarkt-pl,ok,54.99 PLN
 10981,mediamarkt-pl,ok,24.99 PLN
 10982,mediamarkt-pl,ok,57.99 PLN
-10983,mediamarkt-pl,ok,112.89 PLN
+10983,mediamarkt-pl,ok,124.99 PLN
 10984,mediamarkt-pl,ok,79.99 PLN
 10985,mediamarkt-pl,ok,29.99 PLN
 10986,mediamarkt-pl,ok,69.99 PLN
@@ -142,7 +142,7 @@ set_num,shop,status,detail
 11041,mediamarkt-pl,ok,126.99 PLN
 11045,mediamarkt-pl,ok,208.99 PLN
 11205,mediamarkt-pl,ok,222.99 PLN
-11206,mediamarkt-pl,ok,44.18 PLN
+11206,mediamarkt-pl,ok,43.09 PLN
 11207,mediamarkt-pl,ok,148.99 PLN
 11208,mediamarkt-pl,ok,187.99 PLN
 11211,mediamarkt-pl,ok,224.99 PLN
@@ -214,12 +214,12 @@ set_num,shop,status,detail
 21260,mediamarkt-pl,ok,173.3 PLN
 21263,mediamarkt-pl,ok,330.56 PLN
 21267,mediamarkt-pl,ok,66.0 PLN
-21268,mediamarkt-pl,ok,82.0 PLN
+21268,mediamarkt-pl,ok,81.99 PLN
 21270,mediamarkt-pl,ok,261.99 PLN
 21271,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO The Trial Chamber Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1076979 chars)"
 21272,mediamarkt-pl,ok,219.99 PLN
 21273,mediamarkt-pl,ok,254.99 PLN
-21279,mediamarkt-pl,ok,471.99 PLN
+21279,mediamarkt-pl,ok,454.99 PLN
 21321,mediamarkt-pl,ok,871.14 PLN
 21322,mediamarkt-pl,ok,2247.17 PLN
 21323,mediamarkt-pl,ok,2492.89 PLN
@@ -243,7 +243,7 @@ set_num,shop,status,detail
 21367,mediamarkt-pl,ok,539.0 PLN
 21368,mediamarkt-pl,ok,269.0 PLN
 21370,mediamarkt-pl,ok,489.99 PLN
-21372,mediamarkt-pl,ok,536.96 PLN
+21372,mediamarkt-pl,ok,535.99 PLN
 21376,mediamarkt-pl,ok,484.0 PLN
 21582,mediamarkt-pl,ok,108.99 PLN
 21583,mediamarkt-pl,ok,27.57 PLN
@@ -455,7 +455,7 @@ set_num,shop,status,detail
 40638,mediamarkt-pl,ok,53.99 PLN
 40640,mediamarkt-pl,ok,148.73 PLN
 40644,mediamarkt-pl,ok,73.67 PLN
-40647,mediamarkt-pl,ok,59.99 PLN
+40647,mediamarkt-pl,ok,56.99 PLN
 40650,mediamarkt-pl,ok,158.56 PLN
 40668,mediamarkt-pl,ok,183.13 PLN
 40669,mediamarkt-pl,ok,98.24 PLN
@@ -649,7 +649,7 @@ set_num,shop,status,detail
 42170,mediamarkt-pl,ok,365.99 PLN
 42171,mediamarkt-pl,ok,1057.99 PLN
 42172,mediamarkt-pl,ok,1695.0 PLN
-42173,mediamarkt-pl,ok,176.1 PLN
+42173,mediamarkt-pl,ok,196.99 PLN
 42174,mediamarkt-pl,ok,625.42 PLN
 42175,mediamarkt-pl,ok,1018.57 PLN
 42179,mediamarkt-pl,ok,428.85 PLN
@@ -665,10 +665,10 @@ set_num,shop,status,detail
 42205,mediamarkt-pl,ok,176.0 PLN
 42206,mediamarkt-pl,ok,870.99 PLN
 42207,mediamarkt-pl,ok,870.99 PLN
-42208,mediamarkt-pl,ok,139.99 PLN
+42208,mediamarkt-pl,ok,215.99 PLN
 42210,mediamarkt-pl,ok,429.99 PLN
 42211,mediamarkt-pl,ok,462.99 PLN
-42212,mediamarkt-pl,ok,187.99 PLN
+42212,mediamarkt-pl,ok,197.99 PLN
 42213,mediamarkt-pl,ok,173.97 PLN
 42214,mediamarkt-pl,ok,677.99 PLN
 42215,mediamarkt-pl,ok,1909.99 PLN
@@ -690,7 +690,7 @@ set_num,shop,status,detail
 42238,mediamarkt-pl,ok,208.99 PLN
 42239,mediamarkt-pl,ok,713.0 PLN
 42240,mediamarkt-pl,ok,866.99 PLN
-42242,mediamarkt-pl,ok,601.0 PLN
+42242,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 42242 Technic | Unimog U 5023 z dźwigiem Zielony - sprawdź cenę i op', 1062187 chars)"
 42610,mediamarkt-pl,ok,98.24 PLN
 42612,mediamarkt-pl,ok,29.99 PLN
 42614,mediamarkt-pl,ok,231.99 PLN
@@ -708,7 +708,7 @@ set_num,shop,status,detail
 42682,mediamarkt-pl,ok,104.99 PLN
 42684,mediamarkt-pl,ok,171.99 PLN
 42685,mediamarkt-pl,ok,180.99 PLN
-42686,mediamarkt-pl,ok,201.0 PLN
+42686,mediamarkt-pl,ok,213.99 PLN
 42687,mediamarkt-pl,ok,397.24 PLN
 42688,mediamarkt-pl,ok,298.99 PLN
 42689,mediamarkt-pl,ok,406.99 PLN
@@ -717,7 +717,7 @@ set_num,shop,status,detail
 42695,mediamarkt-pl,ok,130.99 PLN
 42696,mediamarkt-pl,ok,89.99 PLN
 42697,mediamarkt-pl,ok,208.99 PLN
-42698,mediamarkt-pl,ok,83.99 PLN
+42698,mediamarkt-pl,ok,79.99 PLN
 42699,mediamarkt-pl,ok,180.99 PLN
 42700,mediamarkt-pl,ok,210.99 PLN
 42702,mediamarkt-pl,ok,149.99 PLN
@@ -791,7 +791,7 @@ set_num,shop,status,detail
 43260,mediamarkt-pl,ok,78.49 PLN
 43268,mediamarkt-pl,ok,323.0 PLN
 43269,mediamarkt-pl,ok,523.0 PLN
-43270,mediamarkt-pl,ok,217.0 PLN
+43270,mediamarkt-pl,ok,233.99 PLN
 43271,mediamarkt-pl,ok,69.99 PLN
 43280,mediamarkt-pl,ok,81.0 PLN
 43281,mediamarkt-pl,ok,179.99 PLN
@@ -1076,7 +1076,7 @@ set_num,shop,status,detail
 71863,mediamarkt-pl,ok,86.79 PLN
 71864,mediamarkt-pl,ok,110.99 PLN
 71866,mediamarkt-pl,ok,171.99 PLN
-71867,mediamarkt-pl,ok,265.0 PLN
+71867,mediamarkt-pl,ok,356.99 PLN
 71868,mediamarkt-pl,ok,388.99 PLN
 71869,mediamarkt-pl,ok,580.99 PLN
 71870,mediamarkt-pl,ok,513.99 PLN
@@ -1089,7 +1089,7 @@ set_num,shop,status,detail
 72043,mediamarkt-pl,ok,330.65 PLN
 72050,mediamarkt-pl,ok,786.99 PLN
 72150,mediamarkt-pl,ok,313.99 PLN
-72151,mediamarkt-pl,ok,197.99 PLN
+72151,mediamarkt-pl,ok,209.99 PLN
 72152,mediamarkt-pl,ok,499.0 PLN
 72154,mediamarkt-pl,ok,968.99 PLN
 72160,mediamarkt-pl,ok,362.99 PLN
@@ -1237,7 +1237,7 @@ set_num,shop,status,detail
 76207,mediamarkt-pl,ok,29.99 PLN
 76208,mediamarkt-pl,ok,330.56 PLN
 76210,mediamarkt-pl,ok,3475.76 PLN
-76211,mediamarkt-pl,ok,239.99 PLN
+76211,mediamarkt-pl,ok,205.96 PLN
 76212,mediamarkt-pl,ok,49.1 PLN
 76213,mediamarkt-pl,ok,158.99 PLN
 76214,mediamarkt-pl,ok,527.13 PLN
@@ -1284,7 +1284,7 @@ set_num,shop,status,detail
 76331,mediamarkt-pl,ok,135.99 PLN
 76332,mediamarkt-pl,ok,133.99 PLN
 76334,mediamarkt-pl,ok,84.99 PLN
-76335,mediamarkt-pl,ok,115.94 PLN
+76335,mediamarkt-pl,ok,55.19 PLN
 76336,mediamarkt-pl,ok,87.49 PLN
 76337,mediamarkt-pl,ok,81.79 PLN
 76338,mediamarkt-pl,ok,135.99 PLN
@@ -1293,7 +1293,7 @@ set_num,shop,status,detail
 76342,mediamarkt-pl,ok,610.99 PLN
 76343,mediamarkt-pl,ok,224.99 PLN
 76344,mediamarkt-pl,ok,692.36 PLN
-76345,mediamarkt-pl,ok,233.99 PLN
+76345,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Marvel Super Heroes 76345 | Popiersie Doktora Dooma - sprawdź cenę i', 1084986 chars)"
 76346,mediamarkt-pl,ok,352.99 PLN
 76347,mediamarkt-pl,ok,260.99 PLN
 76348,mediamarkt-pl,ok,453.42 PLN
@@ -1342,7 +1342,7 @@ set_num,shop,status,detail
 76467,mediamarkt-pl,ok,357.99 PLN
 76469,mediamarkt-pl,ok,150.99 PLN
 76470,mediamarkt-pl,ok,288.0 PLN
-76471,mediamarkt-pl,ok,358.99 PLN
+76471,mediamarkt-pl,ok,329.0 PLN
 76474,mediamarkt-pl,ok,325.0 PLN
 76475,mediamarkt-pl,ok,107.99 PLN
 76784,mediamarkt-pl,ok,114.99 PLN
@@ -1378,7 +1378,7 @@ set_num,shop,status,detail
 76945,mediamarkt-pl,ok,59.99 PLN
 76946,mediamarkt-pl,ok,107.99 PLN
 76947,mediamarkt-pl,ok,209.99 PLN
-76948,mediamarkt-pl,ok,399.99 PLN
+76948,mediamarkt-pl,error,HTTP Error 520: <none>
 76957,mediamarkt-pl,ok,127.99 PLN
 76958,mediamarkt-pl,ok,89.99 PLN
 76959,mediamarkt-pl,ok,167.99 PLN
@@ -1392,7 +1392,7 @@ set_num,shop,status,detail
 76975,mediamarkt-pl,ok,232.27 PLN
 76976,mediamarkt-pl,ok,645.08 PLN
 76989,mediamarkt-pl,ok,369.0 PLN
-76992,mediamarkt-pl,ok,214.99 PLN
+76992,mediamarkt-pl,ok,247.01 PLN
 76997,mediamarkt-pl,ok,380.77 PLN
 77000,mediamarkt-pl,ok,428.85 PLN
 77001,mediamarkt-pl,ok,90.69 PLN
@@ -1419,9 +1419,9 @@ set_num,shop,status,detail
 77077,mediamarkt-pl,ok,363.0 PLN
 77078,mediamarkt-pl,ok,867.0 PLN
 77080,mediamarkt-pl,ok,151.99 PLN
-77081,mediamarkt-pl,ok,358.99 PLN
+77081,mediamarkt-pl,ok,309.0 PLN
 77082,mediamarkt-pl,ok,765.99 PLN
-77117,mediamarkt-pl,ok,49.1 PLN
+77117,mediamarkt-pl,ok,37.89 PLN
 77118,mediamarkt-pl,ok,232.27 PLN
 77119,mediamarkt-pl,ok,115.0 PLN
 77237,mediamarkt-pl,ok,75.58 PLN
@@ -1441,7 +1441,7 @@ set_num,shop,status,detail
 77254,mediamarkt-pl,ok,122.99 PLN
 77255,mediamarkt-pl,ok,105.99 PLN
 77256,mediamarkt-pl,ok,116.99 PLN
-77257,mediamarkt-pl,ok,95.99 PLN
+77257,mediamarkt-pl,ok,96.99 PLN
 77258,mediamarkt-pl,ok,105.99 PLN
 77259,mediamarkt-pl,ok,120.99 PLN
 77260,mediamarkt-pl,ok,98.99 PLN
@@ -2606,7 +2606,7 @@ set_num,shop,status,detail
 31217,planetaklockow-pl,ok,246.44 PLN
 31218,planetaklockow-pl,ok,514.99 PLN
 31220,planetaklockow-pl,ok,869.99 PLN
-31376,planetaklockow-pl,ok,35.8 PLN
+31376,planetaklockow-pl,ok,38.49 PLN
 31377,planetaklockow-pl,ok,35.8 PLN
 31379,planetaklockow-pl,ok,89.27 PLN
 31380,planetaklockow-pl,ok,78.99 PLN
@@ -3155,7 +3155,7 @@ set_num,shop,status,detail
 76279,planetaklockow-pl,ok,132.99 PLN
 76281,planetaklockow-pl,ok,331.49 PLN
 76282,planetaklockow-pl,ok,254.99 PLN
-76284,planetaklockow-pl,ok,169.99 PLN
+76284,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 76288,planetaklockow-pl,ok,89.99 PLN
 76296,planetaklockow-pl,ok,144.99 PLN
 76297,planetaklockow-pl,ok,194.99 PLN
