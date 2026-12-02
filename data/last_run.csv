@@ -40,7 +40,7 @@ set_num,shop,status,detail
 10359,mediamarkt-pl,ok,291.97 PLN
 10362,mediamarkt-pl,ok,264.99 PLN
 10363,mediamarkt-pl,ok,328.71 PLN
-10367,mediamarkt-pl,ok,519.31 PLN
+10367,mediamarkt-pl,ok,518.99 PLN
 10368,mediamarkt-pl,ok,82.99 PLN
 10369,mediamarkt-pl,ok,82.97 PLN
 10411,mediamarkt-pl,ok,426.45 PLN
@@ -173,7 +173,7 @@ set_num,shop,status,detail
 21054,mediamarkt-pl,ok,817.41 PLN
 21057,mediamarkt-pl,ok,260.0 PLN
 21061,mediamarkt-pl,ok,886.99 PLN
-21062,mediamarkt-pl,ok,680.58 PLN
+21062,mediamarkt-pl,ok,679.99 PLN
 21063,mediamarkt-pl,ok,1008.99 PLN
 21064,mediamarkt-pl,ok,291.99 PLN
 21066,mediamarkt-pl,ok,598.99 PLN
@@ -219,7 +219,7 @@ set_num,shop,status,detail
 21271,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO The Trial Chamber Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1078338 chars)"
 21272,mediamarkt-pl,ok,219.99 PLN
 21273,mediamarkt-pl,ok,254.99 PLN
-21279,mediamarkt-pl,ok,526.99 PLN
+21279,mediamarkt-pl,ok,468.99 PLN
 21321,mediamarkt-pl,ok,866.28 PLN
 21322,mediamarkt-pl,ok,2234.63 PLN
 21323,mediamarkt-pl,ok,2478.98 PLN
@@ -237,7 +237,7 @@ set_num,shop,status,detail
 21345,mediamarkt-pl,ok,281.99 PLN
 21346,mediamarkt-pl,ok,621.93 PLN
 21347,mediamarkt-pl,ok,768.54 PLN
-21357,mediamarkt-pl,ok,309.17 PLN
+21357,mediamarkt-pl,ok,308.99 PLN
 21362,mediamarkt-pl,ok,267.99 PLN
 21366,mediamarkt-pl,ok,493.99 PLN
 21367,mediamarkt-pl,ok,539.0 PLN
@@ -331,7 +331,7 @@ set_num,shop,status,detail
 30726,mediamarkt-pl,ok,22.99 PLN
 30728,mediamarkt-pl,ok,14.9 PLN
 30731,mediamarkt-pl,ok,14.9 PLN
-30732,mediamarkt-pl,ok,24.49 PLN
+30732,mediamarkt-pl,ok,24.29 PLN
 30734,mediamarkt-pl,ok,22.69 PLN
 30735,mediamarkt-pl,ok,16.99 PLN
 30736,mediamarkt-pl,ok,14.9 PLN
@@ -371,7 +371,7 @@ set_num,shop,status,detail
 31169,mediamarkt-pl,ok,114.99 PLN
 31170,mediamarkt-pl,ok,67.99 PLN
 31171,mediamarkt-pl,ok,298.0 PLN
-31173,mediamarkt-pl,ok,58.89 PLN
+31173,mediamarkt-pl,ok,58.59 PLN
 31174,mediamarkt-pl,ok,81.99 PLN
 31197,mediamarkt-pl,ok,768.54 PLN
 31198,mediamarkt-pl,ok,1354.98 PLN
@@ -423,10 +423,10 @@ set_num,shop,status,detail
 40496,mediamarkt-pl,ok,206.54 PLN
 40497,mediamarkt-pl,ok,157.67 PLN
 40521,mediamarkt-pl,ok,304.28 PLN
-40524,mediamarkt-pl,ok,58.89 PLN
+40524,mediamarkt-pl,ok,58.59 PLN
 40528,mediamarkt-pl,ok,197.0 PLN
 40529,mediamarkt-pl,ok,182.11 PLN
-40541,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO BrickHeadz Manchester United Go Brick Me Wielobarwny | sprawdź cenę ', 1069481 chars)"
+40541,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO BrickHeadz Manchester United Go Brick Me Wielobarwny | sprawdź cenę ', 1068437 chars)"
 40548,mediamarkt-pl,ok,377.58 PLN
 40553,mediamarkt-pl,ok,182.11 PLN
 40554,mediamarkt-pl,ok,157.67 PLN
@@ -452,7 +452,7 @@ set_num,shop,status,detail
 40622,mediamarkt-pl,ok,279.85 PLN
 40623,mediamarkt-pl,ok,377.58 PLN
 40634,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO ICONS of Play 40634 Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1067227 chars)"
-40638,mediamarkt-pl,ok,53.99 PLN
+40638,mediamarkt-pl,ok,53.69 PLN
 40640,mediamarkt-pl,ok,147.9 PLN
 40644,mediamarkt-pl,ok,73.26 PLN
 40647,mediamarkt-pl,ok,56.99 PLN
@@ -540,7 +540,7 @@ set_num,shop,status,detail
 41714,mediamarkt-pl,ok,399.99 PLN
 41715,mediamarkt-pl,ok,29.99 PLN
 41716,mediamarkt-pl,ok,255.41 PLN
-41717,mediamarkt-pl,ok,206.54 PLN
+41717,mediamarkt-pl,ok,205.99 PLN
 41718,mediamarkt-pl,ok,259.0 PLN
 41719,mediamarkt-pl,ok,39.99 PLN
 41721,mediamarkt-pl,ok,573.06 PLN
@@ -683,7 +683,7 @@ set_num,shop,status,detail
 42227,mediamarkt-pl,ok,237.99 PLN
 42231,mediamarkt-pl,ok,565.99 PLN
 42232,mediamarkt-pl,ok,1649.0 PLN
-42233,mediamarkt-pl,ok,24.49 PLN
+42233,mediamarkt-pl,ok,24.29 PLN
 42234,mediamarkt-pl,ok,233.99 PLN
 42235,mediamarkt-pl,ok,233.99 PLN
 42236,mediamarkt-pl,ok,398.99 PLN
@@ -703,7 +703,7 @@ set_num,shop,status,detail
 42677,mediamarkt-pl,ok,113.99 PLN
 42678,mediamarkt-pl,ok,80.0 PLN
 42679,mediamarkt-pl,ok,117.99 PLN
-42680,mediamarkt-pl,ok,98.19 PLN
+42680,mediamarkt-pl,ok,97.59 PLN
 42681,mediamarkt-pl,ok,51.0 PLN
 42682,mediamarkt-pl,ok,104.99 PLN
 42684,mediamarkt-pl,ok,171.99 PLN
@@ -731,7 +731,7 @@ set_num,shop,status,detail
 43016,mediamarkt-pl,ok,354.99 PLN
 43017,mediamarkt-pl,ok,327.99 PLN
 43018,mediamarkt-pl,ok,675.99 PLN
-43019,mediamarkt-pl,ok,533.97 PLN
+43019,mediamarkt-pl,ok,532.99 PLN
 43020,mediamarkt-pl,ok,569.0 PLN
 43022,mediamarkt-pl,ok,378.99 PLN
 43023,mediamarkt-pl,ok,323.0 PLN
@@ -772,7 +772,7 @@ set_num,shop,status,detail
 43216,mediamarkt-pl,ok,219.99 PLN
 43217,mediamarkt-pl,ok,304.28 PLN
 43219,mediamarkt-pl,ok,49.99 PLN
-43220,mediamarkt-pl,ok,73.59 PLN
+43220,mediamarkt-pl,ok,73.19 PLN
 43221,mediamarkt-pl,ok,234.99 PLN
 43223,mediamarkt-pl,ok,138.12 PLN
 43224,mediamarkt-pl,ok,418.99 PLN
@@ -791,7 +791,7 @@ set_num,shop,status,detail
 43260,mediamarkt-pl,ok,78.15 PLN
 43268,mediamarkt-pl,ok,323.0 PLN
 43269,mediamarkt-pl,ok,523.0 PLN
-43270,mediamarkt-pl,ok,270.07 PLN
+43270,mediamarkt-pl,ok,269.99 PLN
 43271,mediamarkt-pl,ok,69.99 PLN
 43280,mediamarkt-pl,ok,81.0 PLN
 43281,mediamarkt-pl,ok,179.99 PLN
@@ -841,7 +841,7 @@ set_num,shop,status,detail
 60300,mediamarkt-pl,ok,45.99 PLN
 60301,mediamarkt-pl,ok,207.0 PLN
 60302,mediamarkt-pl,ok,475.32 PLN
-60304,mediamarkt-pl,ok,78.49 PLN
+60304,mediamarkt-pl,ok,78.09 PLN
 60309,mediamarkt-pl,ok,29.99 PLN
 60310,mediamarkt-pl,ok,29.99 PLN
 60311,mediamarkt-pl,ok,29.99 PLN
@@ -998,10 +998,10 @@ set_num,shop,status,detail
 71413,mediamarkt-pl,ok,24.99 PLN
 71414,mediamarkt-pl,ok,59.99 PLN
 71416,mediamarkt-pl,ok,59.99 PLN
-71417,mediamarkt-pl,ok,249.89 PLN
+71417,mediamarkt-pl,ok,299.99 PLN
 71418,mediamarkt-pl,ok,328.71 PLN
 71421,mediamarkt-pl,ok,167.45 PLN
-71422,mediamarkt-pl,ok,148.98 PLN
+71422,mediamarkt-pl,ok,169.99 PLN
 71426,mediamarkt-pl,ok,353.15 PLN
 71433,mediamarkt-pl,ok,73.26 PLN
 71453,mediamarkt-pl,ok,138.12 PLN
@@ -1034,7 +1034,7 @@ set_num,shop,status,detail
 71772,mediamarkt-pl,ok,259.0 PLN
 71775,mediamarkt-pl,ok,489.0 PLN
 71777,mediamarkt-pl,ok,48.83 PLN
-71780,mediamarkt-pl,ok,49.09 PLN
+71780,mediamarkt-pl,ok,48.79 PLN
 71781,mediamarkt-pl,ok,61.99 PLN
 71782,mediamarkt-pl,ok,107.99 PLN
 71783,mediamarkt-pl,ok,255.41 PLN
@@ -1134,7 +1134,7 @@ set_num,shop,status,detail
 75351,mediamarkt-pl,ok,426.45 PLN
 75353,mediamarkt-pl,ok,349.99 PLN
 75356,mediamarkt-pl,ok,475.32 PLN
-75358,mediamarkt-pl,ok,182.11 PLN
+75358,mediamarkt-pl,ok,181.99 PLN
 75359,mediamarkt-pl,ok,138.12 PLN
 75360,mediamarkt-pl,ok,127.99 PLN
 75363,mediamarkt-pl,ok,74.99 PLN
@@ -1187,7 +1187,7 @@ set_num,shop,status,detail
 75445,mediamarkt-pl,ok,268.99 PLN
 75446,mediamarkt-pl,ok,455.0 PLN
 75447,mediamarkt-pl,ok,519.0 PLN
-75448,mediamarkt-pl,ok,63.79 PLN
+75448,mediamarkt-pl,ok,63.39 PLN
 75449,mediamarkt-pl,ok,81.0 PLN
 75451,mediamarkt-pl,ok,181.99 PLN
 75452,mediamarkt-pl,ok,322.0 PLN
@@ -1237,7 +1237,7 @@ set_num,shop,status,detail
 76207,mediamarkt-pl,ok,29.99 PLN
 76208,mediamarkt-pl,ok,328.71 PLN
 76210,mediamarkt-pl,ok,3456.37 PLN
-76211,mediamarkt-pl,ok,205.96 PLN
+76211,mediamarkt-pl,ok,239.99 PLN
 76212,mediamarkt-pl,ok,48.83 PLN
 76213,mediamarkt-pl,ok,158.99 PLN
 76214,mediamarkt-pl,ok,524.19 PLN
@@ -1321,7 +1321,7 @@ set_num,shop,status,detail
 76412,mediamarkt-pl,ok,69.99 PLN
 76413,mediamarkt-pl,ok,199.99 PLN
 76418,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Advent Calendar 2023 Wielobarwny | sprawdź cenę i opinie w MediaMark', 1086748 chars)"
-76419,mediamarkt-pl,ok,719.67 PLN
+76419,mediamarkt-pl,ok,718.99 PLN
 76420,mediamarkt-pl,ok,147.99 PLN
 76424,mediamarkt-pl,ok,40.75 PLN
 76425,mediamarkt-pl,ok,130.99 PLN
@@ -1392,7 +1392,7 @@ set_num,shop,status,detail
 76975,mediamarkt-pl,error,HTTP Error 410: Gone
 76976,mediamarkt-pl,ok,641.48 PLN
 76989,mediamarkt-pl,ok,369.0 PLN
-76992,mediamarkt-pl,ok,245.64 PLN
+76992,mediamarkt-pl,ok,214.99 PLN
 76997,mediamarkt-pl,ok,380.64 PLN
 77000,mediamarkt-pl,ok,426.45 PLN
 77001,mediamarkt-pl,ok,90.69 PLN
@@ -2825,7 +2825,7 @@ set_num,shop,status,detail
 43102,planetaklockow-pl,ok,86.99 PLN
 43103,planetaklockow-pl,ok,43.5 PLN
 43104,planetaklockow-pl,ok,43.5 PLN
-43105,planetaklockow-pl,ok,43.5 PLN
+43105,planetaklockow-pl,error,<urlopen error _ssl.c:994: The handshake operation timed out>
 43106,planetaklockow-pl,ok,43.5 PLN
 43107,planetaklockow-pl,ok,43.5 PLN
 43113,planetaklockow-pl,ok,209.99 PLN
