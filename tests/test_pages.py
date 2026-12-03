@@ -135,6 +135,15 @@ class BuildTest(unittest.TestCase):
         self.assertNotIn(pages.NOINDEX_META, page)  # the FAQ is worth indexing even on a day without deals
         self.assertIn("black-friday/</loc>", self.read("sitemap.xml"))
 
+    def test_christmas_hub_page(self):
+        page = self.read("prezent-na-swieta/index.html")
+        self.assertIn(f"<h1>🎄 Prezent LEGO na święta {dt.date.today().year}</h1>", page)
+        self.assertIn('"@type": "FAQPage"', page)
+        self.assertIn('href="../prezent/kreator/"', page)
+        self.assertIn('href="../prezent/do-100-zl/"', page)
+        self.assertIn("prezent-na-swieta/</loc>", self.read("sitemap.xml"))
+        self.assertIn('href="../../prezent-na-swieta/"', self.read("prezent/kreator/index.html"))
+
     def test_flowers_page_exists_and_is_in_sitemap(self):
         page = self.read("kwiaty-lego/index.html")
         self.assertIn("<h1>Kwiaty LEGO: bukiety, orchidee i bonsai</h1>", page)
@@ -194,6 +203,18 @@ class BlackFridayTextTest(unittest.TestCase):
         self.assertIn('href="../black-friday/"', banner)
         self.assertIn("Do Black Friday zostało 5 dni.", banner)
         self.assertEqual(pages.black_friday_banner("../", dt.date(2026, 12, 10)), "")
+
+    def test_christmas_banner_after_black_friday_until_christmas_eve(self):
+        self.assertEqual(pages.christmas_banner("../", dt.date(2026, 11, 30)), "")  # Black Friday banner instead
+        banner = pages.christmas_banner("../", dt.date(2026, 12, 3))
+        self.assertIn('href="../prezent-na-swieta/"', banner)
+        self.assertIn("Do Wigilii zostało 21 dni.", banner)
+        self.assertIn("do 18 grudnia", banner)
+        self.assertIn("został 1 dzień", pages.christmas_banner("", dt.date(2026, 12, 23)))
+        self.assertNotIn("do 18 grudnia", pages.christmas_banner("", dt.date(2026, 12, 20)))
+        self.assertEqual(pages.christmas_banner("", dt.date(2026, 12, 25)), "")
+        self.assertIn("bf-banner", pages.season_banner("", dt.date(2026, 11, 22)))
+        self.assertIn("xmas-banner", pages.season_banner("", dt.date(2026, 12, 10)))
 
     def test_recently_cheaper_label(self):
         s = make_set("1", 100, offers=[dict(OFFER, pln=130.0)])

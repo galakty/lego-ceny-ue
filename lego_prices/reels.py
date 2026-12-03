@@ -23,6 +23,10 @@ BASE_TAGS = ["#lego", "#klocki", "#promocje", "#legopolska"]
 BF_HOOKS = ["Black Friday czy ściema?", "Promocja na Black Friday?", "Black Friday: sprawdź to!"]
 BF_TAGS = ["#blackfriday", "#blackweek"]
 BF_LINK = "klockownik.pl/black-friday"
+XMAS_HOOKS = ["Prezent LEGO na święta?", "LEGO pod choinkę?", "Kupujesz LEGO na prezent?"]
+XMAS_TAGS = ["#prezentnaswieta", "#swieta"]
+XMAS_LINK = "klockownik.pl/prezent-na-swieta"
+XMAS_LAST_DAY = 22  # December; later a gift ordered online will not arrive before Christmas Eve
 
 
 def daily_offers(prices: list[dict]) -> dict[str, dict[str, dict[str, float]]]:
@@ -83,8 +87,14 @@ def is_black_friday(day: str) -> bool:
     return pages.black_friday_season(dt.date.fromisoformat(day))
 
 
-def hashtags(theme: str, black_friday: bool = False) -> str:
-    tags = list(BASE_TAGS) + (BF_TAGS if black_friday else [])
+def is_christmas(day: str) -> bool:
+    """After Black Friday, reels until shortly before Christmas Eve send viewers to the Christmas gift hub."""
+    d = dt.date.fromisoformat(day)
+    return pages.christmas_banner_season(d) and d <= dt.date(d.year, 12, XMAS_LAST_DAY)
+
+
+def hashtags(theme: str, black_friday: bool = False, christmas: bool = False) -> str:
+    tags = list(BASE_TAGS) + (BF_TAGS if black_friday else []) + (XMAS_TAGS if christmas else [])
     slug = pages.slugify(theme).replace("-", "")
     if slug:
         tags.insert(1, f"#lego{slug}")
@@ -99,9 +109,11 @@ def date_note(day: str) -> str:
 def video_deal(pick: dict, s: dict, shop_names: dict[str, str], index: int) -> dict:
     """The dict video.render() takes."""
     bf = is_black_friday(pick["date"])
+    xmas = not bf and is_christmas(pick["date"])
     return {
         "black_friday": bf,
-        "cta_url": BF_LINK if bf else "klockownik.pl",
+        "christmas": xmas,
+        "cta_url": BF_LINK if bf else XMAS_LINK if xmas else "klockownik.pl",
         "set_num": pick["set_num"],
         "theme": theme_label(s.get("theme", "")),
         "name": s.get("name", pick["set_num"]),
@@ -109,27 +121,32 @@ def video_deal(pick: dict, s: dict, shop_names: dict[str, str], index: int) -> d
         "diff": pick["diff"],
         "pct": pick["pct"],
         "note": date_note(pick["date"]),
-        "hook": (BF_HOOKS if bf else HOOKS)[index % len(HOOKS)],
+        "hook": (BF_HOOKS if bf else XMAS_HOOKS if xmas else HOOKS)[index % len(HOOKS)],
     }
 
 
 def caption(deal: dict, s: dict) -> str:
     bf = deal.get("black_friday", False)
-    lines = [f"{'🖤 Black Friday: ' if bf else ''}{deal['theme']} {deal['name']} ({deal['set_num']}): "
+    xmas = deal.get("christmas", False)
+    lines = [f"{'🖤 Black Friday: ' if bf else '🎄 Na prezent: ' if xmas else ''}{deal['theme']} {deal['name']} ({deal['set_num']}): "
              f"różnica w cenie aż {deal['diff']:.0f} zł 😳"]
     lines += [f"{shop}: {pages.pln(price)}" for shop, price in deal["offers"]]
     if bf:
         lines += [f"Które promocje na Black Friday są prawdziwe? Sprawdzamy ceny z 30 dni: {BF_LINK} (link w bio)"]
+    elif xmas:
+        lines += [f"Szukasz prezentu LEGO na święta? Pomysły do 100, 200 i 300 zł z najniższymi cenami: {XMAS_LINK} (link w bio)"]
     else:
         lines += ["Zanim kupisz, sprawdź ceny na klockownik.pl (link w bio)"]
-    lines += [deal["note"], "", hashtags(s.get("theme", ""), bf)]
+    lines += [deal["note"], "", hashtags(s.get("theme", ""), bf, xmas)]
     return "\n".join(lines)
 
 
 def reels_page(day: str, items: list[tuple[str, str, str]]) -> str:
     """items: (video file name, title, caption)."""
     bio = (f'<p class="tip">🖤 Black Friday: ustaw link w bio na <strong>https://{BF_LINK}/</strong>, '
-           f'bo filmy i opisy kierują teraz na tę stronę.</p>') if is_black_friday(day) else ""
+           f'bo filmy i opisy kierują teraz na tę stronę.</p>') if is_black_friday(day) else (
+          f'<p class="tip">🎄 Święta: ustaw link w bio na <strong>https://{XMAS_LINK}/</strong> do {XMAS_LAST_DAY} grudnia, '
+          f'bo filmy i opisy kierują teraz na tę stronę. Potem wróć do https://klockownik.pl/.</p>') if is_christmas(day) else ""
     cards = "".join(
         f'<section class="reel"><h2>{html.escape(title)}</h2>'
         f'<video src="{name}" controls playsinline preload="metadata" width="270"></video>'
