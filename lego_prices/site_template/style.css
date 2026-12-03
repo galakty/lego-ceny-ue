@@ -37,6 +37,13 @@ a { color: inherit; }
 .bf-banner span { font-size: 0.95rem; }
 .bf-banner:hover, .bf-banner:focus-visible { background: #000; outline: none; }
 .bf-banner:hover span, .bf-banner:focus-visible span { text-decoration: underline; }
+/* Christmas: same banner in LEGO green with a red edge */
+.xmas-banner { background: #0b5d33; border-left-color: #d01012; }
+.xmas-banner:hover, .xmas-banner:focus-visible { background: #084a28; }
+.xmas-status { margin: 12px 0; padding: 12px 16px; border-left: 6px solid #d01012; border-radius: 8px; background: var(--card, transparent); }
+.cta { display: inline-block; margin: 4px 0 8px; padding: 12px 18px; border-radius: 10px; background: var(--accent); color: var(--accent-ink);
+  font-weight: 700; text-decoration: none; }
+.cta:hover, .cta:focus-visible { filter: brightness(0.95); }
 @media (max-width: 760px) {
   /* phones: one row that scrolls sideways instead of a tall stack; the auto margins center it when it fits */
   .quick { padding: 8px 0; }

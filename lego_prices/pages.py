@@ -205,10 +205,11 @@ def quick_nav(root: str) -> str:
     today = dt.date.today()
     year = today.year
     bf = [(BLACK_FRIDAY_PATH, "🖤", f"Black Friday {year}")] if black_friday_season(today) else []
-    links = bf + [(GIFT_FINDER_PATH, "✨", "Kreator prezentu"), (f"kalendarz-adwentowy-{year}/", "🎄", f"Kalendarze adwentowe {year}")] + [
+    xmas = [(CHRISTMAS_PATH, "🎄", "Prezent na święta")] if christmas_banner_season(today) else []
+    links = bf + xmas + [(GIFT_FINDER_PATH, "✨", "Kreator prezentu"), (f"kalendarz-adwentowy-{year}/", "🎄", f"Kalendarze adwentowe {year}")] + [
         (f"prezent/do-{b}-zl/", "🎁", f"Prezent do {b} zł") for b in deals.GIFT_BUDGETS] + [
         (RETIRING_PATH, "⏳", "Wycofywane wkrótce")]
-    items = "".join(f'<a class="quick-btn{" quick-hot" if href == BLACK_FRIDAY_PATH else ""}" href="{root}{href}">'
+    items = "".join(f'<a class="quick-btn{" quick-hot" if href in (BLACK_FRIDAY_PATH, CHRISTMAS_PATH) else ""}" href="{root}{href}">'
                     f'<span aria-hidden="true">{icon}</span> {e(label)}</a>' for href, icon, label in links)
     return f'<nav class="quick" aria-label="Na skróty"><div class="wrap">{items}</div></nav>'
 
@@ -216,6 +217,41 @@ def quick_nav(root: str) -> str:
 def christmas_season(today: dt.date) -> bool:
     """Gift pages talk about Christmas from November until Christmas Eve, when people search "prezent na święta"."""
     return dt.date(today.year, 11, 1) <= today <= dt.date(today.year, 12, 24)
+
+
+CHRISTMAS_PATH = "prezent-na-swieta/"
+ORDER_BY_DAY = 18  # December; a safe last day to order online for delivery before Christmas Eve
+
+
+def christmas_banner_season(today: dt.date) -> bool:
+    """The Christmas banner and button take over from Black Friday and stay until Christmas Eve."""
+    return christmas_season(today) and not black_friday_season(today)
+
+
+def christmas_status(today: dt.date) -> str:
+    eve = dt.date(today.year, 12, 24)
+    days = (eve - today).days
+    order = dt.date(today.year, 12, ORDER_BY_DAY)
+    if days < 0:
+        return "Święta już za nami. Ceny LEGO nadal sprawdzamy codziennie, więc łatwo znajdziesz zestaw na urodziny lub inną okazję."
+    if days == 0:
+        return "Dziś Wigilia! Na zamówienie z dostawą jest już za późno, ale ceny przydadzą się na zakupy po świętach."
+    left = f"Do Wigilii {plural(days, 'został', 'zostały', 'zostało')} {days} {plural(days, 'dzień', 'dni', 'dni')}."
+    if today <= order:
+        return f"{left} Zamów prezent najlepiej do {ORDER_BY_DAY} grudnia, żeby kurier zdążył przed świętami."
+    return f"{left} Kurierzy mają teraz dużo paczek, więc przed zakupem sprawdź w sklepie termin dostawy."
+
+
+def christmas_banner(root: str, today: dt.date) -> str:
+    """Wide link to the Christmas gift hub for the home and deals pages, after Black Friday until Christmas Eve."""
+    if not christmas_banner_season(today):
+        return ""
+    return (f'<a class="bf-banner xmas-banner" href="{root}{CHRISTMAS_PATH}"><strong>🎄 Prezent LEGO na święta {today.year}</strong> '
+            f'<span>{e(christmas_status(today))} Zobacz pomysły na prezent w każdym budżecie →</span></a>')
+
+
+def season_banner(root: str, today: dt.date) -> str:
+    return black_friday_banner(root, today) or christmas_banner(root, today)
 
 
 def faq_html(faq: list[tuple[str, str]], heading: str = "Najczęstsze pytania") -> str:
@@ -658,7 +694,7 @@ def deals_page(sets: list[dict], site_url: str, eur_rate: float | None) -> str:
     intro = (f"Zestawy LEGO, które dziś kosztują wyraźnie mniej niż zwykle: co najmniej {percent(deals.MIN_DISCOUNT)} "
              f"poniżej ceny katalogowej albo poniżej ceny z ostatnich tygodni.{updated}")
     body = f"""{breadcrumbs(root, [("Promocje dnia", None)])}
-    {black_friday_banner(root, dt.date.today())}
+    {season_banner(root, dt.date.today())}
     <h1>Promocje LEGO dnia</h1>
     <p class="lead">{e(intro)}</p>
     {"".join(sections)}"""
@@ -829,7 +865,8 @@ def gift_finder_page(site_url: str) -> str:
         Wszystkie ceny porównujemy codziennie w sklepach, więc od razu widzisz, gdzie kupisz najtaniej.</p>
       <p><strong>Prezent według wieku:</strong> {age_links} · <a href="{root}wiek/dorosli/">LEGO dla dorosłych</a></p>
       <p><strong>Prezent według budżetu:</strong> {budget_links}</p>
-      <p><strong>Na święta:</strong> <a href="{root}kalendarz-adwentowy-{dt.date.today().year}/">Kalendarze adwentowe LEGO</a> ·
+      <p><strong>Na święta:</strong> <a href="{root}{CHRISTMAS_PATH}">Prezent LEGO na święta</a> ·
+        <a href="{root}kalendarz-adwentowy-{dt.date.today().year}/">Kalendarze adwentowe LEGO</a> ·
         <a href="{root}kwiaty-lego/">Kwiaty LEGO</a> · <a href="{root}promocje/">Promocje dnia</a></p>
       <h2>Najczęstsze pytania</h2>
       {faq}
@@ -925,13 +962,82 @@ def gift_budget_page(sets: list[dict], budget: int, canonical: str, today: dt.da
     description = (f"{count_text(len(items))} LEGO do {budget} zł na prezent {occasion}: najwięcej klocków za Twój budżet, "
                    "ceny z polskich sklepów sprawdzane codziennie" + (f", od {pln(min(p for _, p in items))}." if items else "."))
     others = [(f"Prezent do {b} zł", f"prezent/do-{b}-zl/") for b in GIFT_PAGE_BUDGETS if b != budget]
-    links = ([("Kreator prezentu", GIFT_FINDER_PATH)] + others
+    links = ([("Kreator prezentu", GIFT_FINDER_PATH), ("Prezent na święta", CHRISTMAS_PATH)] + others
              + [(f"Kalendarze adwentowe {year}", f"kalendarz-adwentowy-{year}/"), ("LEGO dla dorosłych", "wiek/dorosli/")])
     about = (GIFT_COPY.get(budget, ""),
              "Wiek dziecka i liczbę klocków widać na każdej karcie. Jeśli szukasz zestawu dla konkretnego wieku albo "
              "zainteresowań, użyj kreatora prezentu: dobierze 5 zestawów w Twoim budżecie.")
     return priced_list_page(title, intro, items, canonical, "Dziś nie mamy zestawów w tej cenie.", tuple(p for p in about if p),
                             page_title, gift_budget_faq(items, budget, xmas, year), links, description)
+
+
+CHRISTMAS_BUDGETS = [100, 200, 300, 500]  # sections of the Christmas hub
+CHRISTMAS_PICKS = 4  # sets shown per budget
+
+
+def christmas_faq(year: int) -> list[tuple[str, str]]:
+    return [
+        (f"Do kiedy zamówić LEGO, żeby zdążyło przed świętami {year}?",
+         f"Bezpiecznie jest zamówić do {ORDER_BY_DAY} grudnia. Później też się da, ale kurierzy mają przed Wigilią najwięcej "
+         "paczek, więc sprawdź w sklepie termin dostawy albo wybierz odbiór w sklepie stacjonarnym."),
+        ("Jaki zestaw LEGO kupić dziecku na święta?",
+         "Zacznij od wieku na pudełku: dla 2–5 lat duże klocki DUPLO, od 4–6 lat City, Friends i Disney, od 7–9 lat "
+         "Technic, Star Wars, Ninjago i Minecraft. Jeśli nie wiesz, co wybrać, kreator prezentu dobierze 5 zestawów "
+         "do wieku, budżetu i zainteresowań."),
+        ("Jaki prezent LEGO dla dorosłego pod choinkę?",
+         "Dorośli najczęściej dostają zestawy 18+: kwiaty LEGO, samochody Technic, Icons i budowle z serii Architecture."),
+        ("Czy ceny LEGO spadną przed świętami?",
+         "Zwykle nie. Najniższe ceny są w listopadzie, w czasie Black Friday, a w grudniu wiele zestawów drożeje "
+         "albo znika ze sklepów. Dlatego warto porównać ceny w kilku sklepach przed zakupem."),
+        ("Skąd są ceny?",
+         "Ceny sprawdzamy codziennie w sklepach internetowych i pokazujemy tylko zestawy dostępne w sprzedaży. "
+         "Cena może zmienić się w ciągu dnia, więc przed zakupem sprawdź ją w sklepie."),
+    ]
+
+
+def christmas_page(sets: list[dict], site_url: str, today: dt.date) -> str:
+    """Hub for Christmas gift searches: the best sets per budget, plus links to every gift page."""
+    root = "../"
+    year = today.year
+    sections = []
+    shown: set[str] = set()
+    for budget in CHRISTMAS_BUDGETS:
+        # each budget shows sets above the previous one, so the sections do not repeat each other
+        picks = [(s, p) for s, p in deals.gifts(sets, budget) if s["num"] not in shown][:CHRISTMAS_PICKS]
+        if not picks:
+            continue
+        shown.update(s["num"] for s, _ in picks)
+        notes = {s["num"]: (p, "") for s, p in picks}
+        sections.append(f'<h2>Prezent LEGO do {budget} zł</h2>{card_list(root, [s for s, _ in picks], notes)}'
+                        f'<p><a class="more-link" href="{root}prezent/do-{budget}-zl/">Wszystkie zestawy do {budget} zł →</a></p>')
+    if not sections:
+        sections.append('<p class="meta">Dziś nie mamy cen. Sprawdź jutro, ceny aktualizujemy codziennie.</p>')
+    age_links = " · ".join(f'<a href="{root}wiek/{a}/">{e(age_title(a))}</a>' for a in AGES)
+    budget_links = " · ".join(f'<a href="{root}prezent/do-{b}-zl/">do {b} zł</a>' for b in GIFT_PAGE_BUDGETS)
+    faq = christmas_faq(year)
+    intro = (f"Pomysły na prezent LEGO na święta {year} w każdym budżecie: zestawy z największą liczbą klocków za Twoje pieniądze, "
+             "z cenami z polskich sklepów sprawdzanymi codziennie.")
+    body = f"""{breadcrumbs(root, [("Prezent na święta", None)])}
+    <h1>🎄 Prezent LEGO na święta {year}</h1>
+    <p class="lead">{e(intro)}</p>
+    <p class="xmas-status"><strong>{e(christmas_status(today))}</strong></p>
+    <p><a class="cta" href="{root}{GIFT_FINDER_PATH}">✨ Dobierz prezent w kreatorze: wiek, budżet, zainteresowania</a></p>
+    {"".join(sections)}
+    <section class="about">
+      <h2>Więcej pomysłów na prezent</h2>
+      <p><strong>Według wieku:</strong> {age_links} · <a href="{root}wiek/dorosli/">LEGO dla dorosłych</a></p>
+      <p><strong>Według budżetu:</strong> {budget_links}</p>
+      <p><strong>Na święta:</strong> <a href="{root}kalendarz-adwentowy-{year}/">Kalendarze adwentowe LEGO {year}</a> ·
+        <a href="{root}{FLOWERS_PATH}">Kwiaty LEGO</a> · <a href="{root}promocje/">Promocje dnia</a> ·
+        <a href="{root}{RETIRING_PATH}">Wycofywane wkrótce</a></p>
+      {faq_html(faq)}
+    </section>"""
+    first = next((s for s, _ in deals.gifts(sets, CHRISTMAS_BUDGETS[0]) if s["img"]), None)
+    description = (f"Prezent LEGO na święta {year}: najlepsze zestawy do 100, 200, 300 i 500 zł, kreator prezentu "
+                   "i ceny z polskich sklepów sprawdzane codziennie. Zobacz, do kiedy zamówić przed Wigilią.")
+    return layout(root, f"Prezent LEGO na święta {year} – pomysły do 100, 200, 300 zł | {SITE_NAME}", description,
+                  f"{site_url}/{CHRISTMAS_PATH}", body, jsonld={"@context": "https://schema.org", **faq_jsonld(faq)},
+                  image=first["img"] if first else "")
 
 
 def retiring_page(sets: list[dict], site_url: str, eur_rate: float | None, today: dt.date) -> str:
@@ -1096,6 +1202,7 @@ def build(sets: list[dict], out_dir: str, site_url: str = DEFAULT_SITE_URL, affi
     publish(RETIRING_PATH, retiring_page(sets, site_url, eur_rate, dt.date.today()))
     publish("o-stronie/", about_page(site_url, shops or [], affiliates))
     publish(GIFT_FINDER_PATH, gift_finder_page(site_url))
+    publish(CHRISTMAS_PATH, christmas_page(sets, site_url, dt.date.today()))
     for rel, content in seasonal_pages(sets, site_url, dt.date.today().year).items():
         publish(rel, content)
 
@@ -1110,7 +1217,7 @@ def build(sets: list[dict], out_dir: str, site_url: str = DEFAULT_SITE_URL, affi
     with open(index_path, encoding="utf-8") as f:
         index = f.read()
     index = (index.replace("<!-- BROWSE -->", browse_nav(themes)).replace("<!-- QUICKNAV -->", quick_nav(""))
-             .replace("<!-- BFBANNER -->", black_friday_banner("", dt.date.today())).replace("{{SITE_URL}}", site_url)
+             .replace("<!-- BFBANNER -->", season_banner("", dt.date.today())).replace("{{SITE_URL}}", site_url)
              .replace("<!-- DISCLOSURE -->", e(DISCLOSURE)))
     with open(index_path, "w", encoding="utf-8") as f:
         f.write(index)
