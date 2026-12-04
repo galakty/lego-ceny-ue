@@ -114,20 +114,59 @@ def scrape_product(p: dict, shop: dict, today: str, rates: dict) -> tuple[dict |
     return row, {**_key(p), "status": "ok", "detail": f"{offer.price} {offer.currency}"}
 
 
-def scrape_shop(products: list[dict], shop: dict, today: str, rates: dict, delay: float) -> tuple[list, list]:
+RETRY_PAUSE = 60.0   # seconds before the second pass over failed pages, so a shop that hiccupped can recover
+RETRY_GIVE_UP = 10   # stop the second pass when this many retries in a row fail: the shop is down or blocking us
+
+
+def is_transient(detail: str) -> bool:
+    """Errors worth a second try: timeouts, dropped connections, rate limits and server errors.
+    A 403 or 404 usually stays the same on a retry, so those pages are not fetched again."""
+    if detail.startswith("HTTP Error "):
+        code = detail[len("HTTP Error "):].split(":")[0]
+        return code == "429" or code.startswith("5")
+    return not detail.startswith("no exchange rate")
+
+
+def scrape_shop(products: list[dict], shop: dict, today: str, rates: dict, delay: float,
+                retry_pause: float = RETRY_PAUSE) -> tuple[list, list]:
     rows, report = [], []
+
+    failed = []  # (report index, product) of pages that failed in a way a retry may fix
     for p in products:
         started = time.monotonic()
         row, rep = scrape_product(p, shop, today, rates)
         report.append(rep)
         if row:
             rows.append(row)
+        elif rep["status"] == "error" and is_transient(rep["detail"]):
+            failed.append((len(report) - 1, p))
         print(f"{p['set_num']} @ {p['shop']}: {rep['status']} {rep['detail']}")
         # `delay` is the gap between the starts of two requests to the shop, so slow pages do not add to it
         time.sleep(max(0.0, delay - (time.monotonic() - started)))
+
+    # second pass: single timeouts are common (Planeta Klocków lost 150-200 pages a day to them in Nov 2026)
+    retried = recovered = 0
+    if failed:
+        time.sleep(retry_pause)
+        streak = 0
+        for i, p in failed:
+            if streak >= RETRY_GIVE_UP:
+                break
+            row, rep = scrape_product(p, shop, today, rates)
+            retried += 1
+            if row:
+                rows.append(row)
+                report[i] = rep
+                recovered += 1
+                streak = 0
+            else:
+                streak += 1
+            print(f"retry {p['set_num']} @ {p['shop']}: {rep['status']} {rep['detail']}")
+            time.sleep(delay)
     ok = len(rows)
     errors = [r["detail"] for r in report if r["status"] != "ok"]
-    msg = f"{shop['id']}: {ok}/{len(products)} prices" + (f", e.g. {errors[0][:120]}" if errors else "")
+    retry_note = f", recovered {recovered}/{retried} on retry" if retried else ""
+    msg = f"{shop['id']}: {ok}/{len(products)} prices{retry_note}" + (f", e.g. {errors[0][:120]}" if errors else "")
     (notice if ok else warn)(msg)
     return rows, report
 
