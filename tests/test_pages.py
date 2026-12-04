@@ -135,6 +135,10 @@ class BuildTest(unittest.TestCase):
         self.assertNotIn(pages.NOINDEX_META, page)  # the FAQ is worth indexing even on a day without deals
         self.assertIn("black-friday/</loc>", self.read("sitemap.xml"))
 
+    def test_indexnow_key_file(self):
+        from lego_prices import indexnow
+        self.assertEqual(self.read(indexnow.KEY_FILE), indexnow.KEY)
+
     def test_christmas_hub_page(self):
         page = self.read("prezent-na-swieta/index.html")
         self.assertIn(f"<h1>🎄 Prezent LEGO na święta {dt.date.today().year}</h1>", page)

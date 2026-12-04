@@ -12,7 +12,7 @@ import re
 import unicodedata
 from urllib.parse import urlencode
 
-from . import deals
+from . import deals, indexnow
 from .affiliates import search_links
 
 DEFAULT_SITE_URL = "https://klockownik.pl"
@@ -1224,6 +1224,7 @@ def build(sets: list[dict], out_dir: str, site_url: str = DEFAULT_SITE_URL, affi
 
     urls += set_urls
     sitemap = "".join(f"<url><loc>{e(site_url)}/{u}</loc><lastmod>{m}</lastmod></url>" for u, m in urls)
+    write(out_dir, indexnow.KEY_FILE, indexnow.KEY)
     write(out_dir, "robots.txt", f"User-agent: *\nAllow: /\nDisallow: /rolki/\n\nSitemap: {site_url}/sitemap.xml\n")
     write(out_dir, "sitemap.xml",
           f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sitemap}</urlset>\n')

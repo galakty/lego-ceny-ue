@@ -4,9 +4,9 @@ import sys
 import csv
 import json
 
-from . import brickset, catalog, discover, reels, scrape, site
+from . import brickset, catalog, discover, indexnow, reels, scrape, site
 
-USAGE = "Usage: python -m lego_prices [scrape | catalog | ages | site | reels | discover | probe URL...]"
+USAGE = "Usage: python -m lego_prices [scrape | catalog | ages | site | reels | indexnow | discover | probe URL...]"
 
 
 def notice(msg: str) -> None:
@@ -29,6 +29,8 @@ if __name__ == "__main__":
         notice(f"Built site: {site.build()}")
     elif cmd == "reels":
         notice(reels.build())
+    elif cmd == "indexnow":
+        notice(indexnow.submit(os.environ.get("SITE_URL", "https://klockownik.pl")))
     elif cmd == "discover":
         set_nums = catalog_set_nums()
         with open("data/shops.json", encoding="utf-8") as f:
