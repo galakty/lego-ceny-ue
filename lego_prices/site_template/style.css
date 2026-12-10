@@ -133,6 +133,12 @@ a.card { text-decoration: none; color: inherit; }
 .shop-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .shop-btn { display: inline-block; padding: 10px 16px; border-radius: 8px; background: var(--accent); color: var(--accent-ink); font-weight: 600; text-decoration: none; }
 .shop-btn:hover { filter: brightness(0.95); }
+.no-price { margin: 8px 0 12px; padding: 16px; border: 2px solid var(--accent); border-radius: 12px; }
+.no-price p:first-child { margin-top: 0; }
+.shop-btn.primary { display: block; text-align: center; padding: 16px 20px; font-size: 1.15rem; border-radius: 10px; }
+.shop-links.secondary { margin-top: 12px; }
+.shop-links.secondary .shop-btn { background: transparent; color: inherit; border: 1px solid var(--line, #ccc); padding: 8px 12px; font-size: 0.9rem; }
+@media (min-width: 640px) { .shop-btn.primary { display: inline-block; min-width: 320px; } }
 .low30 { font-size: 0.8rem; color: var(--muted); }
 .low30.best { color: var(--good); font-weight: 600; }
 .price-summary { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 8px 0 12px; }

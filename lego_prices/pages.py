@@ -393,6 +393,23 @@ def affiliate_buttons(s: dict, affiliates: dict) -> str:
     return f'<p class="shop-links">{links}</p>' if links else ""
 
 
+PRIMARY_AFFILIATE = "amazon"  # the main call to action on pages without prices: Amazon.pl needs sales to keep the account
+
+
+def no_price_cta(s: dict, affiliates: dict) -> str:
+    """Instead of an empty offers table: one big button to the main partner, the others as smaller buttons below.
+    Only for sets without any shop price, so the partner never competes with a cheaper offer on the same page."""
+    if not affiliates:
+        return '<p class="meta">Nie mamy jeszcze ceny z porównywanych sklepów. Dodajemy kolejne sklepy.</p>'
+    key = PRIMARY_AFFILIATE if PRIMARY_AFFILIATE in affiliates else next(iter(affiliates))
+    (name, url), = search_links(s["num"], {key: affiliates[key]})
+    others = affiliate_buttons(s, {k: v for k, v in affiliates.items() if k != key})
+    return (f'<div class="no-price">'
+            f'<p>Nie mamy jeszcze ceny LEGO {e(s["num"])} z porównywanych sklepów. Sprawdź aktualną cenę u partnera:</p>'
+            f'<a class="shop-btn primary" href="{e(url)}" rel="sponsored nofollow noopener" target="_blank">Sprawdź cenę na {e(name)}</a>'
+            f'{others.replace("shop-links", "shop-links secondary") if others else ""}</div>')
+
+
 def price_summary(s: dict, cost: float) -> str:
     """Box above the offers table: cheapest price now, per piece, and the 30-day low."""
     items = [f'<div><span class="meta">Najniższa cena teraz</span><strong>{pln(cost)}</strong></div>']
@@ -542,8 +559,7 @@ def set_page(s: dict, related: list[dict], site_url: str, affiliates: dict | Non
                   f'<p class="meta">Ceny z {e(s["offers"][0]["date"])}. Aktualizujemy je codziennie.</p>')
         offers = price_summary(s, cost) + offers
     else:
-        offers = ('<p class="meta">Nie mamy jeszcze ceny z porównywanych sklepów.'
-                  + (' Sprawdź aktualną cenę:</p>' if affiliates else ' Dodajemy kolejne sklepy.</p>'))
+        offers = no_price_cta(s, affiliates or {})
     ref = f'<p class="meta">Cena katalogowa LEGO w Niemczech: {s["lego_de_eur"]:.2f} EUR</p>'.replace(".", ",") if s["lego_de_eur"] else ""
     if s.get("exit_date") and s["exit_date"] >= dt.date.today().isoformat():
         ref += (f'<p class="meta retiring">⏳ LEGO planuje wycofać ten zestaw: {month_text(s["exit_date"])}. '
@@ -562,7 +578,7 @@ def set_page(s: dict, related: list[dict], site_url: str, affiliates: dict | Non
       </div>
       <h2>Ceny</h2>
       {offers}
-      {affiliate_buttons(s, affiliates or {})}
+      {affiliate_buttons(s, affiliates or {}) if s["offers"] else ""}
       {price_chart(s["history"])}
       <section class="about">
         {faq_html(faq, f"Najczęstsze pytania o LEGO {s['num']}")}

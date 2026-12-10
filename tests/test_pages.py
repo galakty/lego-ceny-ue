@@ -295,10 +295,20 @@ class AffiliateTest(unittest.TestCase):
                 page = f.read()
             self.assertIn('href="https://www.amazon.pl/s?k=LEGO+60510&amp;tag=klockownik-21" rel="sponsored nofollow noopener"', page)
             self.assertIn("Jako partner Amazon", page)
-            self.assertIn("Sprawdź aktualną cenę:", page)
+            # no shop price: Amazon.pl is the big primary button, the other partners are secondary
+            self.assertIn('<a class="shop-btn primary" href="https://www.amazon.pl/s?k=LEGO+60510&amp;tag=klockownik-21"', page)
+            self.assertIn("Sprawdź cenę na Amazon.pl</a>", page)
+            self.assertIn('<p class="shop-links secondary"><a class="shop-btn" href="https://allegro.pl/', page)
+            self.assertEqual(page.count("Sprawdź na Amazon.pl"), 0)
             with open(os.path.join(out, "wiek/6/index.html"), encoding="utf-8") as f:
                 self.assertIn("Sprawdź cenę na Amazon.pl i Allegro →", f.read())
             with open(os.path.join(out, "index.html"), encoding="utf-8") as f:
                 self.assertIn("Jako partner Amazon", f.read())
         finally:
             shutil.rmtree(out)
+
+    def test_set_page_with_prices_keeps_plain_buttons(self):
+        page = pages.set_page(make_set("60510", 252, 5, offers=[OFFER]), [], "https://example.org", self.programs)
+        self.assertNotIn("shop-btn primary", page)
+        self.assertNotIn("no-price", page)
+        self.assertIn("Sprawdź na Amazon.pl</a>", page)
