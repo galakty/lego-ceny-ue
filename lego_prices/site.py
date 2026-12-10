@@ -125,7 +125,7 @@ def build(data_dir: str = "data", out_dir: str = "site") -> str:
     programs = affiliates.load(os.path.join(data_dir, "affiliates.json"))
     with open(os.path.join(out_dir, "config.js"), "w", encoding="utf-8") as f:
         # the browser search builds the same affiliate links as the static pages
-        config = [{k: a[k] for k in ("name", "search_url", "query_param", "params")} for a in programs.values()]
+        config = [{"key": key, **{k: a[k] for k in ("name", "search_url", "query_param", "params")}} for key, a in programs.items()]
         f.write(f"window.AFFILIATES = {json.dumps(config, ensure_ascii=False)};\n")
     try:
         eur_rate = fx.load_rates(os.path.join(data_dir, "fx_rates.json"), attempts=2)["EUR"]

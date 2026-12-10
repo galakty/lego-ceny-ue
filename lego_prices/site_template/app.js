@@ -167,7 +167,7 @@ function noPriceLabel() {
 }
 
 function offersTable(s) {
-  if (!s.offers.length) return el("p", { class: "meta" }, "Nie mamy jeszcze ceny z porównywanych sklepów. Sprawdź aktualną cenę:");
+  if (!s.offers.length) return noPriceCta(s);
   const rows = s.offers.map((o, i) => el("tr", { class: i === 0 ? "best" : null },
     el("td", {}, el("a", { href: o.url, target: "_blank", rel: o.sponsored ? "sponsored noopener nofollow" : "noopener nofollow" }, o.shop)),
     el("td", {}, o.country),
@@ -181,13 +181,28 @@ function offersTable(s) {
     el("tbody", {}, ...rows)));
 }
 
-function affiliateLinks(s) {
-  const programs = window.AFFILIATES || [];
+function affiliateUrl(a, s) {
+  return `${a.search_url}?${new URLSearchParams({ [a.query_param]: `LEGO ${s.num}`, ...a.params })}`;
+}
+
+function affiliateLinks(s, programs = window.AFFILIATES || [], cls = "shop-links") {
   if (!programs.length) return null;
-  return el("p", { class: "shop-links" }, ...programs.map((a) => {
-    const url = `${a.search_url}?${new URLSearchParams({ [a.query_param]: `LEGO ${s.num}`, ...a.params })}`;
-    return el("a", { class: "shop-btn", href: url, rel: "sponsored nofollow noopener", target: "_blank" }, `Sprawdź na ${a.name}`);
-  }));
+  return el("p", { class: cls }, ...programs.map((a) =>
+    el("a", { class: "shop-btn", href: affiliateUrl(a, s), rel: "sponsored nofollow noopener", target: "_blank" }, `Sprawdź na ${a.name}`)));
+}
+
+// same as the static set pages: without any shop price, one big button to the main partner (Amazon.pl), the rest smaller
+const PRIMARY_AFFILIATE = "amazon";
+
+function noPriceCta(s) {
+  const programs = window.AFFILIATES || [];
+  if (!programs.length) return el("p", { class: "meta" }, "Nie mamy jeszcze ceny z porównywanych sklepów. Dodajemy kolejne sklepy.");
+  const primary = programs.find((a) => a.key === PRIMARY_AFFILIATE) || programs[0];
+  return el("div", { class: "no-price" },
+    el("p", {}, `Nie mamy jeszcze ceny LEGO ${s.num} z porównywanych sklepów. Sprawdź aktualną cenę u partnera:`),
+    el("a", { class: "shop-btn primary", href: affiliateUrl(primary, s), rel: "sponsored nofollow noopener", target: "_blank" },
+      `Sprawdź cenę na ${primary.name}`),
+    affiliateLinks(s, programs.filter((a) => a !== primary), "shop-links secondary"));
 }
 
 function openDetail(s) {
@@ -206,7 +221,7 @@ function openDetail(s) {
       close),
     priceSummary(s),
     offersTable(s),
-    affiliateLinks(s),
+    s.offers.length ? affiliateLinks(s) : null,
     historyChart(s.history)));
   els.detail.showModal();
 }
