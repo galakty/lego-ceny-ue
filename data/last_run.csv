@@ -99,7 +99,7 @@ set_num,shop,status,detail
 10964,mediamarkt-pl,ok,19.99 PLN
 10965,mediamarkt-pl,ok,29.99 PLN
 10966,mediamarkt-pl,ok,137.99 PLN
-10967,mediamarkt-pl,ok,49.12 PLN
+10967,mediamarkt-pl,ok,49.08 PLN
 10968,mediamarkt-pl,ok,69.99 PLN
 10969,mediamarkt-pl,ok,92.99 PLN
 10971,mediamarkt-pl,ok,33.99 PLN
@@ -133,7 +133,7 @@ set_num,shop,status,detail
 11024,mediamarkt-pl,ok,58.89 PLN
 11025,mediamarkt-pl,ok,44.2 PLN
 11026,mediamarkt-pl,ok,44.86 PLN
-11027,mediamarkt-pl,ok,98.29 PLN
+11027,mediamarkt-pl,ok,98.21 PLN
 11028,mediamarkt-pl,ok,74.99 PLN
 11029,mediamarkt-pl,ok,187.99 PLN
 11030,mediamarkt-pl,ok,219.0 PLN
@@ -170,7 +170,7 @@ set_num,shop,status,detail
 11510,mediamarkt-pl,ok,176.99 PLN
 11511,mediamarkt-pl,ok,145.99 PLN
 21057,mediamarkt-pl,ok,209.99 PLN
-21060,mediamarkt-pl,ok,822.37 PLN
+21060,mediamarkt-pl,ok,821.74 PLN
 21061,mediamarkt-pl,ok,887.0 PLN
 21062,mediamarkt-pl,ok,683.99 PLN
 21063,mediamarkt-pl,ok,1126.99 PLN
@@ -208,7 +208,7 @@ set_num,shop,status,detail
 21253,mediamarkt-pl,ok,74.99 PLN
 21254,mediamarkt-pl,ok,80.99 PLN
 21255,mediamarkt-pl,ok,222.54 PLN
-21256,mediamarkt-pl,ok,306.12 PLN
+21256,mediamarkt-pl,ok,305.89 PLN
 21257,mediamarkt-pl,ok,169.99 PLN
 21260,mediamarkt-pl,ok,173.38 PLN
 21263,mediamarkt-pl,error,HTTP Error 410: Gone
@@ -304,11 +304,11 @@ set_num,shop,status,detail
 30677,mediamarkt-pl,ok,24.54 PLN
 30679,mediamarkt-pl,ok,24.54 PLN
 30680,mediamarkt-pl,ok,24.54 PLN
-30682,mediamarkt-pl,ok,24.54 PLN
+30682,mediamarkt-pl,ok,24.52 PLN
 30685,mediamarkt-pl,ok,24.54 PLN
 30686,mediamarkt-pl,ok,24.54 PLN
 30690,mediamarkt-pl,ok,24.49 PLN
-30691,mediamarkt-pl,ok,24.54 PLN
+30691,mediamarkt-pl,ok,24.52 PLN
 30692,mediamarkt-pl,ok,19.99 PLN
 30693,mediamarkt-pl,ok,24.09 PLN
 30695,mediamarkt-pl,ok,24.54 PLN
@@ -349,7 +349,7 @@ set_num,shop,status,detail
 31137,mediamarkt-pl,ok,183.21 PLN
 31139,mediamarkt-pl,ok,187.99 PLN
 31140,mediamarkt-pl,ok,26.99 PLN
-31141,mediamarkt-pl,ok,724.03 PLN
+31141,mediamarkt-pl,ok,723.48 PLN
 31145,mediamarkt-pl,ok,49.0 PLN
 31146,mediamarkt-pl,ok,167.91 PLN
 31147,mediamarkt-pl,ok,67.99 PLN
@@ -432,7 +432,7 @@ set_num,shop,status,detail
 40602,mediamarkt-pl,ok,207.79 PLN
 40613,mediamarkt-pl,ok,281.54 PLN
 40616,mediamarkt-pl,ok,183.07 PLN
-40617,mediamarkt-pl,ok,183.21 PLN
+40617,mediamarkt-pl,ok,183.07 PLN
 40618,mediamarkt-pl,ok,183.21 PLN
 40620,mediamarkt-pl,ok,158.51 PLN
 40621,mediamarkt-pl,ok,183.07 PLN
@@ -463,11 +463,11 @@ set_num,shop,status,detail
 40779,mediamarkt-pl,ok,98.29 PLN
 40783,mediamarkt-pl,ok,232.38 PLN
 40785,mediamarkt-pl,ok,207.79 PLN
-40788,mediamarkt-pl,ok,330.71 PLN
+40788,mediamarkt-pl,ok,330.45 PLN
 40798,mediamarkt-pl,ok,98.29 PLN
 40799,mediamarkt-pl,ok,281.54 PLN
 40806,mediamarkt-pl,ok,286.46 PLN
-40809,mediamarkt-pl,ok,202.88 PLN
+40809,mediamarkt-pl,ok,202.72 PLN
 40811,mediamarkt-pl,ok,63.91 PLN
 40812,mediamarkt-pl,ok,59.09 PLN
 40816,mediamarkt-pl,ok,86.5 PLN
@@ -600,7 +600,7 @@ set_num,shop,status,detail
 42123,mediamarkt-pl,ok,197.99 PLN
 42128,mediamarkt-pl,ok,1510.69 PLN
 42129,mediamarkt-pl,ok,1658.19 PLN
-42130,mediamarkt-pl,ok,1411.99 PLN
+42130,mediamarkt-pl,ok,1196.99 PLN
 42132,mediamarkt-pl,ok,30.99 PLN
 42133,mediamarkt-pl,ok,39.99 PLN
 42134,mediamarkt-pl,ok,74.99 PLN
@@ -622,13 +622,13 @@ set_num,shop,status,detail
 42154,mediamarkt-pl,ok,625.7 PLN
 42155,mediamarkt-pl,ok,306.12 PLN
 42156,mediamarkt-pl,ok,1019.03 PLN
-42160,mediamarkt-pl,ok,871.53 PLN
-42166,mediamarkt-pl,ok,168.46 PLN
+42160,mediamarkt-pl,ok,870.87 PLN
+42166,mediamarkt-pl,ok,168.33 PLN
 42167,mediamarkt-pl,ok,207.79 PLN
 42169,mediamarkt-pl,ok,296.29 PLN
 42171,mediamarkt-pl,ok,780.99 PLN
-42172,mediamarkt-pl,ok,1584.93 PLN
-42173,mediamarkt-pl,ok,296.29 PLN
+42172,mediamarkt-pl,ok,1610.53 PLN
+42173,mediamarkt-pl,ok,296.06 PLN
 42198,mediamarkt-pl,ok,173.24 PLN
 42199,mediamarkt-pl,ok,97.99 PLN
 42200,mediamarkt-pl,ok,167.99 PLN
@@ -664,7 +664,7 @@ set_num,shop,status,detail
 42238,mediamarkt-pl,ok,247.13 PLN
 42239,mediamarkt-pl,ok,640.77 PLN
 42240,mediamarkt-pl,ok,780.41 PLN
-42610,mediamarkt-pl,ok,98.29 PLN
+42610,mediamarkt-pl,ok,98.21 PLN
 42612,mediamarkt-pl,ok,29.99 PLN
 42614,mediamarkt-pl,ok,247.99 PLN
 42616,mediamarkt-pl,ok,355.29 PLN
@@ -722,7 +722,7 @@ set_num,shop,status,detail
 43114,mediamarkt-pl,ok,207.79 PLN
 43115,mediamarkt-pl,ok,281.54 PLN
 43179,mediamarkt-pl,ok,1264.86 PLN
-43181,mediamarkt-pl,ok,503.32 PLN
+43181,mediamarkt-pl,ok,502.94 PLN
 43185,mediamarkt-pl,ok,281.54 PLN
 43189,mediamarkt-pl,ok,79.99 PLN
 43195,mediamarkt-pl,ok,229.99 PLN
@@ -778,7 +778,7 @@ set_num,shop,status,detail
 43301,mediamarkt-pl,ok,512.92 PLN
 43303,mediamarkt-pl,ok,51.0 PLN
 43304,mediamarkt-pl,ok,182.99 PLN
-45345,mediamarkt-pl,ok,2248.18 PLN
+45345,mediamarkt-pl,ok,2246.46 PLN
 60241,mediamarkt-pl,ok,39.99 PLN
 60245,mediamarkt-pl,ok,167.99 PLN
 60247,mediamarkt-pl,ok,39.99 PLN
@@ -798,7 +798,7 @@ set_num,shop,status,detail
 60283,mediamarkt-pl,ok,64.99 PLN
 60287,mediamarkt-pl,ok,79.99 PLN
 60293,mediamarkt-pl,ok,183.21 PLN
-60294,mediamarkt-pl,ok,330.71 PLN
+60294,mediamarkt-pl,ok,330.45 PLN
 60296,mediamarkt-pl,ok,29.99 PLN
 60297,mediamarkt-pl,ok,29.99 PLN
 60299,mediamarkt-pl,ok,158.63 PLN
@@ -1014,7 +1014,7 @@ set_num,shop,status,detail
 71804,mediamarkt-pl,ok,73.7 PLN
 71805,mediamarkt-pl,ok,49.08 PLN
 71813,mediamarkt-pl,ok,723.48 PLN
-71816,mediamarkt-pl,ok,49.12 PLN
+71816,mediamarkt-pl,ok,49.08 PLN
 71819,mediamarkt-pl,ok,724.03 PLN
 71826,mediamarkt-pl,ok,59.97 PLN
 71828,mediamarkt-pl,ok,67.99 PLN
@@ -1022,7 +1022,7 @@ set_num,shop,status,detail
 71834,mediamarkt-pl,ok,526.97 PLN
 71844,mediamarkt-pl,ok,477.99 PLN
 71846,mediamarkt-pl,ok,580.99 PLN
-71847,mediamarkt-pl,ok,772.99 PLN
+71847,mediamarkt-pl,ok,772.61 PLN
 71849,mediamarkt-pl,ok,34.99 PLN
 71850,mediamarkt-pl,ok,29.99 PLN
 71853,mediamarkt-pl,ok,79.43 PLN
@@ -1144,7 +1144,7 @@ set_num,shop,status,detail
 75447,mediamarkt-pl,ok,518.99 PLN
 75448,mediamarkt-pl,ok,75.5 PLN
 75449,mediamarkt-pl,ok,81.0 PLN
-75451,mediamarkt-pl,ok,180.3 PLN
+75451,mediamarkt-pl,ok,180.6 PLN
 75452,mediamarkt-pl,ok,279.99 PLN
 75453,mediamarkt-pl,ok,679.0 PLN
 75454,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Star Wars 75454 AT-AT Resztek Imperium z INT-4 75454 X | sprawdź cen', 1027643 chars)"
@@ -1200,7 +1200,7 @@ set_num,shop,status,detail
 76225,mediamarkt-pl,ok,97.99 PLN
 76226,mediamarkt-pl,ok,107.99 PLN
 76230,mediamarkt-pl,ok,92.99 PLN
-76231,mediamarkt-pl,ok,207.79 PLN
+76231,mediamarkt-pl,ok,207.63 PLN
 76232,mediamarkt-pl,ok,502.79 PLN
 76241,mediamarkt-pl,ok,59.99 PLN
 76242,mediamarkt-pl,ok,59.99 PLN
@@ -1226,17 +1226,17 @@ set_num,shop,status,detail
 76319,mediamarkt-pl,ok,145.99 PLN
 76324,mediamarkt-pl,ok,772.61 PLN
 76330,mediamarkt-pl,ok,283.21 PLN
-76331,mediamarkt-pl,ok,126.58 PLN
+76331,mediamarkt-pl,ok,126.71 PLN
 76332,mediamarkt-pl,ok,119.99 PLN
-76333,mediamarkt-pl,ok,157.35 PLN
+76333,mediamarkt-pl,ok,160.67 PLN
 76334,mediamarkt-pl,ok,143.88 PLN
-76335,mediamarkt-pl,ok,44.2 PLN
+76335,mediamarkt-pl,ok,44.17 PLN
 76336,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Marvel Super Heroes 76336 | Spider-Man w samochodzie kontra zvenomow', 1050457 chars)"
 76337,mediamarkt-pl,ok,144.43 PLN
-76338,mediamarkt-pl,ok,163.54 PLN
+76338,mediamarkt-pl,ok,163.42 PLN
 76339,mediamarkt-pl,ok,251.0 PLN
 76341,mediamarkt-pl,ok,228.99 PLN
-76342,mediamarkt-pl,ok,497.87 PLN
+76342,mediamarkt-pl,ok,497.49 PLN
 76343,mediamarkt-pl,ok,326.01 PLN
 76346,mediamarkt-pl,ok,353.0 PLN
 76347,mediamarkt-pl,ok,286.46 PLN
@@ -1285,7 +1285,7 @@ set_num,shop,status,detail
 76470,mediamarkt-pl,ok,275.0 PLN
 76471,mediamarkt-pl,ok,326.99 PLN
 76474,mediamarkt-pl,ok,346.07 PLN
-76475,mediamarkt-pl,ok,128.99 PLN
+76475,mediamarkt-pl,ok,124.74 PLN
 76784,mediamarkt-pl,ok,158.63 PLN
 76787,mediamarkt-pl,ok,147.99 PLN
 76788,mediamarkt-pl,ok,252.25 PLN
@@ -1311,7 +1311,7 @@ set_num,shop,status,detail
 76924,mediamarkt-pl,ok,213.99 PLN
 76925,mediamarkt-pl,ok,330.71 PLN
 76935,mediamarkt-pl,ok,167.99 PLN
-76939,mediamarkt-pl,ok,256.96 PLN
+76939,mediamarkt-pl,ok,256.76 PLN
 76941,mediamarkt-pl,ok,239.99 PLN
 76943,mediamarkt-pl,ok,148.68 PLN
 76944,mediamarkt-pl,ok,177.99 PLN
@@ -1355,9 +1355,9 @@ set_num,shop,status,detail
 77077,mediamarkt-pl,ok,381.99 PLN
 77078,mediamarkt-pl,ok,923.24 PLN
 77080,mediamarkt-pl,ok,151.99 PLN
-77081,mediamarkt-pl,ok,346.07 PLN
+77081,mediamarkt-pl,ok,347.46 PLN
 77082,mediamarkt-pl,ok,715.99 PLN
-77117,mediamarkt-pl,ok,49.12 PLN
+77117,mediamarkt-pl,ok,49.08 PLN
 77118,mediamarkt-pl,ok,232.38 PLN
 77119,mediamarkt-pl,ok,110.0 PLN
 77237,mediamarkt-pl,ok,84.99 PLN
@@ -1366,11 +1366,11 @@ set_num,shop,status,detail
 77240,mediamarkt-pl,ok,116.99 PLN
 77242,mediamarkt-pl,ok,77.99 PLN
 77243,mediamarkt-pl,ok,74.99 PLN
-77244,mediamarkt-pl,ok,102.41 PLN
+77244,mediamarkt-pl,ok,102.68 PLN
 77245,mediamarkt-pl,ok,94.99 PLN
 77246,mediamarkt-pl,ok,101.99 PLN
 77248,mediamarkt-pl,ok,100.99 PLN
-77249,mediamarkt-pl,ok,98.03 PLN
+77249,mediamarkt-pl,ok,100.99 PLN
 77250,mediamarkt-pl,ok,81.99 PLN
 77251,mediamarkt-pl,ok,104.99 PLN
 77253,mediamarkt-pl,ok,84.99 PLN
@@ -1389,7 +1389,7 @@ set_num,shop,status,detail
 77978,mediamarkt-pl,ok,110.13 PLN
 77982,mediamarkt-pl,ok,251.81 PLN
 77983,mediamarkt-pl,ok,453.62 PLN
-77985,mediamarkt-pl,ok,356.23 PLN
+77985,mediamarkt-pl,ok,360.99 PLN
 80108,mediamarkt-pl,ok,478.21 PLN
 80109,mediamarkt-pl,ok,773.2 PLN
 80116,mediamarkt-pl,ok,576.1 PLN
