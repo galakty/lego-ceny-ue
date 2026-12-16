@@ -10,6 +10,7 @@ import csv
 import datetime as dt
 import json
 import os
+import time
 import urllib.parse
 
 from .net import fetch
@@ -51,19 +52,42 @@ def fetch_year(api_key: str, year: int) -> list[dict]:
         page += 1
 
 
-def download(path: str, min_year: int = 2020) -> int | None:
-    """Returns the number of sets saved, or None when no API key is configured."""
+# The site is rebuilt several times a day, but Brickset allows only about 100 getSets
+# calls a day and a full refresh takes a couple of dozen, so a cached copy younger
+# than this is reused instead of downloading again.
+MAX_AGE_HOURS = 20
+
+
+def count_rows(path: str) -> int:
+    with open(path, newline="", encoding="utf-8") as f:
+        return sum(1 for _ in csv.DictReader(f))
+
+
+def download(path: str, min_year: int = 2020, max_age_hours: float = MAX_AGE_HOURS) -> tuple[int, str] | None:
+    """Returns (number of sets, how they were obtained), or None when no API key is configured.
+
+    A fresh cached file is reused; when the API fails (e.g. the daily limit is
+    exceeded) an older cached file is kept so the site still builds.
+    """
     api_key = os.environ.get("BRICKSET_API_KEY")
     if not api_key:
         return None
-    rows = []
-    for year in range(min_year, dt.date.today().year + 2):  # next year's sets are announced early
-        rows += fetch_year(api_key, year)
+    cached = os.path.exists(path)
+    if cached and time.time() - os.path.getmtime(path) < max_age_hours * 3600:
+        return count_rows(path), "cached"
+    try:
+        rows = []
+        for year in range(min_year, dt.date.today().year + 2):  # next year's sets are announced early
+            rows += fetch_year(api_key, year)
+    except Exception as e:  # noqa: BLE001 - any API or network failure
+        if not cached:
+            raise
+        return count_rows(path), f"stale cache kept ({e})"
     with open(path, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=FIELDS)
         writer.writeheader()
         writer.writerows(rows)
-    return len(rows)
+    return len(rows), "downloaded"
 
 
 def load(path: str) -> dict[str, dict]:

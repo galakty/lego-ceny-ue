@@ -23,8 +23,9 @@ if __name__ == "__main__":
     elif cmd == "catalog":
         print(f"Saved {catalog.download_catalog('data/sets.csv')} sets")
     elif cmd == "ages":
-        count = brickset.download("data/brickset.csv")
-        print("BRICKSET_API_KEY not set, skipping ages" if count is None else f"Saved ages for {count} sets")
+        result = brickset.download("data/brickset.csv")
+        notice("BRICKSET_API_KEY not set, skipping ages" if result is None
+               else f"Brickset ages for {result[0]} sets: {result[1]}")
     elif cmd == "site":
         notice(f"Built site: {site.build()}")
     elif cmd == "reels":
