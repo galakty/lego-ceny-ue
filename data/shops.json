@@ -149,6 +149,32 @@
         "url_filter": "lego"
       },
       "affiliate_link": "https://webep1.com/c/12727/6ae0d697800db2fb66cf961b?fid=6ae0e081800db2fb66cf961c&r={url_b64}"
+    },
+    {
+      "id": "taniaksiazka-pl",
+      "name": "TaniaKsiazka.pl",
+      "country": "PL",
+      "currency": "PLN",
+      "ships_to_pl": true,
+      "shipping_to_pl": null,
+      "free_shipping_from": null,
+      "discover": {
+        "base_url": "https://www.taniaksiazka.pl",
+        "url_filter": "lego"
+      }
+    },
+    {
+      "id": "morele-pl",
+      "name": "Morele",
+      "country": "PL",
+      "currency": "PLN",
+      "ships_to_pl": true,
+      "shipping_to_pl": null,
+      "free_shipping_from": null,
+      "discover": {
+        "base_url": "https://www.morele.net",
+        "url_filter": "[/-]lego-"
+      }
     }
   ]
 }
