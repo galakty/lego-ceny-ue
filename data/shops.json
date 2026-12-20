@@ -161,7 +161,10 @@
       "discover": {
         "base_url": "https://www.taniaksiazka.pl",
         "url_filter": "^(?!.*/pakiet-).*[/-]lego-"
-      }
+      },
+      "affiliate_link": "https://webep1.com/c/400/6ae0d697800db2fb66cf961b?fid=b540a017-2665-4ed6-8202-cec484fe78de&pid={pid}&r={url_b64url}",
+      "affiliate_pid": "-p-(\\d+)\\.html",
+      "affiliate_url_params": "utm_source=pp&utm_medium=cps&utm_campaign=webepartners"
     },
     {
       "id": "morele-pl",
