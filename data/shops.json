@@ -160,7 +160,7 @@
       "free_shipping_from": null,
       "discover": {
         "base_url": "https://www.taniaksiazka.pl",
-        "url_filter": "lego"
+        "url_filter": "^(?!.*/pakiet-).*[/-]lego-"
       }
     },
     {
