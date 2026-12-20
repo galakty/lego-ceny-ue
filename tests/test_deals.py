@@ -143,3 +143,46 @@ class PriceNotesTest(unittest.TestCase):
         self.assertIn("Najniżej w 30 dni: 80,00 zł", pages.price_notes(s, 90.0))
         self.assertIn("Najtaniej od 30 dni", pages.price_notes(s, 80.0))
         self.assertEqual(pages.price_notes(s, None), "")
+
+
+class LowestEverTest(unittest.TestCase):
+    def test_needs_a_month_of_history_and_a_real_price_move(self):
+        moved = days([120] * 20 + [100] * 11)  # Nov 1 - Dec 1
+        self.assertEqual(deals.lowest_ever(moved, moved[-1][0]), 100)
+        self.assertIsNone(deals.lowest_ever(moved[:20], moved[19][0]))  # under 30 days
+        self.assertIsNone(deals.lowest_ever(days([100] * 31), "2026-12-01"))  # never changed
+        self.assertIsNone(deals.lowest_ever(days([103] * 20 + [100] * 11), "2026-12-01"))  # 3% is noise
+        self.assertIsNone(deals.lowest_ever([], "2026-12-01"))
+
+    def test_price_week_ago(self):
+        history = days([100, 101, 102, 103, 104, 105, 106, 107, 108])  # Nov 1-9
+        self.assertEqual(deals.price_week_ago(history, "2026-11-09"), 101)  # Nov 2
+        self.assertEqual(deals.price_week_ago(history[:1] + history[-1:], "2026-11-09"), 100)  # missing days: Nov 1 is still close
+        self.assertIsNone(deals.price_week_ago(history[-3:], "2026-11-09"))  # nothing a week back
+        self.assertIsNone(deals.price_week_ago(history, None))
+
+
+class PriceBadgesTest(unittest.TestCase):
+    def test_lowest_ever_replaces_the_30_day_badge(self):
+        s = make_set("1")
+        s.update(low_30d=80.0, low_ever=80.0, week_ago=None)
+        notes = pages.price_notes(s, 80.0)
+        self.assertIn("Najniższa cena w historii", notes)
+        self.assertNotIn("Najtaniej od 30 dni", notes)
+        self.assertNotIn("w historii", pages.price_notes(s, 85.0))
+
+    def test_week_drop(self):
+        s = make_set("1")
+        s.update(low_30d=None, week_ago=100.0)
+        self.assertIn("Taniej o 10,00 zł niż tydzień temu", pages.price_notes(s, 90.0))
+        self.assertNotIn("tydzień temu", pages.price_notes(s, 98.0))  # 2% is noise
+        self.assertNotIn("tydzień temu", pages.price_notes(s, 110.0))
+
+    def test_price_summary_and_faq(self):
+        s = make_set("1", [(80, True)], history=days([100] * 20 + [80] * 11))
+        s["offers"][0]["shop"] = "Neonet"
+        s.update(low_30d=80.0, low_ever=80.0, week_ago=80.0)
+        self.assertIn("Najniższa cena w historii (to teraz)", pages.price_summary(s, 80.0))
+        self.assertIn("Historię cen tego zestawu prowadzimy od 01.11.2026", pages.price_summary(s, 80.0))
+        answer = pages.set_faq(s, 80.0, [])[0][1]
+        self.assertIn("To najniższa cena, odkąd śledzimy ten zestaw (od 01.11.2026).", answer)

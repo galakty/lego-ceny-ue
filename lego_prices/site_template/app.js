@@ -121,13 +121,18 @@ function card(s) {
 
 // keep in sync with pages.price_notes / pages.price_summary
 const isLow30 = (cost, low) => low != null && cost <= low + 0.005;
+const WEEK_DROP_MIN = 0.03; // pages.WEEK_DROP_MIN
+const weekDrop = (cost, weekAgo) => (weekAgo != null && cost <= weekAgo * (1 - WEEK_DROP_MIN) ? weekAgo - cost : null);
 
 function priceNotes(s, cost) {
   if (cost == null) return [];
   const notes = [];
   if (s.pieces) notes.push(el("div", { class: "meta" }, `${pln.format(cost / s.pieces)} za klocek`));
-  if (isLow30(cost, s.low_30d)) notes.push(el("div", { class: "low30 best" }, "Najtaniej od 30 dni"));
+  if (isLow30(cost, s.low_ever)) notes.push(el("div", { class: "badge ever" }, "Najniższa cena w historii"));
+  else if (isLow30(cost, s.low_30d)) notes.push(el("div", { class: "low30 best" }, "Najtaniej od 30 dni"));
   else if (s.low_30d != null) notes.push(el("div", { class: "low30" }, `Najniżej w 30 dni: ${pln.format(s.low_30d)}`));
+  const drop = weekDrop(cost, s.week_ago);
+  if (drop != null) notes.push(el("div", { class: "badge drop" }, `Taniej o ${pln.format(drop)} niż tydzień temu`));
   return notes;
 }
 
@@ -137,7 +142,9 @@ function priceSummary(s) {
   const item = (label, value) => el("div", {}, el("span", { class: "meta" }, label), el("strong", {}, pln.format(value)));
   const box = el("div", { class: "price-summary" }, item("Najniższa cena teraz", cost));
   if (s.pieces) box.append(item("Cena za klocek", cost / s.pieces));
-  if (s.low_30d != null) box.append(item(`Najniższa cena z 30 dni${isLow30(cost, s.low_30d) ? " (to teraz)" : ""}`, s.low_30d));
+  if (s.low_30d != null && !isLow30(cost, s.low_ever)) box.append(item(`Najniższa cena z 30 dni${isLow30(cost, s.low_30d) ? " (to teraz)" : ""}`, s.low_30d));
+  if (s.low_ever != null) box.append(item(`Najniższa cena w historii${isLow30(cost, s.low_ever) ? " (to teraz)" : ""}`, s.low_ever));
+  if (weekDrop(cost, s.week_ago) != null) box.append(item("Tydzień temu", s.week_ago));
   return box;
 }
 

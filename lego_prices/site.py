@@ -99,6 +99,8 @@ def build_sets(sets: list[dict], ages: dict[str, dict], offers, history) -> list
             "offers": offers.get(s["set_num"], []),
             "history": history.get(s["set_num"], []),
             "low_30d": deals.lowest_recent(history.get(s["set_num"], []), latest),
+            "low_ever": deals.lowest_ever(history.get(s["set_num"], []), latest),
+            "week_ago": deals.price_week_ago(history.get(s["set_num"], []), latest),
         })
     return out
 

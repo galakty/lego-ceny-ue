@@ -348,18 +348,32 @@ def is_30d_low(cost: float, low: float | None) -> bool:
     return low is not None and cost <= low + 0.005
 
 
+WEEK_DROP_MIN = 0.03  # smaller weekly moves are noise
+
+
+def week_drop(cost: float, week_ago: float | None) -> float | None:
+    """How much cheaper than a week ago, in PLN, when the drop is at least WEEK_DROP_MIN; None otherwise."""
+    return week_ago - cost if week_ago is not None and cost <= week_ago * (1 - WEEK_DROP_MIN) else None
+
+
 def price_notes(s: dict, cost: float | None) -> str:
-    """Small lines under a card's price: price per piece and how it compares with the 30-day low."""
+    """Small lines under a card's price: price per piece, the lowest-ever / 30-day low badge and the weekly drop.
+    Keep in sync with priceNotes in app.js."""
     if cost is None:
         return ""
     notes = []
     if per_piece(cost, s["pieces"]):
         notes.append(f'<div class="meta">{per_piece(cost, s["pieces"])}</div>')
     low = s.get("low_30d")
-    if is_30d_low(cost, low):
+    if is_30d_low(cost, s.get("low_ever")):
+        notes.append('<div class="badge ever">Najniższa cena w historii</div>')
+    elif is_30d_low(cost, low):
         notes.append('<div class="low30 best">Najtaniej od 30 dni</div>')
     elif low is not None:
         notes.append(f'<div class="low30">Najniżej w 30 dni: {pln(low)}</div>')
+    drop = week_drop(cost, s.get("week_ago"))
+    if drop is not None:
+        notes.append(f'<div class="badge drop">Taniej o {pln(drop)} niż tydzień temu</div>')
     return "".join(notes)
 
 
@@ -415,14 +429,22 @@ def price_summary(s: dict, cost: float) -> str:
     items = [f'<div><span class="meta">Najniższa cena teraz</span><strong>{pln(cost)}</strong></div>']
     if s["pieces"]:
         items.append(f'<div><span class="meta">Cena za klocek</span><strong>{pln(cost / s["pieces"])}</strong></div>')
-    low = s.get("low_30d")
-    if low is not None:
+    low, ever = s.get("low_30d"), s.get("low_ever")
+    if low is not None and not is_30d_low(cost, ever):  # "the lowest ever (now)" already says it
         label = " (to teraz)" if is_30d_low(cost, low) else ""
         items.append(f'<div><span class="meta">Najniższa cena z 30 dni{label}</span><strong>{pln(low)}</strong></div>')
+    if ever is not None:
+        label = " (to teraz)" if is_30d_low(cost, ever) else ""
+        items.append(f'<div><span class="meta">Najniższa cena w historii{label}</span><strong>{pln(ever)}</strong></div>')
+    drop = week_drop(cost, s.get("week_ago"))
+    if drop is not None:
+        items.append(f'<div><span class="meta">Tydzień temu</span><strong>{pln(s["week_ago"])}</strong></div>')
     since = (dt.date.today() - dt.timedelta(days=deals.LOOKBACK_DAYS)).isoformat()
     first = s["history"][0][0] if s["history"] else None
     note = (f'<p class="meta">Ceny tego zestawu śledzimy od {date_text(first)}, więc najniższa cena obejmuje krótszy okres.</p>'
             if low is not None and first and first > since else "")
+    if ever is not None and first:
+        note += f'<p class="meta">Historię cen tego zestawu prowadzimy od {date_text(first)}.</p>'
     return f'<div class="price-summary">{"".join(items)}</div>{note}'
 
 
@@ -495,7 +517,9 @@ def set_faq(s: dict, cost: float | None, shop_names: list[str]) -> list[tuple[st
         answer = (f"Najniższa cena {name} to dziś {pln(cost)} w sklepie {s['offers'][0]['shop']}"
                   + (f" (porównujemy {offers} {plural(offers, 'ofertę', 'oferty', 'ofert')})" if offers > 1 else "") + ".")
         low = s.get("low_30d")
-        if is_30d_low(cost, low):
+        if is_30d_low(cost, s.get("low_ever")):
+            answer += f" To najniższa cena, odkąd śledzimy ten zestaw (od {date_text(s['history'][0][0])})."
+        elif is_30d_low(cost, low):
             answer += " To najniższa cena z ostatnich 30 dni."
         elif low is not None:
             answer += f" Najniższa cena z ostatnich 30 dni to {pln(low)}."
@@ -599,16 +623,52 @@ def set_page(s: dict, related: list[dict], site_url: str, affiliates: dict | Non
     return layout(root, title, description, url, body, jsonld, s["img"], noindex=not set_worth_indexing(s, dt.date.today()))
 
 
+VALUE_TOP = 10  # rows in the "cheapest per piece" ranking on pages for adult fans
+VALUE_SORT = "ppp-asc"  # the search's sort by price per piece (app.js SORTS)
+
+
+def value_ranked(sets: list[dict]) -> list[dict]:
+    """Priced sets from the lowest price per piece, then the rest in the usual order. A set whose cheapest offer
+    looks like a data error (deals.best_in_stock skips it) is ranked by the next believable price instead."""
+    priced = [(s, c) for s in sets if s["pieces"] and (c := deals.best_in_stock(s)) is not None]
+    priced.sort(key=lambda t: (t[1] / t[0]["pieces"], t[0]["num"]))
+    nums = {s["num"] for s, _ in priced}
+    return [s for s, _ in priced] + ranked([s for s in sets if s["num"] not in nums])
+
+
+def value_table(root: str, sets: list[dict]) -> str:
+    """Top sets by price per piece, as a short table people (and search engines) read at a glance."""
+    rows = []
+    for i, s in enumerate(sets[:VALUE_TOP], 1):
+        cost = deals.best_in_stock(s)
+        if cost is None or not s["pieces"]:
+            break
+        rows.append(f'<tr><td>{i}</td><td><a href="{root}{set_path(s)}">LEGO {e(s["num"])} {e(s["name"])}</a></td>'
+                    f'<td class="num">{s["pieces"]}</td><td class="num">{pln(cost)}</td><td class="num"><strong>{pln(cost / s["pieces"])}</strong></td></tr>')
+    if not rows:
+        return ""
+    return ('<section class="value-rank"><h2>Najtańszy klocek: ranking</h2>'
+            '<p class="meta">Zestawy z najniższą ceną za klocek przy dzisiejszych najniższych cenach. Lista poniżej ma tę samą kolejność.</p>'
+            '<div class="value-scroll"><table><thead><tr><th>#</th><th>Zestaw</th><th class="num">Klocki</th><th class="num">Cena</th><th class="num">Za klocek</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div></section>')
+
+
 def landing_page(root: str, title: str, intro: str, sets: list[dict], search_query: str, canonical: str, trail_label: str,
                  age: int | None = None, about: tuple[str, ...] = (), page_title: str | None = None,
-                 faq: list[tuple[str, str]] = (), links: list[tuple[str, str]] = (), description: str | None = None) -> str:
-    """List page; `about` paragraphs go under the list, so the sets stay at the top and search engines get the text."""
-    shown = ranked(sets, age)[:LIST_LIMIT]
+                 faq: list[tuple[str, str]] = (), links: list[tuple[str, str]] = (), description: str | None = None,
+                 by_value: bool = False) -> str:
+    """List page; `about` paragraphs go under the list, so the sets stay at the top and search engines get the text.
+    With `by_value` (pages adult fans land on) the list starts with the lowest price per piece, under a top-10 table."""
+    ordered = value_ranked(sets) if by_value else ranked(sets, age)
+    shown = ordered[:LIST_LIMIT]
+    if by_value and search_query:
+        search_query = "&".join(q for q in (search_query, urlencode({"sort": VALUE_SORT})) if q)
     more = (f'<p><a class="more-link" href="{root}?{search_query}">Zobacz wszystkie ({len(sets)}) '
             f'w wyszukiwarce z filtrami</a></p>') if search_query else ""
     body = f"""{breadcrumbs(root, [(trail_label, None)])}
     <h1>{e(title)}</h1>
     <p class="lead">{e(intro)}</p>
+    {value_table(root, shown) if by_value else ""}
     {more}
     {card_list(root, shown) if shown else '<p class="meta">Nie mamy jeszcze takich zestawów w katalogu.</p>'}
     {more if len(sets) > LIST_LIMIT else ""}
@@ -658,6 +718,9 @@ ADULTS_ABOUT = (
     "To popularny prezent na urodziny i święta dla osób, które wracają do klocków po latach. Duże zestawy często tanieją "
     "w promocjach, dlatego przy każdym pokazujemy najniższą cenę z ostatnich 30 dni.",
 )
+# Pages adult fans land on: they compare sets by price per piece, so the list starts with the best value.
+VALUE_MIN_PIECES = 1000
+VALUE_THEMES = {"Architecture", "Art", "Botanicals", "Botanical Collection", "Icons", "Ideas", "Creator Expert"}
 THEME_COPY = {"Architecture": (ARCHITECTURE_INTRO, ARCHITECTURE_ABOUT)}  # theme -> (intro, about) for popular searches
 
 
@@ -1154,7 +1217,8 @@ def pieces_page(sets: list[dict], slug: str, title: str, lo: int | None, hi: int
     if lo and lo >= 1000:
         links += [("LEGO dla dorosłych", "wiek/dorosli/"), ("Prezent do 500 zł", "prezent/do-500-zl/")]
     return landing_page("../../", title, lead, matching, query, f"{site_url}/{rel}", title, about=about,
-                        page_title=page_title, faq=pieces_faq(title, matching), links=links, description=description)
+                        page_title=page_title, faq=pieces_faq(title, matching), links=links, description=description,
+                        by_value=bool(lo and lo >= VALUE_MIN_PIECES))
 
 
 def write(out_dir: str, rel: str, content: str) -> None:
@@ -1206,9 +1270,9 @@ def build(sets: list[dict], out_dir: str, site_url: str = DEFAULT_SITE_URL, affi
     adults = [s for s in sets if s["age_min"] is not None and s["age_min"] >= 16]
     publish("wiek/dorosli/", landing_page(
         "../../", "LEGO dla dorosłych", ADULTS_INTRO, adults, urlencode({"wiek": 18}), f"{site_url}/wiek/dorosli/", "Dla dorosłych",
-        about=ADULTS_ABOUT))
+        about=ADULTS_ABOUT, by_value=True))
     publish(FLOWERS_PATH, landing_page("../", FLOWERS_TITLE, FLOWERS_INTRO, [s for s in sets if is_flower(s)], "",
-                                       f"{site_url}/{FLOWERS_PATH}", "Kwiaty LEGO", about=FLOWERS_ABOUT))
+                                       f"{site_url}/{FLOWERS_PATH}", "Kwiaty LEGO", about=FLOWERS_ABOUT, by_value=True))
 
     for slug, title, lo, hi in PIECE_RANGES:
         publish(f"klocki/{slug}/", pieces_page(sets, slug, title, lo, hi, site_url))
@@ -1227,7 +1291,7 @@ def build(sets: list[dict], out_dir: str, site_url: str = DEFAULT_SITE_URL, affi
         rel = f"seria/{slug}/"
         intro, about = THEME_COPY.get(name, (f"Wszystkie zestawy LEGO {name} od 2020 roku z cenami, liczbą klocków i wiekiem.", ()))
         publish(rel, landing_page("../../", f"LEGO {name}", intro, by_theme[name], urlencode({"seria": name}),
-                                  f"{site_url}/{rel}", name, about=about))
+                                  f"{site_url}/{rel}", name, about=about, by_value=name in VALUE_THEMES))
 
     index_path = os.path.join(out_dir, "index.html")
     with open(index_path, encoding="utf-8") as f:
