@@ -141,6 +141,14 @@ a.card { text-decoration: none; color: inherit; }
 @media (min-width: 640px) { .shop-btn.primary { display: inline-block; min-width: 320px; } }
 .low30 { font-size: 0.8rem; color: var(--muted); }
 .low30.best { color: var(--good); font-weight: 600; }
+.badge { align-self: flex-start; margin-top: 2px; padding: 1px 6px; border-radius: 4px; font-size: 0.78rem; font-weight: 700; }
+.badge.ever { background: var(--good); color: var(--bg); }
+.badge.drop { border: 1px solid var(--good); color: var(--good); }
+.value-rank { margin: 16px 0; max-width: 820px; }
+.value-rank h2 { font-size: 1.2rem; margin: 0 0 4px; }
+.value-rank table { margin-top: 8px; }
+.value-scroll { overflow-x: auto; }
+@media (max-width: 420px) { .value-rank th:nth-child(3), .value-rank td:nth-child(3) { display: none; } }  /* pieces: the per-piece price already says it */
 .price-summary { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 8px 0 12px; }
 .price-summary > div { display: flex; flex-direction: column; }
 .price-summary strong { font-size: 1.15rem; }

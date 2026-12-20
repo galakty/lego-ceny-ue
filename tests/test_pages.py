@@ -312,3 +312,21 @@ class AffiliateTest(unittest.TestCase):
         self.assertNotIn("shop-btn primary", page)
         self.assertNotIn("no-price", page)
         self.assertIn("Sprawdź na Amazon.pl</a>", page)
+
+
+class ValueRankingTest(unittest.TestCase):
+    def priced(self, num, pieces, price):
+        return make_set(num, pieces, offers=[{**OFFER, "pln": price}])
+
+    def test_value_ranked(self):
+        sets = [self.priced("a", 1000, 500.0), self.priced("b", 2000, 400.0), make_set("c", 3000)]
+        self.assertEqual([s["num"] for s in pages.value_ranked(sets)], ["b", "a", "c"])
+
+    def test_pieces_page_starts_with_best_value(self):
+        sets = [self.priced("a", 3500, 1400.0), self.priced("b", 4000, 1000.0), self.priced("small", 300, 30.0)]
+        page = pages.pieces_page(sets, "ponad-3000", "LEGO powyżej 3000 klocków", 3000, None, "https://example.org")
+        self.assertIn("Najtańszy klocek: ranking", page)
+        self.assertLess(page.index("Set b</a>"), page.index("Set a</a>"))
+        self.assertIn("?od=3000&sort=ppp-asc", page)
+        small = pages.pieces_page(sets, "do-250", "LEGO do 250 klocków", None, 250, "https://example.org")
+        self.assertNotIn("Najtańszy klocek", small)

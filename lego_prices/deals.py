@@ -57,6 +57,37 @@ def lowest_recent(history: list[list], latest: str | None, days: int = LOOKBACK_
     return min(recent) if recent else None
 
 
+EVER_MIN_DAYS = 30      # a shorter history makes "the lowest price ever" an empty claim
+EVER_MIN_SPREAD = 0.05  # a set whose price never really moved would be "at its lowest ever" every day
+
+
+def lowest_ever(history: list[list], latest: str | None,
+                min_days: int = EVER_MIN_DAYS, min_spread: float = EVER_MIN_SPREAD) -> float | None:
+    """Lowest daily price since we track the set, or None when the history is shorter than `min_days`
+    or its highest price is less than `min_spread` above the lowest."""
+    if not latest or not history:
+        return None
+    if (dt.date.fromisoformat(latest) - dt.date.fromisoformat(history[0][0])).days < min_days:
+        return None
+    low, high = min(p for _, p in history), max(p for _, p in history)
+    return low if high >= low * (1 + min_spread) else None
+
+
+WEEK_DAYS = 7
+WEEK_SLACK = 3  # a set missing from the scrape on exactly that day still gets a price from a day or two before
+
+
+def price_week_ago(history: list[list], latest: str | None) -> float | None:
+    """Lowest price about a week before `latest`: the newest day between WEEK_DAYS and WEEK_DAYS + WEEK_SLACK days ago."""
+    if not latest:
+        return None
+    day = dt.date.fromisoformat(latest)
+    until = (day - dt.timedelta(days=WEEK_DAYS)).isoformat()
+    since = (day - dt.timedelta(days=WEEK_DAYS + WEEK_SLACK)).isoformat()
+    found = [p for d, p in history if since <= d <= until]
+    return found[-1] if found else None
+
+
 def price_drops(sets: list[dict]) -> list[tuple[dict, float, float]]:
     """(set, price, drop) for sets whose lowest price on the latest day is below the
     highest daily lowest price of the previous LOOKBACK_DAYS, biggest drop first."""
