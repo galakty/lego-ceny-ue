@@ -182,6 +182,18 @@ class ShopLinkTest(unittest.TestCase):
         self.assertEqual(site.shop_link("https://planetaklockow.pl/lego-10458-duplo", {"affiliate_link": "https://webep1.com/1/x?r={url_b64}"}),
                          "https://webep1.com/1/x?r=aHR0cHM6Ly9wbGFuZXRha2xvY2tvdy5wbC9sZWdvLTEwNDU4LWR1cGxv")
 
+    def test_affiliate_link_with_product_id(self):
+        # the link Pawel opened on 2026-12-20: it lands on the product page
+        shop = {"affiliate_link": "https://webep1.com/c/400/h?fid=f&pid={pid}&r={url_b64url}",
+                "affiliate_pid": r"-p-(\d+)\.html", "affiliate_url_params": "utm_source=pp&utm_medium=cps&utm_campaign=webepartners"}
+        url = "https://www.taniaksiazka.pl/lego-architecture-tower-bridge-21067-klocki-p-2566056.html"
+        self.assertEqual(site.shop_link(url, shop),
+                         "https://webep1.com/c/400/h?fid=f&pid=2566056&r=aHR0cHM6Ly93d3cudGFuaWFrc2lhemthLnBsL2xlZ28tYXJjaGl0ZWN0dXJlLXRvd2VyLWJyaWRnZS0yMTA2Ny1rbG9ja2ktcC0yNTY2MDU2Lmh0bWw_dXRtX3NvdXJjZT1wcCZ1dG1fbWVkaXVtPWNwcyZ1dG1fY2FtcGFpZ249d2ViZXBhcnRuZXJz")
+        self.assertTrue(site.is_sponsored(url, shop))
+        # no product id: the network would open the home page, so the link stays plain and not sponsored
+        self.assertEqual(site.shop_link("https://www.taniaksiazka.pl/lego.html", shop), "https://www.taniaksiazka.pl/lego.html")
+        self.assertFalse(site.is_sponsored("https://www.taniaksiazka.pl/lego.html", shop))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -7,6 +7,7 @@ import os
 import shutil
 from collections import defaultdict
 import base64
+import re
 from urllib.parse import quote
 
 from . import affiliates, brickset, catalog, deals, fx, pages
@@ -28,12 +29,30 @@ def load_prices(path: str) -> list[dict]:
 
 def shop_link(url: str, shop: dict) -> str:
     """Product URL wrapped in the shop's affiliate deeplink, when the shop has one.
-    {url} is the URL-encoded product URL, {url_b64} the Base64 one (webePartners)."""
+    In affiliate_link, {url} is the URL-encoded product URL, {url_b64} the Base64 one and {url_b64url} the
+    URL-safe Base64 one without padding (both webePartners). affiliate_url_params is added to the product URL
+    before it is encoded. {pid} is the shop's product id, the first group of the affiliate_pid regex on the URL;
+    a URL without one stays plain, since the network sends such links to the shop's home page."""
     template = shop.get("affiliate_link")
     if not template:
         return url
-    b64 = base64.b64encode(url.encode()).decode()
-    return template.replace("{url}", quote(url, safe="")).replace("{url_b64}", quote(b64, safe=""))
+    pid = ""
+    if "{pid}" in template:
+        found = re.search(shop.get("affiliate_pid", r"$^"), url)
+        if not found:
+            return url
+        pid = found.group(1)
+    target = url
+    if shop.get("affiliate_url_params"):
+        target += ("&" if "?" in url else "?") + shop["affiliate_url_params"]
+    b64 = base64.b64encode(target.encode()).decode()
+    b64url = base64.urlsafe_b64encode(target.encode()).decode().rstrip("=")
+    return (template.replace("{url}", quote(target, safe="")).replace("{url_b64url}", b64url)
+            .replace("{url_b64}", quote(b64, safe="")).replace("{pid}", pid))
+
+
+def is_sponsored(url: str, shop: dict) -> bool:
+    return shop_link(url, shop) != url
 
 
 def latest_offers(prices: list[dict], shops: dict[str, dict]) -> dict[str, list[dict]]:
@@ -60,7 +79,7 @@ def latest_offers(prices: list[dict], shops: dict[str, dict]) -> dict[str, list[
             "total": _num(row["total_pln"]),
             "in_stock": None if row["in_stock"] == "" else row["in_stock"] == "1",
             "url": shop_link(row["url"], shop),
-            "sponsored": bool(shop.get("affiliate_link")),
+            "sponsored": is_sponsored(row["url"], shop),
             "date": row["date"],
         })
     for lst in offers.values():
