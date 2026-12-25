@@ -9,6 +9,7 @@ import json
 import re
 from dataclasses import dataclass
 from html.parser import HTMLParser
+from urllib.parse import urlencode, urlparse
 
 
 @dataclass
@@ -127,6 +128,33 @@ def _amazon_offer(html: str) -> Offer | None:
     if 'id="availability"' in html:
         in_stock = 'id="add-to-cart-button"' in html
     return Offer(price, currency, in_stock)
+
+
+# Magento PWA shops (Świat Książki) render the product page in the browser: the HTML has no price,
+# so we ask the shop's GraphQL API for the product behind the page's URL key.
+_MAGENTO_QUERY = ('{products(filter:{url_key:{eq:%s}}){items{stock_status '
+                  'price_range{minimum_price{final_price{value currency}}}}}}')
+
+
+def magento_query_url(endpoint: str, product_url: str) -> str:
+    """GET URL of the GraphQL query for one product page, e.g. /lego-city-60491-7626003-zabawki.html."""
+    url_key = urlparse(product_url).path.strip("/").removesuffix(".html")
+    return f"{endpoint}?{urlencode({'query': _MAGENTO_QUERY % json.dumps(url_key)})}"
+
+
+def magento_offer(body: str) -> Offer | None:
+    """Offer from the GraphQL answer; None when the shop no longer lists the product (it then stays in
+    the sitemap, but the API returns no item) or the answer has no price."""
+    try:
+        items = json.loads(body)["data"]["products"]["items"]
+        price = items[0]["price_range"]["minimum_price"]["final_price"]
+    except (ValueError, KeyError, IndexError, TypeError):
+        return None
+    value = _parse_price(price.get("value"))
+    if value is None:
+        return None
+    status = items[0].get("stock_status")
+    return Offer(value, (price.get("currency") or "PLN").upper(), None if status is None else status == "IN_STOCK")
 
 
 def page_title(html: str) -> str:

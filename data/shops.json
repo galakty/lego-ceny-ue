@@ -1,5 +1,5 @@
 {
-  "_doc": "Shops. ships_to_pl: whether the shop ships to Poland (null = not checked yet). shipping_to_pl: shipping cost to Poland in the shop's currency (null = not checked). free_shipping_from: free-shipping threshold for Poland (null = none or not checked). discover: optional sitemap discovery (base_url, url_filter regex for product URLs). affiliate_link: optional deeplink template from an affiliate network, with {url} standing for the URL-encoded product URL, or {url_b64} for the Base64-encoded one (webePartners).",
+  "_doc": "Shops. ships_to_pl: whether the shop ships to Poland (null = not checked yet). shipping_to_pl: shipping cost to Poland in the shop's currency (null = not checked). free_shipping_from: free-shipping threshold for Poland (null = none or not checked). discover: optional sitemap discovery (base_url, url_filter regex for product URLs). affiliate_link: optional deeplink template from an affiliate network, with {url} standing for the URL-encoded product URL, or {url_b64} for the Base64-encoded one (webePartners). magento_graphql: GraphQL endpoint of a Magento PWA shop whose product pages hold no price; prices come from the API by the page's URL key.",
   "shops": [
     {
       "id": "lego-pl",
@@ -178,6 +178,20 @@
         "base_url": "https://www.morele.net",
         "url_filter": "[/-]lego-"
       }
+    },
+    {
+      "id": "swiatksiazki-pl",
+      "name": "Świat Książki",
+      "country": "PL",
+      "currency": "PLN",
+      "ships_to_pl": true,
+      "shipping_to_pl": null,
+      "free_shipping_from": null,
+      "discover": {
+        "base_url": "https://www.swiatksiazki.pl",
+        "url_filter": "[/-]lego-.*-zabawki\\.html$"
+      },
+      "magento_graphql": "https://www.swiatksiazki.pl/graphql"
     }
   ]
 }

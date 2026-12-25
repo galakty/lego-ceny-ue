@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from .fx import load_rates, to_pln
 from .net import fetch
-from .price_parser import extract_offer, page_title
+from .price_parser import extract_offer, magento_offer, magento_query_url, page_title
 
 IN_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
 
@@ -94,9 +94,10 @@ def load_products(data_dir: str) -> list[dict]:
 
 def scrape_product(p: dict, shop: dict, today: str, rates: dict) -> tuple[dict | None, dict]:
     """Returns (price row or None, report row) for one product page."""
+    graphql = shop.get("magento_graphql")  # shops whose pages hold no price: ask their API instead
     try:
-        html = fetch(p["url"]).decode("utf-8", errors="replace")
-        offer = extract_offer(html)
+        html = fetch(magento_query_url(graphql, p["url"]) if graphql else p["url"]).decode("utf-8", errors="replace")
+        offer = magento_offer(html) if graphql else extract_offer(html)
     except Exception as e:  # network error, block, 404
         return None, {**_key(p), "status": "error", "detail": str(e)}
     debug_dir = os.environ.get("DEBUG_HTML_DIR")
@@ -105,8 +106,8 @@ def scrape_product(p: dict, shop: dict, today: str, rates: dict) -> tuple[dict |
         with open(os.path.join(debug_dir, f"{p['set_num']}_{p['shop']}.html"), "w", encoding="utf-8") as f:
             f.write(html)
     if offer is None:
-        return None, {**_key(p), "status": "no_price",
-                      "detail": f"price not found (page: {page_title(html)!r}, {len(html)} chars)"}
+        detail = "product not listed in the shop's API" if graphql else f"page: {page_title(html)!r}, {len(html)} chars"
+        return None, {**_key(p), "status": "no_price", "detail": f"price not found ({detail})"}
     try:
         row = build_row(today, p["set_num"], shop, p["url"], offer, rates)
     except KeyError as e:  # currency missing from the exchange rates (e.g. NBP was down)

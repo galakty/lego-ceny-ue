@@ -66,3 +66,37 @@ class RetryTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MagentoTest(unittest.TestCase):
+    URL = "https://www.swiatksiazki.pl/lego-technic-batmobile-tumbler-42239-7626159-zabawki.html"
+
+    def test_query_url_uses_the_url_key(self):
+        from urllib.parse import parse_qs, urlparse
+        from lego_prices.price_parser import magento_query_url
+        query = parse_qs(urlparse(magento_query_url("https://www.swiatksiazki.pl/graphql", self.URL)).query)["query"][0]
+        self.assertIn('url_key:{eq:"lego-technic-batmobile-tumbler-42239-7626159-zabawki"}', query)
+
+    def test_offer_from_api_answer(self):
+        from lego_prices.price_parser import magento_offer
+        body = ('{"data":{"products":{"items":[{"stock_status":"IN_STOCK","price_range":{"minimum_price":'
+                '{"final_price":{"value":665.61,"currency":"PLN"}}}}]}}}')
+        offer = magento_offer(body)
+        self.assertEqual((offer.price, offer.currency, offer.in_stock), (665.61, "PLN", True))
+        self.assertFalse(magento_offer(body.replace("IN_STOCK", "OUT_OF_STOCK")).in_stock)
+        self.assertIsNone(magento_offer('{"data":{"products":{"items":[]}}}'))  # no longer sold
+        self.assertIsNone(magento_offer("<html>error</html>"))
+
+    def test_scrape_asks_the_api(self):
+        calls = []
+
+        def fetch(url):
+            calls.append(url)
+            return b'{"data":{"products":{"items":[]}}}'
+
+        shop = {**SHOP, "magento_graphql": "https://www.swiatksiazki.pl/graphql"}
+        with mock.patch.object(scrape, "fetch", fetch):
+            row, rep = scrape.scrape_product({"set_num": "42239", "shop": "shop", "url": self.URL}, shop, "2026-12-25", {"PLN": 1.0})
+        self.assertIsNone(row)
+        self.assertEqual(rep["status"], "no_price")
+        self.assertTrue(calls[0].startswith("https://www.swiatksiazki.pl/graphql?query="))
