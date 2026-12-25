@@ -1,3 +1,4 @@
+import importlib.util
 import unittest
 
 from lego_prices import reels
@@ -93,6 +94,7 @@ if __name__ == "__main__":
     unittest.main()
 
 
+@unittest.skipUnless(importlib.util.find_spec("PIL"), "Pillow is installed only in the reels job")
 class PriceRowsTest(unittest.TestCase):
     def test_six_shops_fit_on_screen(self):
         from lego_prices import video
