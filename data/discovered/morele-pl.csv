@@ -22,6 +22,7 @@ set_num,shop,url
 10316,morele-pl,https://www.morele.net/lego-lord-of-the-rings-wladca-pierscieni-rivendell-10316-12921309/
 10318,morele-pl,https://www.morele.net/lego-icons-concorde-10318-13166856/
 10320,morele-pl,https://www.morele.net/lego-icons-twierdza-eldorado-10320-13091930/
+10323,morele-pl,https://www.morele.net/lego-icons-automat-do-gry-pac-man-10323-13116117/
 10325,morele-pl,https://www.morele.net/lego-icons-gorska-chatka-10325-13148850/
 10326,morele-pl,https://www.morele.net/lego-icons-muzeum-historii-naturalnej-10326-13400357/
 10328,morele-pl,https://www.morele.net/lego-icons-bukiet-roz-10328-13148985/
@@ -33,6 +34,7 @@ set_num,shop,url
 10337,morele-pl,https://www.morele.net/lego-icons-lamborghini-countach-5000-quattrovalvole-10337-13760866/
 10341,morele-pl,https://www.morele.net/lego-icons-rakieta-sls-nasa-artemis-10341-14127760/
 10342,morele-pl,https://www.morele.net/lego-botanicals-piekny-bukiet-rozowych-kwiatow-10342-14455790/
+10343,morele-pl,https://www.morele.net/lego-botanicals-mala-orchidea-10343-14455789/
 10344,morele-pl,https://www.morele.net/lego-botanicals-dracena-sandera-10344-14455788/
 10347,morele-pl,https://www.morele.net/lego-icons-maly-bukiet-zoltych-kwiatow-10347-14780097/
 10348,morele-pl,https://www.morele.net/lego-botanicals-klon-palmowy-bonsai-10348-15237545/
@@ -46,11 +48,11 @@ set_num,shop,url
 10359,morele-pl,https://www.morele.net/lego-icons-fontanna-w-ogrodzie-10359-14455787/
 10360,morele-pl,https://www.morele.net/lego-icons-carrier-of-shuttles-10360-15478485/
 10362,morele-pl,https://www.morele.net/lego-icons-francuska-kawiarenka-10362-14691323/
-10363,morele-pl,https://www.morele.net/lego-icons-maszyna-latajaca-leonarda-da-vinci-10363-14455785/
 10365,morele-pl,https://www.morele.net/lego-icons-statek-piracki-kapitana-jacka-sparrowa-10365-15644164/
 10367,morele-pl,https://www.morele.net/lego-icons-book-nook-the-lord-of-the-rings-balrog-10367-15238796/
 10368,morele-pl,https://www.morele.net/lego-icons-chryzantema-10368-13273332/
 10369,morele-pl,https://www.morele.net/lego-icons-kwiat-sliwy-10369-13273333/
+10370,morele-pl,https://www.morele.net/lego-icons-gwiazda-betlejemska-10370-14182282/
 10372,morele-pl,https://www.morele.net/lego-botanicals-hibiskus-10372-15597459/
 10374,morele-pl,https://www.morele.net/lego-botanicals-bukiet-rozowych-roz-10374-15746537/
 10375,morele-pl,https://www.morele.net/lego-icons-jak-wytresowac-smoka-szczerbatek-10375-15589409/
@@ -65,6 +67,7 @@ set_num,shop,url
 10422,morele-pl,https://www.morele.net/lego-duplo-przygoda-w-promie-kosmicznym-3-w-1-10422-13148972/
 10423,morele-pl,https://www.morele.net/lego-duplo-ludziki-z-emocjami-10423-13148963/
 10425,morele-pl,https://www.morele.net/lego-duplo-tunel-i-tory-kolejowe-zestaw-rozszerzajacy-10425-14455784/
+10426,morele-pl,https://www.morele.net/lego-duplo-most-i-tory-kolejowe-zestaw-rozszerzajacy-10426-14455783/
 10427,morele-pl,https://www.morele.net/lego-duplo-przygoda-z-interaktywnym-pociagiem-10427-14455782/
 10428,morele-pl,https://www.morele.net/lego-duplo-duzy-interaktywny-pociag-miejski-10428-14455781/
 10433,morele-pl,https://www.morele.net/lego-duplo-urodzinowy-domek-peppy-10433-13230211/
@@ -74,12 +77,14 @@ set_num,shop,url
 10446,morele-pl,https://www.morele.net/lego-duplo-rodziny-dzikich-zwierzat-3-w-1-10446-14455777/
 10447,morele-pl,https://www.morele.net/lego-duplo-karetka-z-kierowca-10447-14455774/
 10449,morele-pl,https://www.morele.net/lego-duplo-pierwszy-raz-wizyta-u-lekarza-10449-14455772/
+10450,morele-pl,https://www.morele.net/lego-duplo-gra-zamek-hopsy-10450-15237575/
 10454,morele-pl,https://www.morele.net/lego-duplo-klub-przyjaciol-myszki-miki-i-samochod-10454-14691319/
 10456,morele-pl,https://www.morele.net/lego-duplo-wizyta-mcqueena-w-warsztacie-wojta-10456-15237578/
 10457,morele-pl,https://www.morele.net/lego-duplo-przyjecie-urodzinowe-kubusia-puchatka-10457-14691318/
 10458,morele-pl,https://www.morele.net/lego-duplo-wyprawa-po-lody-z-blue-10458-15441692/
 10459,morele-pl,https://www.morele.net/lego-duplo-dom-rodzinny-blue-z-gra-pamieciowa-10459-15428311/
 10460,morele-pl,https://www.morele.net/lego-duplo-zielona-plytka-konstrukcyjna-10460-14455771/
+10462,morele-pl,https://www.morele.net/lego-duplo-kraina-lodu-kreatywne-pudelko-z-elza-i-olafem-10462-16241647/
 10463,morele-pl,https://www.morele.net/lego-marvel-dinozaur-spidey-rex-i-zielony-goblin-10463-15827219/
 10467,morele-pl,https://www.morele.net/lego-duplo-swinka-peppa-dom-rodzinny-10467-15827225/
 10469,morele-pl,https://www.morele.net/lego-duplo-pizzerki-z-muffinka-i-blue-10469-16241664/
@@ -89,6 +94,7 @@ set_num,shop,url
 10473,morele-pl,https://www.morele.net/lego-duplo-woz-strazacki-z-wezem-i-strazakiem-klocki-10473-15716421/
 10474,morele-pl,https://www.morele.net/lego-duplo-kreatywne-pojazdy-10474-15716422/
 10475,morele-pl,https://www.morele.net/lego-duplo-maszyny-budowlane-3w1-10475-15716423/
+10477,morele-pl,https://www.morele.net/lego-duplo-kreatywne-zwierzaki-3w1-10477-15716425/
 10479,morele-pl,https://www.morele.net/lego-duplo-kreatywne-pudelko-pelne-kolorow-10479-16241669/
 10480,morele-pl,https://www.morele.net/lego-duplo-las-odkrywcow-z-dzikimi-zwierzetami-10480-16241670/
 10773,morele-pl,https://www.morele.net/lego-disney-sklep-z-lodami-myszki-minnie-10773-8491273/
@@ -143,7 +149,6 @@ set_num,shop,url
 11025,morele-pl,https://www.morele.net/lego-classic-niebieska-plytka-konstrukcyjna-11025-10014357/
 11029,morele-pl,https://www.morele.net/lego-classic-kreatywny-zestaw-imprezowy-11029-12691466/
 11039,morele-pl,https://www.morele.net/lego-classic-kreatywne-smakolyki-11039-14455770/
-11040,morele-pl,https://www.morele.net/lego-classic-magiczny-zestaw-z-przezroczystymi-klockami-11040-14691317/
 11041,morele-pl,https://www.morele.net/lego-classic-kreatywne-dinozaury-11041-14455769/
 11043,morele-pl,https://www.morele.net/lego-classic-fajny-zestaw-kreatywny-11043-15697445/
 11045,morele-pl,https://www.morele.net/lego-classic-kreatywne-kolorowe-klocki-11045-16241671/
@@ -153,11 +158,10 @@ set_num,shop,url
 11203,morele-pl,https://www.morele.net/lego-bluey-dom-rodzinny-blue-11203-15439855/
 11205,morele-pl,https://www.morele.net/lego-koci-domek-gabi-lakociowa-gora-i-kiciowy-ogrodek-11205-15406768/
 11206,morele-pl,https://www.morele.net/lego-marvel-spidey-na-motocyklu-kontra-rhino-11206-15716426/
-11208,morele-pl,https://www.morele.net/lego-marvel-statek-piracki-druzyny-spidey-ego-11208-15716428/
+11207,morele-pl,https://www.morele.net/lego-marvel-spidey-podwodne-pojazdy-11207-15716427/
 11209,morele-pl,https://www.morele.net/lego-marvel-ultron-kontra-iron-man-11209-16241672/
 11211,morele-pl,https://www.morele.net/lego-marvel-loki-kontra-druzyna-iron-mana-11211-16241673/
 11212,morele-pl,https://www.morele.net/lego-koci-domek-gabi-domek-w-ogrodzie-wrozkici-11212-600186238/
-11214,morele-pl,https://www.morele.net/lego-koci-domek-gabi-wrozkowa-kolejka-gorska-i-podwieczorek-11214-600517788/
 11215,morele-pl,https://www.morele.net/lego-koci-domek-gabi-koci-przyjaciele-gabi-z-klockow-11215-15716429/
 11216,morele-pl,https://www.morele.net/lego-bluey-babunie-z-bingo-i-blue-11216-16241674/
 11217,morele-pl,https://www.morele.net/lego-bluey-rodzina-blue-z-klockow-11217-16241684/
@@ -170,7 +174,6 @@ set_num,shop,url
 11378,morele-pl,https://www.morele.net/lego-icons-samolot-pasazerski-douglas-dc-3-pan-am-11378-600124194/
 11379,morele-pl,https://www.morele.net/lego-icons-book-nook-ksiegarnia-11379-600499034/
 11380,morele-pl,https://www.morele.net/lego-icons-rower-szosowy-11380-16241705/
-11381,morele-pl,https://www.morele.net/lego-icons-jaguar-e-type-11381-600186641/
 11382,morele-pl,https://www.morele.net/lego-icons-kosmiczny-teleskop-hubble-a-11382-600186239/
 11383,morele-pl,https://www.morele.net/lego-icons-rezydencja-burmistrzyni-11383-600392031/
 11386,morele-pl,https://www.morele.net/lego-icons-spongebob-kanciastoporty-bikini-dolne-11386-600583444/
@@ -245,7 +248,7 @@ set_num,shop,url
 21343,morele-pl,https://www.morele.net/lego-ideas-wioska-wikingow-21343-13178755/
 21345,morele-pl,https://www.morele.net/lego-ideas-aparat-polaroid-onestep-sx-70-21345-13149007/
 21349,morele-pl,https://www.morele.net/lego-ideas-bialo-czarny-kot-21349-13606064/
-21356,morele-pl,https://www.morele.net/lego-ideas-parowiec-rzeczny-21356-15403219/
+21354,morele-pl,https://www.morele.net/lego-ideas-zmierzch-dom-cullenow-21354-14627890/
 21357,morele-pl,https://www.morele.net/lego-ideas-disney-pixar-luxo-jr-21357-15237600/
 21360,morele-pl,https://www.morele.net/lego-ideas-willy-wonka-i-fabryka-czekolady-21360-15698059/
 21362,morele-pl,https://www.morele.net/lego-ideas-kolekcja-mineralow-21362-15525606/
@@ -254,7 +257,6 @@ set_num,shop,url
 21368,morele-pl,https://www.morele.net/lego-ideas-fistaszki-buda-snoopy-ego-21368-16241725/
 21370,morele-pl,https://www.morele.net/lego-ideas-e-t-the-extra-terrestrial-21370-600186241/
 21372,morele-pl,https://www.morele.net/lego-ideas-la-catrina-21372-600186643/
-21376,morele-pl,https://www.morele.net/lego-ideas-rudy-kot-21376-15892680/
 21582,morele-pl,https://www.morele.net/lego-minecraft-kurzy-jezdziec-21582-600186242/
 21583,morele-pl,https://www.morele.net/lego-minecraft-przygoda-steve-a-w-tajdze-dla-6-latka-21583-15716436/
 21584,morele-pl,https://www.morele.net/lego-minecraft-podroz-przez-portal-netheru-i-kresu-21584-15716438/
@@ -317,6 +319,7 @@ set_num,shop,url
 30687,morele-pl,https://www.morele.net/lego-bluey-podwieczorek-blue-30687-15468468/
 30690,morele-pl,https://www.morele.net/lego-creator-malowanie-pisanek-z-kurczaczkiem-30690-14688289/
 30692,morele-pl,https://www.morele.net/lego-creator-swiety-mikolaj-i-swiateczny-komin-30692-15513131/
+30693,morele-pl,https://www.morele.net/lego-city-policyjny-skuter-wodny-30693-14688286/
 30698,morele-pl,https://www.morele.net/lego-dreamzzz-latajacy-kontroler-coopera-minimodel-30698-14688366/
 30700,morele-pl,https://www.morele.net/lego-ninjago-bitwa-arina-z-dragonem-30700-15532178/
 30701,morele-pl,https://www.morele.net/lego-botanicals-kwiaty-polne-30701-14627895/
@@ -380,11 +383,13 @@ set_num,shop,url
 31200,morele-pl,https://www.morele.net/lego-art-gwiezdne-wojny-sith-31200-7078379/
 31201,morele-pl,https://www.morele.net/lego-art-harry-potter-herby-hogwartu-31201-7660250/
 31202,morele-pl,https://www.morele.net/lego-art-disney-s-mickey-mouse-31202-7660251/
+31203,morele-pl,https://www.morele.net/lego-art-mapa-swiata-31203-8757736/
 31209,morele-pl,https://www.morele.net/lego-art-niesamowity-spider-man-31209-12992388/
 31214,morele-pl,https://www.morele.net/lego-art-love-31214-14455098/
 31215,morele-pl,https://www.morele.net/lego-art-sloneczniki-vincenta-van-gogha-31215-14913680/
-31216,morele-pl,https://www.morele.net/lego-art-keith-haring-tanczace-postacie-31216-14996131/
+31218,morele-pl,https://www.morele.net/lego-art-japonski-krajobraz-z-kwitnaca-wisnia-31218-15716445/
 31220,morele-pl,https://www.morele.net/lego-art-claude-monet-most-nad-stawem-z-liliami-wodnymi-31220-15924254/
+31376,morele-pl,https://www.morele.net/lego-creator-uroczy-chomik-z-kwiatkiem-31376-15716446/
 31377,morele-pl,https://www.morele.net/lego-creator-zolw-i-kwiat-lilii-wodnej-31377-15716447/
 31379,morele-pl,https://www.morele.net/lego-creator-grozny-dinozaur-31379-15716448/
 31380,morele-pl,https://www.morele.net/lego-creator-konsola-do-gry-retro-31380-15716449/
@@ -418,7 +423,6 @@ set_num,shop,url
 40639,morele-pl,https://www.morele.net/lego-ideas-ptasie-gniazdo-40639-12931737/
 40643,morele-pl,https://www.morele.net/lego-iconic-ksiezycowy-krolik-40643-13181706/
 40647,morele-pl,https://www.morele.net/lego-exclusive-kwiaty-lotosu-40647-13091927/
-40648,morele-pl,https://www.morele.net/lego-exclusive-pachira-40648-12931723/
 40668,morele-pl,https://www.morele.net/lego-brickheadz-figurki-kapitan-ameryka-i-czerwony-hulk-40668-14692451/
 40709,morele-pl,https://www.morele.net/lego-exclusive-wiosenny-plac-zabaw-dla-zwierzatek-40709-14177471/
 40721,morele-pl,https://www.morele.net/lego-exclusive-halloween-stodola-40721-14449816/
@@ -430,6 +434,7 @@ set_num,shop,url
 40806,morele-pl,https://www.morele.net/lego-star-wars-piernikowa-maszyna-kroczaca-at-at-40806-600385425/
 40807,morele-pl,https://www.morele.net/lego-exclusive-urodzinowe-cyferki-40807-16242004/
 40808,morele-pl,https://www.morele.net/lego-exclusive-poszukiwanie-pisanek-z-zajaczkiem-i-kurczaczkiem-40808-14627888/
+40809,morele-pl,https://www.morele.net/lego-exclusive-swiateczna-chatka-z-piernika-40809-600380067/
 40811,morele-pl,https://www.morele.net/lego-exclusive-oltarz-dla-zmarlych-40811-600231380/
 40812,morele-pl,https://www.morele.net/lego-exclusive-ozdoby-z-balwankami-40812-600012583/
 40814,morele-pl,https://www.morele.net/lego-exclusive-sloniatko-na-niebie-40814-16242006/
@@ -528,6 +533,8 @@ set_num,shop,url
 41932,morele-pl,https://www.morele.net/lego-dots-dodatki-dots-seria-5-41932-8516975/
 41933,morele-pl,https://www.morele.net/lego-dots-muzyczna-bransoletka-41933-7985027/
 41934,morele-pl,https://www.morele.net/lego-dots-bransoletki-z-gwiazdami-41934-7660241/
+41939,morele-pl,https://www.morele.net/lego-dots-zawieszka-ze-smokiem-41939-8757734/
+41940,morele-pl,https://www.morele.net/lego-dots-zawieszka-z-jednorozcem-41940-8757737/
 42102,morele-pl,https://www.morele.net/lego-technic-mini-claas-xerion-42102-6450634/
 42104,morele-pl,https://www.morele.net/lego-technic-ciezarowka-wyscigowa-42104-6450639/
 42106,morele-pl,https://www.morele.net/lego-technic-furgonetka-i-motocykl-kaskaderski-42106-6450565/
@@ -536,6 +543,7 @@ set_num,shop,url
 42115,morele-pl,https://www.morele.net/lego-technic-lamborghini-si-n-fkp-37-42115-5943873/
 42121,morele-pl,https://www.morele.net/lego-technic-wytrzymala-koparka-42121-7985039/
 42123,morele-pl,https://www.morele.net/lego-technic-mclaren-senna-gtr-42123-7660272/
+42128,morele-pl,https://www.morele.net/lego-technic-ciezki-samochod-pomocy-drogowej-42128-8757735/
 42130,morele-pl,https://www.morele.net/lego-technic-bmw-m-1000-rr-42130-9989590/
 42132,morele-pl,https://www.morele.net/lego-technic-motocykl-42132-9645162/
 42134,morele-pl,https://www.morele.net/lego-technic-monster-jam-megalodon-42134-9631953/
@@ -612,7 +620,6 @@ set_num,shop,url
 42606,morele-pl,https://www.morele.net/lego-friends-mobilna-piekarnia-42606-13178372/
 42614,morele-pl,https://www.morele.net/lego-friends-sklep-z-uzywana-odzieza-42614-13148968/
 42623,morele-pl,https://www.morele.net/lego-friends-plazowy-skuter-wodny-42623-13230466/
-42626,morele-pl,https://www.morele.net/lego-friends-sporty-wodne-na-obozie-kempingowym-42626-13230473/
 42632,morele-pl,https://www.morele.net/lego-friends-lecznica-dla-zwierzat-gospodarskich-42632-13148953/
 42635,morele-pl,https://www.morele.net/lego-friends-samochod-do-pielegnacji-psow-42635-13230484/
 42637,morele-pl,https://www.morele.net/lego-friends-kalendarz-adwentowy-2024-42637-13977463/
@@ -622,6 +629,7 @@ set_num,shop,url
 42643,morele-pl,https://www.morele.net/lego-friends-stoisko-z-wata-cukrowa-i-skuter-42643-14454942/
 42644,morele-pl,https://www.morele.net/lego-friends-furgonetka-z-lodami-w-miescie-heartlake-42644-14454941/
 42648,morele-pl,https://www.morele.net/lego-friends-opieka-nad-pandami-w-rezerwacie-42648-15237642/
+42649,morele-pl,https://www.morele.net/lego-friends-sklep-z-cukierkami-w-heartlake-42649-14454938/
 42650,morele-pl,https://www.morele.net/lego-friends-sklep-z-akcesoriami-dla-zwierzat-42650-14454937/
 42651,morele-pl,https://www.morele.net/lego-friends-kon-i-lecznica-dla-zwierzat-42651-14454936/
 42654,morele-pl,https://www.morele.net/lego-friends-rancho-kucykow-i-stajnia-42654-15237644/
@@ -636,6 +644,7 @@ set_num,shop,url
 42676,morele-pl,https://www.morele.net/lego-friends-frajda-w-parku-wodnym-42676-16242071/
 42677,morele-pl,https://www.morele.net/lego-friends-piekarnia-z-psimi-przysmakami-42677-15716464/
 42678,morele-pl,https://www.morele.net/lego-friends-furgonetka-z-akcesoriami-dla-zwierzat-42678-15716465/
+42679,morele-pl,https://www.morele.net/lego-friends-hotel-dla-krolikow-w-miescie-heartlake-42679-15716466/
 42681,morele-pl,https://www.morele.net/lego-friends-przygoda-na-aksolotlowej-lodzi-42681-15716468/
 42686,morele-pl,https://www.morele.net/lego-friends-niezwykla-sala-zabaw-42686-15716470/
 42688,morele-pl,https://www.morele.net/lego-friends-stadnina-i-szkolka-jezdziecka-42688-15716473/
@@ -647,8 +656,10 @@ set_num,shop,url
 42698,morele-pl,https://www.morele.net/lego-friends-kalendarz-adwentowy-na-2026-rok-42698-600392025/
 42700,morele-pl,https://www.morele.net/lego-friends-cukierkowo-babeczkowy-diabelski-mlyn-42700-16242094/
 42702,morele-pl,https://www.morele.net/lego-friends-wrozkowa-karuzela-z-kwiatami-42702-16242141/
+43012,morele-pl,https://www.morele.net/lego-editions-cristiano-ronaldo-pilkarskie-momenty-43012-15970109/
 43014,morele-pl,https://www.morele.net/lego-editions-kask-charles-leclerc-scuderia-ferrari-hp-43014-15970059/
 43015,morele-pl,https://www.morele.net/lego-editions-lionel-messi-pilkarska-legenda-43015-15970057/
+43016,morele-pl,https://www.morele.net/lego-editions-cristiano-ronaldo-pilkarska-legenda-43016-15970056/
 43017,morele-pl,https://www.morele.net/lego-editions-kask-oscar-piastri-mclaren-mastercard-f1-team-43017-600065874/
 43018,morele-pl,https://www.morele.net/lego-editions-football-lionel-messi-cieszynka-43018-16242182/
 43019,morele-pl,https://www.morele.net/lego-editions-pilka-nozna-43019-15854460/
@@ -682,6 +693,7 @@ set_num,shop,url
 43186,morele-pl,https://www.morele.net/lego-disney-salamandra-bruni-do-zbudowania-43186-7660276/
 43187,morele-pl,https://www.morele.net/lego-disney-wieza-roszpunki-43187-7267535/
 43191,morele-pl,https://www.morele.net/lego-disney-swiateczna-lodz-arielki-43191-7660275/
+43193,morele-pl,https://www.morele.net/lego-disney-ksiazka-z-przygodami-arielki-belli-kopciuszka-i-tiany-43193-8757731/
 43194,morele-pl,https://www.morele.net/lego-disney-lodowa-kraina-czarow-anny-i-elsy-43194-8491212/
 43206,morele-pl,https://www.morele.net/lego-disney-princess-zamek-kopciuszka-i-ksiecia-43206-10590576/
 43211,morele-pl,https://www.morele.net/lego-disney-zamek-aurory-43211-12486259/
@@ -702,6 +714,7 @@ set_num,shop,url
 43261,morele-pl,https://www.morele.net/lego-disney-nasze-magiczne-encanto-minidom-43261-14454859/
 43262,morele-pl,https://www.morele.net/lego-disney-suknie-diaboliny-i-cruelli-de-mon-43262-14691312/
 43263,morele-pl,https://www.morele.net/lego-disney-zamek-z-pieknej-i-bestii-43263-600596807/
+43264,morele-pl,https://www.morele.net/lego-disney-toy-story-okolicznosciowy-pociag-i-pan-sterowany-43264-15237713/
 43265,morele-pl,https://www.morele.net/lego-disney-kraina-lodu-zamek-w-arendelle-43265-14454860/
 43268,morele-pl,https://www.morele.net/lego-disney-domek-na-plazy-lilo-i-stitcha-43268-14691314/
 43269,morele-pl,https://www.morele.net/lego-disney-101-dalmatynczykow-szczeniaczek-43269-15237715/
@@ -727,7 +740,6 @@ set_num,shop,url
 43295,morele-pl,https://www.morele.net/lego-disney-szkatulka-na-bizuterie-jasmine-43295-16242324/
 43296,morele-pl,https://www.morele.net/lego-disney-stitch-i-strupka-43296-16242328/
 43298,morele-pl,https://www.morele.net/lego-disney-kalendarz-adwentowy-na-2026-rok-43298-600392026/
-43299,morele-pl,https://www.morele.net/lego-disney-krolewska-lodz-weselna-arielki-43299-16242330/
 43300,morele-pl,https://www.morele.net/lego-disney-kubus-puchatek-43300-15827370/
 43301,morele-pl,https://www.morele.net/lego-disney-toy-story-cienki-podporki-pod-ksiazki-43301-15970033/
 43303,morele-pl,https://www.morele.net/lego-disney-mala-dzasmina-i-roszpunka-43303-15741576/
@@ -774,6 +786,7 @@ set_num,shop,url
 60401,morele-pl,https://www.morele.net/lego-city-walec-budowlany-60401-13181701/
 60402,morele-pl,https://www.morele.net/lego-city-niebieski-monster-truck-60402-13148900/
 60403,morele-pl,https://www.morele.net/lego-city-karetka-i-snowboardzista-60403-13148906/
+60404,morele-pl,https://www.morele.net/lego-city-ciezarowka-z-burgerami-60404-13148907/
 60407,morele-pl,https://www.morele.net/lego-city-czerwony-pietrowy-autokar-60407-13230598/
 60409,morele-pl,https://www.morele.net/lego-city-zolty-ruchomy-zuraw-60409-13230604/
 60410,morele-pl,https://www.morele.net/lego-city-strazacki-motocykl-ratunkowy-60410-13189331/
@@ -807,7 +820,6 @@ set_num,shop,url
 60458,morele-pl,https://www.morele.net/lego-city-zestaw-wyscigowek-pizza-kontra-woz-strazacki-60458-14454873/
 60459,morele-pl,https://www.morele.net/lego-city-zestaw-wyscigowek-samolot-kontra-lozko-szpitalne-60459-14454874/
 60462,morele-pl,https://www.morele.net/lego-city-zestaw-z-helikopterem-wozem-strazackim-i-lodzia-podwodna-60462-14454877/
-60463,morele-pl,https://www.morele.net/lego-city-woz-strazacki-z-drabina-60463-14454883/
 60464,morele-pl,https://www.morele.net/lego-city-f1-bolidy-williams-racing-i-haas-f1-60464-14454882/
 60465,morele-pl,https://www.morele.net/lego-city-samolot-pogotowia-ratunkowego-60465-15237769/
 60466,morele-pl,https://www.morele.net/lego-city-zolty-buldozer-60466-15237770/
@@ -836,6 +848,7 @@ set_num,shop,url
 60498,morele-pl,https://www.morele.net/lego-city-traktor-60498-15716498/
 60499,morele-pl,https://www.morele.net/lego-city-lotniskowy-woz-strazacki-60499-15716499/
 60500,morele-pl,https://www.morele.net/lego-city-furgonetka-lego-zabawka-dla-dzieci-60500-15716500/
+60502,morele-pl,https://www.morele.net/lego-city-lotnisko-z-samolotem-60502-15716501/
 60503,morele-pl,https://www.morele.net/lego-city-helikopter-strazy-przybrzeznej-60503-15716502/
 60504,morele-pl,https://www.morele.net/lego-city-lodz-ratunkowa-i-helikopter-strazy-przybrzeznej-60504-15716503/
 60505,morele-pl,https://www.morele.net/lego-city-zestaw-z-samolotem-ciezarowka-serwisowa-i-poduszkowcem-60505-15716504/
@@ -860,9 +873,10 @@ set_num,shop,url
 71046,morele-pl,https://www.morele.net/lego-minifigures-seria-26-71046-13244375/
 71047,morele-pl,https://www.morele.net/lego-minifigures-dungeons-dragons-straznik-aarakocra-12-szt-71047-15661780/
 71050,morele-pl,https://www.morele.net/lego-minifigures-spider-man-poprzez-multiwersum-36-szt-71050-15489180/
-71051,morele-pl,https://www.morele.net/figurka-lego-71051-lego-minifigures-seria-28-zwierzeta-kostium-puszystego-kota-16139617/
+71051,morele-pl,https://www.morele.net/lego-minifigurki-seria-28-zwierzeta-12-szt-71051-600302707/
 71052,morele-pl,https://www.morele.net/lego-minifigurki-seria-29-12-szt-71052-600302709/
 71053,morele-pl,https://www.morele.net/lego-minifigurki-seria-shrek-wrozka-chrzestna-71053-600418079/
+71054,morele-pl,https://www.morele.net/lego-minifigurki-seria-30-71054-600909955/
 71361,morele-pl,https://www.morele.net/lego-super-mario-zestaw-postaci-71361-7078370/
 71362,morele-pl,https://www.morele.net/lego-super-mario-twierdza-straznicza-zestaw-rozszerzajacy-71362-5943876/
 71363,morele-pl,https://www.morele.net/lego-super-mario-pustynny-pokey-zestaw-rozszerzajacy-71363-7346864/
@@ -878,6 +892,8 @@ set_num,shop,url
 71383,morele-pl,https://www.morele.net/lego-super-mario-trujace-bagno-wigglera-zestaw-dodatkowy-71383-5945778/
 71384,morele-pl,https://www.morele.net/lego-super-mario-mario-pingwin-ulepszenie-71384-5945779/
 71385,morele-pl,https://www.morele.net/lego-super-mario-mario-szop-ulepszenie-71385-5945780/
+71392,morele-pl,https://www.morele.net/lego-super-mario-mario-zaba-ulepszenie-71392-8757725/
+71393,morele-pl,https://www.morele.net/lego-super-mario-mario-pszczola-ulepszenie-71393-8757739/
 71403,morele-pl,https://www.morele.net/lego-super-mario-przygody-z-peach-zestaw-startowy-71403-11098398/
 71406,morele-pl,https://www.morele.net/lego-super-mario-dom-prezentow-yoshiego-zestaw-rozszerzajacy-71406-11098400/
 71408,morele-pl,https://www.morele.net/lego-super-mario-zamek-peach-zestaw-rozszerzajacy-71408-11217646/
@@ -893,6 +909,7 @@ set_num,shop,url
 71459,morele-pl,https://www.morele.net/lego-dreamzzz-stajnia-fantastycznych-stworzen-71459-12992481/
 71486,morele-pl,https://www.morele.net/lego-dreamzzz-zamek-nocturnia-71486-600360546/
 71491,morele-pl,https://www.morele.net/lego-dreamzzz-samochod-wyscigowy-mateo-i-z-bloba-71491-14454885/
+71492,morele-pl,https://www.morele.net/lego-dreamzzz-ognisty-kameleon-mateo-71492-15237774/
 71494,morele-pl,https://www.morele.net/lego-dreamzzz-sowa-czasu-zoey-71494-15343539/
 71495,morele-pl,https://www.morele.net/lego-dreamzzz-mateo-kontra-mech-cybermozgowca-71495-15237775/
 71497,morele-pl,https://www.morele.net/lego-dreamzzz-tygrysi-mech-coopera-i-hot-rod-zero-71497-14454886/
@@ -970,7 +987,6 @@ set_num,shop,url
 71866,morele-pl,https://www.morele.net/lego-ninjago-ozdoba-z-postaciami-ninja-15-lecie-71866-15716546/
 71867,morele-pl,https://www.morele.net/lego-ninjago-ninjascigacz-x-1-15-lecie-71867-16242556/
 71868,morele-pl,https://www.morele.net/lego-ninjago-transformujacy-smoczy-mech-wyldfyre-71868-16242565/
-71869,morele-pl,https://www.morele.net/lego-ninjago-perla-ladu-71869-16242573/
 71870,morele-pl,https://www.morele.net/lego-ninjago-blizniacze-tytanowe-mechy-71870-16242574/
 71871,morele-pl,https://www.morele.net/lego-bitwa-o-smocze-ostrze-71871-16242575/
 71872,morele-pl,https://www.morele.net/lego-ninjago-bitwa-z-ultrasmokiem-71872-16242579/
@@ -979,6 +995,7 @@ set_num,shop,url
 72038,morele-pl,https://www.morele.net/lego-super-mario-mario-kart-wario-i-king-boo-72038-15406917/
 72039,morele-pl,https://www.morele.net/lego-super-mario-mario-kart-bowser-i-jego-zamek-72039-15406918/
 72042,morele-pl,https://www.morele.net/lego-super-mario-prince-florian-i-castle-bowser-72042-15406956/
+72043,morele-pl,https://www.morele.net/lego-super-mario-mario-kart-interaktywna-figurka-lego-mario-i-standard-kart-72043-15406957/
 72046,morele-pl,https://www.morele.net/lego-super-mario-game-boy-72046-15525608/
 72050,morele-pl,https://www.morele.net/lego-super-mario-mario-kart-mario-kart-luigi-i-mach-8-72050-16242597/
 72051,morele-pl,https://www.morele.net/lego-super-mario-automat-do-gry-donkey-kong-72051-600186644/
@@ -988,7 +1005,6 @@ set_num,shop,url
 72153,morele-pl,https://www.morele.net/lego-pok-mon-venusaur-charizard-i-blastoise-72153-600137536/
 72154,morele-pl,https://www.morele.net/lego-pokemon-kultowy-pok-ball-z-trenerami-72154-600499035/
 72160,morele-pl,https://www.morele.net/lego-pokemon-arcanine-72160-600186264/
-72166,morele-pl,https://www.morele.net/lego-pok-mon-smart-play-cubone-i-gengar-upiorne-starcie-72166-600321938/
 72167,morele-pl,https://www.morele.net/lego-pok-mon-smart-play-charizard-kontra-jolteon-ostateczna-bitwa-72167-600321940/
 72168,morele-pl,https://www.morele.net/lego-pokemon-rayquaza-72168-600186265/
 72306,morele-pl,https://www.morele.net/lego-icons-playstation-72306-600805582/
@@ -1178,14 +1194,13 @@ set_num,shop,url
 76320,morele-pl,https://www.morele.net/lego-marvel-iron-man-i-war-machine-kontra-drony-hammera-76320-15406980/
 76330,morele-pl,https://www.morele.net/lego-batman-logo-batmana-76330-15827383/
 76331,morele-pl,https://www.morele.net/lego-batman-batmobil-z-filmu-batman-v-superman-76331-15827386/
-76332,morele-pl,https://www.morele.net/lego-dc-batman-batmobil-z-filmu-batman-76332-15827388/
 76334,morele-pl,https://www.morele.net/lego-marvel-epicka-bitwa-spider-man-kontra-sandman-76334-15716537/
 76335,morele-pl,https://www.morele.net/lego-marvel-spider-man-kontra-ghost-rider-na-motocyklu-76335-15716531/
+76336,morele-pl,https://www.morele.net/lego-marvel-spider-man-w-samochodzie-kontra-zvenomowany-wolverine-76336-15716532/
 76337,morele-pl,https://www.morele.net/lego-marvel-miles-morales-kontra-spider-man-2099-76337-15716533/
 76339,morele-pl,https://www.morele.net/lego-marvel-fantastyczna-czworka-h-e-r-b-i-e-76339-600186278/
-76340,morele-pl,https://www.morele.net/lego-marvel-kalendarz-adwentowy-na-2026-rok-76340-600392030/
+76341,morele-pl,https://www.morele.net/lego-marvel-groot-w-stroju-ravagera-76341-15716535/
 76345,morele-pl,https://www.morele.net/lego-marvel-popiersie-doktora-dooma-76345-600392033/
-76346,morele-pl,https://www.morele.net/lego-marvel-spider-man-figurka-spider-mana-76346-16242600/
 76349,morele-pl,https://www.morele.net/lego-marvel-poscig-spider-mana-za-wiezniarka-76349-16242601/
 76354,morele-pl,https://www.morele.net/lego-marvel-lotniskowiec-t-a-r-c-z-y-76354-16242603/
 76384,morele-pl,https://www.morele.net/lego-harry-potter-chwile-z-hogwartu-zajecia-z-zielarstwa-76384-7660254/
@@ -1201,7 +1216,6 @@ set_num,shop,url
 76423,morele-pl,https://www.morele.net/lego-harry-potter-ekspres-do-hogwartu-i-stacja-w-hogsmeade-76423-13093398/
 76424,morele-pl,https://www.morele.net/lego-harry-potter-latajacy-ford-anglia-76424-13180085/
 76425,morele-pl,https://www.morele.net/lego-harry-potter-hedwiga-z-wizyta-na-ul-privet-drive-4-76425-13180084/
-76427,morele-pl,https://www.morele.net/lego-harry-potter-hardodziob-76427-13230666/
 76428,morele-pl,https://www.morele.net/lego-harry-potter-chatka-hagrida-niespodziewana-wizyta-76428-13180080/
 76429,morele-pl,https://www.morele.net/lego-harry-potter-mowiaca-tiara-przydzialu-76429-13179895/
 76432,morele-pl,https://www.morele.net/lego-harry-potter-zakazany-las-magiczne-stworzenia-76432-13180090/
@@ -1223,16 +1237,13 @@ set_num,shop,url
 76460,morele-pl,https://www.morele.net/lego-harry-potter-zamek-hogwart-ceremonia-przydzialu-76460-15716527/
 76461,morele-pl,https://www.morele.net/lego-harry-potter-chochlik-kornwalijski-76461-15716526/
 76462,morele-pl,https://www.morele.net/lego-harry-potter-herb-hogwartu-76462-16242605/
-76464,morele-pl,https://www.morele.net/lego-harry-potter-kociolek-sala-zajec-z-eliksirow-76464-15716524/
 76466,morele-pl,https://www.morele.net/lego-harry-potter-kamien-filozoficzny-kolekcja-76466-15716523/
-76469,morele-pl,https://www.morele.net/lego-harry-potter-wolny-skrzat-zgredek-76469-16242606/
 76470,morele-pl,https://www.morele.net/lego-harry-potter-zaczarowany-latajacy-ford-anglia-76470-15716521/
 76471,morele-pl,https://www.morele.net/lego-harry-potter-magiczne-sklepy-na-ulicy-smiertelnego-nokturnu-76471-16242607/
 76474,morele-pl,https://www.morele.net/lego-harry-potter-rosliny-z-lekcji-zielarstwa-w-hogwarcie-76474-16242609/
 76475,morele-pl,https://www.morele.net/lego-harry-potter-zakazany-las-expecto-patronum-76475-16242610/
 76478,morele-pl,https://www.morele.net/lego-harry-potter-book-nook-gabinet-dumbledore-a-76478-600503997/
 76780,morele-pl,https://www.morele.net/lego-wedensday-figurka-wednesday-addams-76780-14435369/
-76784,morele-pl,https://www.morele.net/lego-wednesday-kwiat-czarnej-dalii-76784-15406986/
 76787,morele-pl,https://www.morele.net/lego-wednesday-plecak-wednesday-76787-600499039/
 76788,morele-pl,https://www.morele.net/lego-wednesday-akademia-nevermore-76788-600499040/
 76895,morele-pl,https://www.morele.net/lego-speed-champions-ferrari-f8-tributo-76895-6466156/
@@ -1260,6 +1271,7 @@ set_num,shop,url
 76935,morele-pl,https://www.morele.net/lego-speed-champions-nascar-next-gen-chevrolet-camaro-zl1-76935-13273376/
 76939,morele-pl,https://www.morele.net/lego-jurassic-world-ucieczka-stygimolocha-76939-8960926/
 76943,morele-pl,https://www.morele.net/lego-jurassic-world-poscig-za-pteranodonem-76943-10190667/
+76945,morele-pl,https://www.morele.net/lego-jurassic-world-atrociraptor-poscig-na-motocyklu-76945-10190669/
 76951,morele-pl,https://www.morele.net/lego-jurassic-world-transport-pyroraptora-i-dilofozaura-76951-10228393/
 76959,morele-pl,https://www.morele.net/lego-jurassic-world-badanie-triceratopsa-76959-13093292/
 76967,morele-pl,https://www.morele.net/lego-jurassic-world-tyranozaur-maly-76967-14454918/
@@ -1331,6 +1343,7 @@ set_num,shop,url
 77977,morele-pl,https://www.morele.net/lego-jurassic-world-maly-dinozaur-pteranodon-77977-600186636/
 77978,morele-pl,https://www.morele.net/lego-jurassic-world-ciezarowka-do-transportu-mlodego-tyranozaura-77978-600186637/
 77982,morele-pl,https://www.morele.net/lego-jurassic-world-ucieczka-spinozaura-77982-600186639/
+77983,morele-pl,https://www.morele.net/lego-jurassic-world-atak-mozazaura-na-lodz-77983-600186640/
 77985,morele-pl,https://www.morele.net/lego-jurassic-world-szkielety-dinozaurow-triceratops-77985-16244495/
 80104,morele-pl,https://www.morele.net/lego-lego-lion-dance-80104-chinski-nowy-rok-taniec-lwa-7242878/
 80105,morele-pl,https://www.morele.net/lego-lego-chinski-noworoczny-targ-swiatynny-80105-chinski-noworoczny-targ-swiatynny-7242691/
