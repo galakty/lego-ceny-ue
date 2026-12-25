@@ -177,28 +177,32 @@ def scene_prices(t, deal):
     center_text(d, 330, "Ten sam zestaw,", font("Bold", 70), WHITE)
     center_text(d, 420, "różne sklepy:", font("Bold", 70), WHITE)
     offers = deal["offers"]  # sorted most expensive first
-    row_h, top = 230, 640
+    # up to 4 shops fit in full-size rows; with more, rows get shorter so the cheapest one stays on screen
+    top = 640
+    step = min(270, (H - top - 120) // max(len(offers), 1))
+    row_h = step - 40 if step == 270 else step - 30
+    k = row_h / 230
     for i, (shop, price) in enumerate(offers):
         a = ease((t - 0.3 - i * 1.1) / 0.45)
         if a <= 0:
             continue
         cheapest = i == len(offers) - 1
         priciest = i == 0
-        y = top + i * (row_h + 40)
+        y = top + i * step
         x = 80 + int((1 - a) * 300)
         fill = (24, 64, 36) if cheapest and t > 0.3 + i * 1.1 + 0.6 else CARD
-        d.rounded_rectangle((x, y, x + W - 160, y + row_h), radius=36, fill=fill,
+        d.rounded_rectangle((x, y, x + W - 160, y + row_h), radius=int(36 * k), fill=fill,
                             outline=GREEN if cheapest else None, width=6)
-        d.text((x + 50, y + 40), shop, font=font("SemiBold", 54), fill=WHITE)
+        d.text((x + 50, y + int(40 * k)), shop, font=font("SemiBold", int(54 * k)), fill=WHITE)
         color = GREEN if cheapest else (RED if priciest else WHITE)
-        d.text((x + 50, y + 110), pln(price), font=font("Black", 84), fill=color)
+        d.text((x + 50, y + int(110 * k)), pln(price), font=font("Black", int(84 * k)), fill=color)
         if cheapest and a >= 1:
             badge = "NAJTANIEJ"
-            bf = font("ExtraBold", 40)
+            bf = font("ExtraBold", int(40 * k))
             bw = d.textlength(badge, font=bf)
             bx = x + W - 160 - bw - 90
-            d.rounded_rectangle((bx, y + 40, bx + bw + 50, y + 105), radius=20, fill=GREEN)
-            d.text((bx + 25, y + 48), badge, font=bf, fill=DARK)
+            d.rounded_rectangle((bx, y + int(40 * k), bx + bw + 50, y + int(105 * k)), radius=20, fill=GREEN)
+            d.text((bx + 25, y + int(48 * k)), badge, font=bf, fill=DARK)
     return img
 
 

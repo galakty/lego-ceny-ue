@@ -91,3 +91,13 @@ class ReelsTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PriceRowsTest(unittest.TestCase):
+    def test_six_shops_fit_on_screen(self):
+        from lego_prices import video
+        offers = [(f"Sklep {i}", 900.0 - i * 40) for i in range(6)]
+        img = video.scene_prices(20, {"offers": offers})
+        green = [y for y in range(video.H) if img.getpixel((90, y)) == video.GREEN]
+        self.assertTrue(green)  # the cheapest row's outline is drawn
+        self.assertLess(max(green), video.H - 60)  # and ends above the bottom edge
