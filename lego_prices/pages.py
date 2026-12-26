@@ -7,6 +7,7 @@ engines index poorly, so every set and every common search also gets a plain HTM
 import datetime as dt
 import html
 import json
+import math
 import os
 import re
 import unicodedata
@@ -672,10 +673,67 @@ def value_table(root: str, sets: list[dict]) -> str:
             f'<tbody>{"".join(rows)}</tbody></table></div></section>')
 
 
+SERIES_BUDGETS = [50, 100, 200]  # PLN; people search "lego fortnite do 100 zł" and land on the series page
+SERIES_PICKS = 5  # sets named per budget
+
+
+def series_budgets(root: str, name: str, sets: list[dict]) -> str:
+    """Sections "LEGO Fortnite do 100 zł" with the biggest sets for the money, each set under its lowest budget only."""
+    out, below = [], 0
+    for budget in SERIES_BUDGETS:
+        found = [(s, p) for s, p in deals.gifts(sets, budget) if p > below]
+        below = budget
+        if not found:
+            continue
+        rows = "".join(f'<li><a href="{root}{set_path(s)}">LEGO {e(s["num"])} {e(s["name"])}</a>: {pln(p)}, {pieces_text(s["pieces"])}</li>'
+                       for s, p in found[:SERIES_PICKS])
+        out.append(f'<h2>LEGO {e(name)} do {budget} zł</h2><ul>{rows}</ul>')
+    return f'<section class="about">{"".join(out)}</section>' if out else ""
+
+
+def series_faq(name: str, sets: list[dict]) -> list[tuple[str, str]]:
+    priced = deals.gifts(sets, math.inf)
+    if not priced:
+        return []
+    low, price = min(priced, key=lambda t: t[1])
+    counts = [(b, sum(p <= b for _, p in priced)) for b in SERIES_BUDGETS]
+    within = ", ".join(f"do {b} zł: {n}" for b, n in counts if n)
+    return [(f"Ile kosztują klocki LEGO {name}?",
+             f"Najtańszy dostępny dziś zestaw LEGO {name} to {low['num']} {low['name']} za {pln(price)}. "
+             f"W sprzedaży mamy {count_text(len(priced))}" + (f" ({within})." if within else "."))]
+
+
+AGE_WORDS = {2: "dwulatka", 3: "trzylatka", 4: "czterolatka", 5: "pięciolatka", 6: "sześciolatka", 7: "siedmiolatka", 8: "ośmiolatka",
+             9: "dziewięciolatka", 10: "dziesięciolatka", 11: "jedenastolatka", 12: "dwunastolatka", 13: "trzynastolatka",
+             14: "czternastolatka"}
+
+
+def age_faq(age: int, sets: list[dict]) -> list[tuple[str, str]]:
+    """Answers for "klocki lego dla chłopca 10 lat" and "lego dla siedmiolatka", from today's prices."""
+    priced = deals.gifts(sets, math.inf)
+    if not priced:
+        return []
+    themes: dict[str, int] = {}
+    for s, _ in priced:
+        if s["theme"]:
+            themes[s["theme"]] = themes.get(s["theme"], 0) + 1
+    top = [t for t, _ in sorted(themes.items(), key=lambda t: (-t[1], t[0]))[:4]]
+    years = f"{age} {plural(age, 'rok', 'lata', 'lat')}"
+    faq = []
+    if top:
+        faq.append((f"Jakie klocki LEGO dla chłopca lub dziewczynki {years}?",
+                    f"Najwięcej dostępnych zestawów dla tego wieku jest dziś w seriach: {join_names(top)}. "
+                    "LEGO nie dzieli zestawów na chłopięce i dziewczęce, więc wybierz temat, który dziecko lubi."))
+    within = [(b, sum(p <= b for _, p in priced)) for b in (50, 100, 200)]
+    faq.append((f"Ile kosztuje LEGO dla {AGE_WORDS[age]}?",
+                f"Od {pln(min(p for _, p in priced))}. " + " ".join(f"Do {b} zł mamy dziś {count_text(n)}." for b, n in within if n)))
+    return faq
+
+
 def landing_page(root: str, title: str, intro: str, sets: list[dict], search_query: str, canonical: str, trail_label: str,
                  age: int | None = None, about: tuple[str, ...] = (), page_title: str | None = None,
                  faq: list[tuple[str, str]] = (), links: list[tuple[str, str]] = (), description: str | None = None,
-                 by_value: bool = False) -> str:
+                 by_value: bool = False, extra: str = "") -> str:
     """List page; `about` paragraphs go under the list, so the sets stay at the top and search engines get the text.
     With `by_value` (pages adult fans land on) the list starts with the lowest price per piece, under a top-10 table."""
     ordered = value_ranked(sets) if by_value else ranked(sets, age)
@@ -691,6 +749,7 @@ def landing_page(root: str, title: str, intro: str, sets: list[dict], search_que
     {more}
     {card_list(root, shown) if shown else '<p class="meta">Nie mamy jeszcze takich zestawów w katalogu.</p>'}
     {more if len(sets) > LIST_LIMIT else ""}
+    {extra}
     {"".join(f'<p class="about">{e(p)}</p>' for p in about)}
     {f'<section class="about">{faq_html(list(faq))}</section>' if faq else ""}
     {see_also(root, list(links))}"""
@@ -1206,7 +1265,7 @@ def pieces_faq(title: str, sets: list[dict]) -> list[tuple[str, str]]:
     priced = [(s, c) for s in sets if (c := best_cost(s)) is not None]
     if not priced:
         return []
-    name = title.replace("LEGO ", "zestaw LEGO ", 1)
+    name = title.replace("LEGO ", "zestaw LEGO ", 1).replace("klocków", "elementów")
     cheapest = min(priced, key=lambda t: t[1])
     value = min((t for t in priced if t[0]["pieces"]), key=lambda t: t[1] / t[0]["pieces"])
     biggest = max(priced, key=lambda t: t[0]["pieces"])
@@ -1230,8 +1289,10 @@ def pieces_page(sets: list[dict], slug: str, title: str, lo: int | None, hi: int
     lead, about = PIECE_COPY.get(slug, (f"{title}: zestawy z cenami z polskich sklepów.", ()))
     query = urlencode({k: v for k, v in (("od", lo), ("do", hi)) if v is not None})
     price_from = f" od {pln(min(priced))}" if priced else ""
-    page_title = f"{title} – {count_text(len(priced))}{price_from} | {SITE_NAME}" if priced else None
-    description = (f"{title}: {count_text(len(priced))} w sprzedaży{price_from}, z ceną za klocek i najniższą ceną z 30 dni. "
+    # both words are searched: "lego ponad 1000 elementów" and "lego 1000 klocków"
+    elements = title.replace("LEGO ", "").replace("klocków", "elementów")
+    page_title = f"{title} (elementów) – {count_text(len(priced))}{price_from}" if priced else None
+    description = (f"LEGO {elements}: {count_text(len(priced))} w sprzedaży{price_from}, z ceną za klocek i najniższą ceną z 30 dni. "
                    "Ceny z polskich sklepów sprawdzane codziennie." if priced else lead)
     links = [(t, f"klocki/{s2}/") for s2, t, _, _ in PIECE_RANGES if s2 != slug]
     if lo and lo >= 1000:
@@ -1285,8 +1346,8 @@ def build(sets: list[dict], out_dir: str, site_url: str = DEFAULT_SITE_URL, affi
                  + [(f"Prezent do {b} zł", f"prezent/do-{b}-zl/") for b in GIFT_PAGE_BUDGETS[:4]])
         publish(rel, landing_page("../../", age_title(age), intro, matching, urlencode({"wiek": age}), f"{site_url}/{rel}",
                                   f"Wiek {age} {plural(age, 'rok', 'lata', 'lat')}", age, about=age_about(age),
-                                  page_title=f"LEGO dla {age}-latka i {age}-latki – {occasion}, ceny | {SITE_NAME}",
-                                  links=links))
+                                  page_title=f"Klocki LEGO dla {age}-latka i {age}-latki ({age} {plural(age, 'rok', 'lata', 'lat')}) – {occasion}, ceny",
+                                  links=links, faq=age_faq(age, matching)))
     adults = [s for s in sets if s["age_min"] is not None and s["age_min"] >= 16]
     publish("wiek/dorosli/", landing_page(
         "../../", "LEGO dla dorosłych", ADULTS_INTRO, adults, urlencode({"wiek": 18}), f"{site_url}/wiek/dorosli/", "Dla dorosłych",
@@ -1313,8 +1374,16 @@ def build(sets: list[dict], out_dir: str, site_url: str = DEFAULT_SITE_URL, affi
     for name, slug in themes:
         rel = f"seria/{slug}/"
         intro, about = THEME_COPY.get(name, (f"Wszystkie zestawy LEGO {name} od 2020 roku z cenami, liczbą klocków i wiekiem.", ()))
-        publish(rel, landing_page("../../", f"LEGO {name}", intro, by_theme[name], urlencode({"seria": name}),
-                                  f"{site_url}/{rel}", name, about=about, by_value=name in VALUE_THEMES))
+        members = by_theme[name]
+        prices = [p for _, p in deals.gifts(members, math.inf)]
+        budgets = [b for b in SERIES_BUDGETS if any(p <= b for p in prices)]
+        title = None
+        if budgets:
+            title = f"Klocki LEGO {name} – ceny od {pln(min(prices))}, zestawy do {join_names([str(b) for b in budgets])} zł"
+        publish(rel, landing_page("../../", f"LEGO {name}", intro, members, urlencode({"seria": name}),
+                                  f"{site_url}/{rel}", name, about=about, by_value=name in VALUE_THEMES,
+                                  page_title=title, faq=series_faq(name, members), extra=series_budgets("../../", name, members),
+                                  links=[(f"Prezent do {b} zł", f"prezent/do-{b}-zl/") for b in budgets]))
 
     index_path = os.path.join(out_dir, "index.html")
     with open(index_path, encoding="utf-8") as f:
