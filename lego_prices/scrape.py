@@ -11,7 +11,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 from .fx import load_rates, to_pln
 from .net import fetch
-from .price_parser import extract_offer, magento_offer, magento_query_url, page_title
+from .price_parser import (extract_offer, magento_name, magento_offer, magento_query_url, named_set, page_title,
+                           product_name)
 
 IN_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
 
@@ -67,6 +68,48 @@ def save_rows(path: str, rows: list[dict]) -> None:
         w.writerows(kept + rows)
 
 
+NAME_FIELDS = ["set_num", "shop", "name"]
+
+
+def save_names(path: str, names: dict[tuple[str, str], str]) -> None:
+    """Product names as the shops write them (Polish, unlike the catalog), keyed by (set, shop).
+    Names from earlier runs stay, so a sold-out set keeps its name."""
+    merged = {}
+    if os.path.exists(path):
+        with open(path, newline="", encoding="utf-8") as f:
+            merged = {(r["set_num"], r["shop"]): r["name"] for r in csv.DictReader(f)}
+    merged.update(names)
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(NAME_FIELDS)
+        w.writerows((*key, name) for key, name in sorted(merged.items()))
+
+
+def drop_wrong_history(path: str, moved: set[tuple[str, str]]) -> int:
+    """Removes the saved prices of pages that turned out to sell another set; `moved` holds (set number we
+    filed the page under, URL). Returns the number of removed rows."""
+    if not moved or not os.path.exists(path):
+        return 0
+    with open(path, newline="", encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    kept = [r for r in rows if (r["set_num"], r["url"]) not in moved]
+    if len(kept) < len(rows):
+        with open(path, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=FIELDS)
+            w.writeheader()
+            w.writerows(kept)
+    return len(rows) - len(kept)
+
+
+def one_row_per_offer(rows: list[dict], moved: set[tuple[str, str]]) -> list[dict]:
+    """A page moved to another set may meet that set's own page in the same shop: the own page wins."""
+    moved_urls = {url for _, url in moved}
+    best: dict[tuple[str, str], dict] = {}
+    for r in sorted(rows, key=lambda r: r["url"] in moved_urls):  # own pages first; the sort keeps the order otherwise
+        best.setdefault((r["set_num"], r["shop"]), r)
+    return list(best.values())
+
+
 def _key(p: dict) -> dict:
     return {"set_num": p["set_num"], "shop": p["shop"]}
 
@@ -74,7 +117,7 @@ def _key(p: dict) -> dict:
 def save_report(path: str, report: list[dict]) -> None:
     """Status of the last run for each set-shop pair, for quick diagnosis."""
     with open(path, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=["set_num", "shop", "status", "detail"])
+        w = csv.DictWriter(f, fieldnames=["set_num", "shop", "status", "detail"], extrasaction="ignore")
         w.writeheader()
         w.writerows(report)
 
@@ -93,7 +136,8 @@ def load_products(data_dir: str) -> list[dict]:
 
 
 def scrape_product(p: dict, shop: dict, today: str, rates: dict) -> tuple[dict | None, dict]:
-    """Returns (price row or None, report row) for one product page."""
+    """Returns (price row or None, report row) for one product page. The report also carries the product
+    name and, when the page sells another set than its address says, that set's number as "moved_to"."""
     graphql = shop.get("magento_graphql")  # shops whose pages hold no price: ask their API instead
     try:
         html = fetch(magento_query_url(graphql, p["url"]) if graphql else p["url"]).decode("utf-8", errors="replace")
@@ -108,11 +152,15 @@ def scrape_product(p: dict, shop: dict, today: str, rates: dict) -> tuple[dict |
     if offer is None:
         detail = "product not listed in the shop's API" if graphql else f"page: {page_title(html)!r}, {len(html)} chars"
         return None, {**_key(p), "status": "no_price", "detail": f"price not found ({detail})"}
+    name = magento_name(html) if graphql else product_name(html)
+    moved_to = named_set(name, p["set_num"])
+    set_num = moved_to or p["set_num"]
     try:
-        row = build_row(today, p["set_num"], shop, p["url"], offer, rates)
+        row = build_row(today, set_num, shop, p["url"], offer, rates)
     except KeyError as e:  # currency missing from the exchange rates (e.g. NBP was down)
         return None, {**_key(p), "status": "error", "detail": f"no exchange rate for {e}"}
-    return row, {**_key(p), "status": "ok", "detail": f"{offer.price} {offer.currency}"}
+    detail = f"{offer.price} {offer.currency}" + (f", page sells {moved_to}" if moved_to else "")
+    return row, {**_key(p), "status": "ok", "detail": detail, "name": name, "moved_to": moved_to, "url": p["url"]}
 
 
 RETRY_PAUSE = 60.0   # seconds before the second pass over failed pages, so a shop that hiccupped can recover
@@ -126,6 +174,22 @@ def is_transient(detail: str) -> bool:
         code = detail[len("HTTP Error "):].split(":")[0]
         return code == "429" or code.startswith("5")
     return not detail.startswith("no exchange rate")
+
+
+MOVED_MAX_SHARE = 0.10  # more pages "selling another set" than this means the shop's names mislead us, not the addresses
+
+
+def undo_moves(rows: list[dict], report: list[dict], shop_id: str) -> None:
+    """Files every price under the set from the address again when too many of the shop's names disagree with it."""
+    moved = {r["url"]: r for r in report if r.get("moved_to")}
+    if len(moved) <= max(5, MOVED_MAX_SHARE * len(report)):
+        return
+    warn(f"{shop_id}: {len(moved)}/{len(report)} names give another set number, trusting the addresses")
+    for row in rows:
+        if row["url"] in moved:
+            row["set_num"] = moved[row["url"]]["set_num"]
+    for r in moved.values():
+        r["moved_to"], r["name"] = None, ""
 
 
 def scrape_shop(products: list[dict], shop: dict, today: str, rates: dict, delay: float,
@@ -164,6 +228,7 @@ def scrape_shop(products: list[dict], shop: dict, today: str, rates: dict, delay
                 streak += 1
             print(f"retry {p['set_num']} @ {p['shop']}: {rep['status']} {rep['detail']}")
             time.sleep(delay)
+    undo_moves(rows, report, shop["id"])
     ok = len(rows)
     errors = [r["detail"] for r in report if r["status"] != "ok"]
     retry_note = f", recovered {recovered}/{retried} on retry" if retried else ""
@@ -199,9 +264,18 @@ def main(data_dir: str = "data", delay: float = 2.0) -> int:
             rows += shop_rows
             report += shop_report
 
-    save_rows(os.path.join(data_dir, "prices.csv"), rows)
+    moved = {(r["set_num"], r["url"]) for r in report if r.get("moved_to")}
+    history = os.path.join(data_dir, "prices.csv")
+    removed = drop_wrong_history(history, moved)
+    if moved:
+        notice(f"{len(moved)} pages sell another set than their address says, {removed} old prices removed, "
+               f"e.g. {', '.join(sorted(n for n, _ in moved)[:5])}")
+    rows = one_row_per_offer(rows, moved)
+    save_rows(history, rows)
+    save_names(os.path.join(data_dir, "shop_names.csv"),
+               {(r["moved_to"] or r["set_num"], r["shop"]): r["name"] for r in report if r.get("name")})
     save_report(os.path.join(data_dir, "last_run.csv"), report)
-    notice(f"Saved {len(rows)} prices, failures: {len(report) - len(rows)}")
+    notice(f"Saved {len(rows)} prices, failures: {sum(r['status'] != 'ok' for r in report)}")
     return 0
 
 if __name__ == "__main__":

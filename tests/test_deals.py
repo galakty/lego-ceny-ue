@@ -100,6 +100,15 @@ class SeasonalTest(unittest.TestCase):
         found = deals.advent_calendars([unpriced, old, cal, make_set("1")], 2026)
         self.assertEqual([(s["num"], p) for s, p in found], [("60510", 85), ("76318", None)])
 
+    def test_calendar_year_change(self):
+        new_year, september = dt.date(2027, 1, 1), dt.date(2027, 9, 1)
+        self.assertEqual(pages.advent_year(new_year), 2026)
+        self.assertEqual(pages.advent_year(september), 2027)
+        nav = pages.quick_nav("", new_year)
+        self.assertNotIn("kalendarz-adwentowy", nav)
+        self.assertIn("kwiaty-lego/", nav)
+        self.assertIn("kalendarz-adwentowy-2027/", pages.quick_nav("", september))
+
     def test_seasonal_pages(self):
         cal = make_set("60510", [(85, True)])
         cal["name"] = "City Advent Calendar 2026"
