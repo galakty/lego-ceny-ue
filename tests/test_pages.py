@@ -83,7 +83,7 @@ class BuildTest(unittest.TestCase):
 
     def test_piece_page_has_stats_and_faq(self):
         page = self.read("klocki/250-500/index.html")
-        self.assertIn("<title>LEGO od 250 do 500 klocków – 1 zestaw od 165,82 zł | Klockownik</title>", page)
+        self.assertIn("<title>LEGO od 250 do 500 klocków (elementów) – 1 zestaw od 165,82 zł</title>", page)
         self.assertIn("Najmniej za klocek płacisz dziś w LEGO 60510 Set 60510: 0,66 zł za klocek", page)
         self.assertIn('href="../../klocki/ponad-1000/"', page)
         self.assertIn('"@type": "FAQPage"', page)
@@ -183,9 +183,34 @@ class BuildTest(unittest.TestCase):
 
     def test_age_page_text(self):
         page = self.read("wiek/13/index.html")
-        self.assertIn("<title>LEGO dla 13-latka i 13-latki", page)
+        self.assertIn("<title>Klocki LEGO dla 13-latka i 13-latki (13 lat)", page)
         self.assertIn("prezentu dla 13-latka albo 13-latki", page)
         self.assertIn("DUPLO", self.read("wiek/2/index.html"))
+
+
+class SearchPhrasesTest(unittest.TestCase):
+    """Texts for searches seen in Search Console, December 2026."""
+    def priced(self, num, price, age=7):
+        return make_set(num, 100 + price, age, theme="Fortnite", offers=[{**OFFER, "pln": price}])
+
+    def test_series_budgets(self):
+        sets = [self.priced("77070", 40), self.priced("77071", 90), self.priced("77072", 95), self.priced("77073", 400)]
+        page = pages.series_budgets("../../", "Fortnite", sets)
+        self.assertIn("<h2>LEGO Fortnite do 50 zł</h2>", page)
+        self.assertLess(page.index("do 100 zł</h2>"), page.index("77072"))
+        self.assertEqual(page.count("zestaw/77070/"), 1)  # not repeated under 100 zł
+        self.assertNotIn("do 200 zł", page)       # nothing between 100 and 200 zł
+        self.assertNotIn("77073", page)
+        self.assertEqual(pages.series_budgets("", "Fortnite", [make_set("1", 10)]), "")
+        self.assertIn("do 50 zł: 1, do 100 zł: 3, do 200 zł: 3", pages.series_faq("Fortnite", sets)[0][1])
+
+    def test_age_faq(self):
+        faq = pages.age_faq(7, [self.priced("77070", 40), self.priced("77071", 90)])
+        self.assertIn("7 lat", faq[0][0])
+        self.assertIn("Fortnite", faq[0][1])
+        self.assertEqual(faq[1], ("Ile kosztuje LEGO dla siedmiolatka?",
+                                  "Od 40,00 zł. Do 50 zł mamy dziś 1 zestaw. Do 100 zł mamy dziś 2 zestawy. Do 200 zł mamy dziś 2 zestawy."))
+        self.assertEqual(pages.age_faq(7, []), [])
 
 
 class BlackFridayTextTest(unittest.TestCase):
