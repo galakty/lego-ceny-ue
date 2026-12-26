@@ -35,9 +35,14 @@ function plural(n, one, few, many) {
 }
 const piecesWord = (n) => plural(n, "klocek", "klocki", "klocków");
 
+// Polish name from the shops when we have one; the catalog's name is English
+const nameOf = (s) => s.name_pl || s.name;
+// "Żółw" -> "zolw", so the search works without Polish letters too
+const fold = (text) => text.toLowerCase().replace(/ł/g, "l").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
 function readFilters() {
   return {
-    q: els.q.value.trim().toLowerCase(),
+    q: fold(els.q.value.trim()),
     age: els.age.value === "" ? null : Number(els.age.value),
     pmin: els.pmin.value === "" ? null : Number(els.pmin.value),
     pmax: els.pmax.value === "" ? null : Number(els.pmax.value),
@@ -48,7 +53,7 @@ function readFilters() {
 }
 
 function matches(s, f) {
-  if (f.q && !s.name.toLowerCase().includes(f.q) && !s.num.startsWith(f.q)) return false;
+  if (f.q && !fold(s.name).includes(f.q) && !(s.name_pl && fold(s.name_pl).includes(f.q)) && !s.num.startsWith(f.q)) return false;
   if (f.pmin != null && s.pieces < f.pmin) return false;
   if (f.pmax != null && s.pieces > f.pmax) return false;
   if (f.theme && s.theme !== f.theme) return false;
@@ -103,10 +108,10 @@ function card(s) {
   const cost = bestCost(s);
   const meta = [s.num, `${int.format(s.pieces)} ${piecesWord(s.pieces)}`, ageLabel(s)].filter(Boolean).join(" · ");
   const li = el("li", {},
-    el("article", { class: "card", tabindex: "0", role: "button", "aria-label": `${s.name}, szczegóły` },
+    el("article", { class: "card", tabindex: "0", role: "button", "aria-label": `${nameOf(s)}, szczegóły` },
       el("div", { class: "img" }, s.img ? el("img", { src: s.img, alt: "", loading: "lazy" }) : null),
       el("div", { class: "body" },
-        el("h2", {}, s.name),
+        el("h2", {}, nameOf(s)),
         el("div", { class: "meta" }, meta),
         el("div", { class: "meta" }, [s.theme, s.year].filter(Boolean).join(" · ")),
         cost != null
@@ -222,8 +227,8 @@ function openDetail(s) {
   const refPrice = s.lego_de_eur ? el("p", { class: "meta" }, `Cena katalogowa LEGO w Niemczech: ${eur.format(s.lego_de_eur)}`) : null;
   els.detail.replaceChildren(el("div", { class: "detail" },
     el("header", {},
-      s.img ? el("img", { src: s.img, alt: s.name }) : null,
-      el("div", {}, el("h2", {}, s.name), el("div", { class: "meta" }, facts), refPrice,
+      s.img ? el("img", { src: s.img, alt: nameOf(s) }) : null,
+      el("div", {}, el("h2", {}, nameOf(s)), s.name_pl ? el("div", { class: "meta" }, s.name) : null, el("div", { class: "meta" }, facts), refPrice,
         el("p", {}, el("a", { href: `zestaw/${s.num}/` }, "Strona zestawu →"))),
       close),
     priceSummary(s),
