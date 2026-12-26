@@ -14,6 +14,9 @@ const els = {
 // URL parameter names, so filtered views can be shared, e.g. ?wiek=6&od=500
 const PARAMS = { q: "q", age: "wiek", pmin: "od", pmax: "do", theme: "seria", offers: "ceny", sort: "sort" };
 
+// the filters in the link the visitor came with: syncUrl rewrites location before sets-more.json arrives
+const START_PARAMS = new URLSearchParams(location.search);
+
 let sets = [];
 let filtered = [];
 let shown = 0;
@@ -34,6 +37,14 @@ function plural(n, one, few, many) {
   return many;
 }
 const piecesWord = (n) => plural(n, "klocek", "klocki", "klocków");
+
+// Rebrickable's resized copy of a set photo; the originals are up to 2400 px and ~2 MB (pages.thumb)
+const REBRICKABLE_SETS = "https://cdn.rebrickable.com/media/sets/";
+const thumb = (img, size) => img.startsWith(REBRICKABLE_SETS)
+  ? `${img.replace(REBRICKABLE_SETS, "https://cdn.rebrickable.com/media/thumbs/sets/")}/${size}x${size}p.jpg` : img;
+const CARD_SIZES = "(max-width: 760px) 50vw, 240px"; // pages.CARD_SIZES
+const cardImg = (img) => el("img", { src: thumb(img, 500), srcset: `${thumb(img, 250)} 250w, ${thumb(img, 500)} 500w`,
+  sizes: CARD_SIZES, alt: "", loading: "lazy" });
 
 // Polish name from the shops when we have one; the catalog's name is English
 const nameOf = (s) => s.name_pl || s.name;
@@ -109,7 +120,7 @@ function card(s) {
   const meta = [s.num, `${int.format(s.pieces)} ${piecesWord(s.pieces)}`, ageLabel(s)].filter(Boolean).join(" · ");
   const li = el("li", {},
     el("article", { class: "card", tabindex: "0", role: "button", "aria-label": `${nameOf(s)}, szczegóły` },
-      el("div", { class: "img" }, s.img ? el("img", { src: s.img, alt: "", loading: "lazy" }) : null),
+      el("div", { class: "img" }, s.img ? cardImg(s.img) : null),
       el("div", { class: "body" },
         el("h2", {}, nameOf(s)),
         el("div", { class: "meta" }, meta),
@@ -178,18 +189,22 @@ function noPriceLabel() {
   return names.length ? `Sprawdź cenę na ${joined} →` : "Brak cen";
 }
 
+// no shop has a delivery cost yet, so those columns would only show "?" and "–" (pages.has_delivery)
+const hasDelivery = (offers) => offers.some((o) => o.shipping != null || o.total != null || o.ships_to_pl === false);
+
 function offersTable(s) {
   if (!s.offers.length) return noPriceCta(s);
+  const delivery = hasDelivery(s.offers);
   const rows = s.offers.map((o, i) => el("tr", { class: i === 0 ? "best" : null },
     el("td", {}, el("a", { href: o.url, target: "_blank", rel: o.sponsored ? "sponsored noopener nofollow" : "noopener nofollow" }, o.shop)),
     el("td", {}, o.country),
     el("td", { class: "num" }, o.currency === "PLN" ? pln.format(o.pln) : `${new Intl.NumberFormat("pl-PL", { style: "currency", currency: o.currency }).format(o.price)} (${pln.format(o.pln)})`),
-    el("td", { class: "num" }, o.shipping != null ? pln.format(o.shipping) : (o.ships_to_pl === false ? "nie wysyła do PL" : "?")),
-    el("td", { class: "num" }, o.total != null ? pln.format(o.total) : "–")));
+    delivery ? el("td", { class: "num" }, o.shipping != null ? pln.format(o.shipping) : (o.ships_to_pl === false ? "nie wysyła do PL" : "?")) : null,
+    delivery ? el("td", { class: "num" }, o.total != null ? pln.format(o.total) : "–") : null));
   return el("div", { class: "table-scroll" }, el("table", {},
     el("thead", {}, el("tr", {},
       el("th", {}, "Sklep"), el("th", {}, "Kraj"), el("th", { class: "num" }, "Cena"),
-      el("th", { class: "num" }, "Dostawa do PL"), el("th", { class: "num" }, "Razem"))),
+      delivery ? el("th", { class: "num" }, "Dostawa do PL") : null, delivery ? el("th", { class: "num" }, "Razem") : null)),
     el("tbody", {}, ...rows)));
 }
 
@@ -227,15 +242,22 @@ function openDetail(s) {
   const refPrice = s.lego_de_eur ? el("p", { class: "meta" }, `Cena katalogowa LEGO w Niemczech: ${eur.format(s.lego_de_eur)}`) : null;
   els.detail.replaceChildren(el("div", { class: "detail" },
     el("header", {},
-      s.img ? el("img", { src: s.img, alt: nameOf(s) }) : null,
+      s.img ? el("img", { src: thumb(s.img, 500), alt: nameOf(s) }) : null,
       el("div", {}, el("h2", {}, nameOf(s)), s.name_pl ? el("div", { class: "meta" }, s.name) : null, el("div", { class: "meta" }, facts), refPrice,
         el("p", {}, el("a", { href: `zestaw/${s.num}/` }, "Strona zestawu →"))),
       close),
     priceSummary(s),
     offersTable(s),
-    s.offers.length ? affiliateLinks(s) : null,
-    historyChart(s.history)));
+    s.offers.length ? affiliateLinks(s) : null));
   els.detail.showModal();
+  // the history has its own small file per set, so the search does not download every set's history up front
+  if (s.offers.length) {
+    const box = els.detail.firstChild;
+    fetch(`data/history/${s.num}.json`)
+      .then((r) => (r.ok ? r.json() : []))
+      .then((history) => { const chart = historyChart(history); if (chart && box.isConnected) box.append(chart); })
+      .catch(() => {});
+  }
 }
 
 function syncChips(f) {
@@ -271,9 +293,13 @@ function readUrl() {
 }
 
 function fillSelects() {
-  for (let a = 1; a <= 18; a++) els.age.append(el("option", { value: a }, a === 18 ? "18 lat i więcej" : `${a} ${a === 1 ? "rok" : a < 5 ? "lata" : "lat"}`));
+  if (els.age.options.length === 1) {
+    for (let a = 1; a <= 18; a++) els.age.append(el("option", { value: a }, a === 18 ? "18 lat i więcej" : `${a} ${a === 1 ? "rok" : a < 5 ? "lata" : "lat"}`));
+  }
   const themes = [...new Set(sets.map((s) => s.theme).filter(Boolean))].sort((a, b) => a.localeCompare(b, "pl"));
-  for (const t of themes) els.theme.append(el("option", { value: t }, t));
+  const chosen = els.theme.value || START_PARAMS.get(PARAMS.theme) || "";
+  els.theme.replaceChildren(els.theme.options[0], ...themes.map((t) => el("option", { value: t }, t)));
+  els.theme.value = chosen;
   const withAge = sets.filter((s) => s.age_min != null).length;
   els.ageHint.textContent = withAge < sets.length ? `Wiek znamy dla ${int.format(withAge)} z ${int.format(sets.length)} zestawów.` : "";
 }
@@ -302,7 +328,20 @@ els.detail.addEventListener("click", (e) => { if (e.target === els.detail) els.d
 
 if (matchMedia("(max-width: 760px)").matches) $("filters-box").open = false;
 
-fetch("data/sets.json")
-  .then((r) => r.json())
+// the priced sets come first, so the list shows quickly on a phone; sets without prices follow for the search
+const loadSets = (file) => fetch(file).then((r) => r.json()).then((data) => {
+  for (const s of data) s.offers ||= [];
+  return data;
+});
+
+loadSets("data/sets.json")
   .then((data) => { sets = data; fillSelects(); readUrl(); apply(); })
-  .catch(() => { els.count.textContent = "Nie udało się wczytać danych."; });
+  .then(() => loadSets("data/sets-more.json"))
+  .then((more) => {
+    sets = sets.concat(more);
+    fillSelects();
+    // the shown list changes only for a search or with "only priced" off; otherwise leave the page where it is
+    const f = readFilters();
+    if (f.q || !f.offers || f.theme) apply();
+  })
+  .catch(() => { if (!sets.length) els.count.textContent = "Nie udało się wczytać danych."; });

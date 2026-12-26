@@ -132,6 +132,31 @@ def build_sets(sets: list[dict], ages: dict[str, dict], offers, history, polish:
     return out
 
 
+def browser_set(s: dict) -> dict:
+    """A set as the browser search gets it: without the price history (only the detail view draws it, from its
+    own file) and without empty fields, which the scripts read as missing anyway. The full list was 4.9 MB."""
+    out = {k: v for k, v in s.items() if k not in ("history", "offers") and v is not None and v != ""}
+    if s["offers"]:
+        out["offers"] = [{k: v for k, v in o.items() if k != "date" and v is not None} for o in s["offers"]]
+    return out
+
+
+def write_browser_data(payload: list[dict], data_dir: str) -> None:
+    """sets.json holds the priced sets, which the home page shows first and the gift finder uses; sets-more.json
+    the rest, which the search loads afterwards; history/<num>.json one set's lowest price per day."""
+    os.makedirs(os.path.join(data_dir, "history"), exist_ok=True)
+
+    def dump(data, *path):
+        with open(os.path.join(data_dir, *path), "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
+
+    dump([browser_set(s) for s in payload if s["offers"]], "sets.json")
+    dump([browser_set(s) for s in payload if not s["offers"]], "sets-more.json")
+    for s in payload:
+        if s["offers"] and len(s["history"]) >= 2:  # the detail view draws it for priced sets; a chart needs two days
+            dump(s["history"], "history", f"{s['num']}.json")
+
+
 def stats(payload: list[dict], page_count: int) -> str:
     with_age = sum(s["age_min"] is not None for s in payload)
     with_offers = sum(bool(s["offers"]) for s in payload)
@@ -150,9 +175,7 @@ def build(data_dir: str = "data", out_dir: str = "site") -> str:
     if os.path.exists(out_dir):
         shutil.rmtree(out_dir)
     shutil.copytree(TEMPLATE_DIR, out_dir)
-    os.makedirs(os.path.join(out_dir, "data"), exist_ok=True)
-    with open(os.path.join(out_dir, "data", "sets.json"), "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
+    write_browser_data(payload, os.path.join(out_dir, "data"))
     programs = affiliates.load(os.path.join(data_dir, "affiliates.json"))
     with open(os.path.join(out_dir, "config.js"), "w", encoding="utf-8") as f:
         # the browser search builds the same affiliate links as the static pages
