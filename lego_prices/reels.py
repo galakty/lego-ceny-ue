@@ -8,7 +8,7 @@ import statistics
 import tempfile
 from collections import defaultdict
 
-from . import catalog, deals, pages
+from . import catalog, deals, names, pages
 from .net import fetch
 from .scrape import load_shops
 
@@ -116,7 +116,7 @@ def video_deal(pick: dict, s: dict, shop_names: dict[str, str], index: int) -> d
         "cta_url": BF_LINK if bf else XMAS_LINK if xmas else "klockownik.pl",
         "set_num": pick["set_num"],
         "theme": theme_label(s.get("theme", "")),
-        "name": s.get("name", pick["set_num"]),
+        "name": s.get("name_pl") or s.get("name", pick["set_num"]),
         "offers": [(shop_names.get(shop, shop), price) for shop, price in pick["offers"]],
         "diff": pick["diff"],
         "pct": pick["pct"],
@@ -184,6 +184,7 @@ def build(data_dir: str = "data", out_dir: str = "site", count: int = COUNT) -> 
         return "No prices, no reels"
     day = max(picks)
     sets = {s["set_num"]: s for s in catalog.load_catalog(os.path.join(data_dir, "sets.csv"))}
+    polish = names.load(os.path.join(data_dir, "shop_names.csv"), {n: s["name"] for n, s in sets.items()})
     shop_names = {k: v.get("name", k) for k, v in load_shops(os.path.join(data_dir, "shops.json")).items()}
     logo = os.path.join(os.path.dirname(__file__), "site_template", "logo.png")
     target = os.path.join(out_dir, OUT_PATH)
@@ -191,7 +192,7 @@ def build(data_dir: str = "data", out_dir: str = "site", count: int = COUNT) -> 
     items = []
     with tempfile.TemporaryDirectory() as tmp:
         for i, pick in enumerate(picks[day]):
-            s = sets.get(pick["set_num"], {})
+            s = {**sets.get(pick["set_num"], {}), "name_pl": polish.get(pick["set_num"])}
             deal = video_deal(pick, s, shop_names, i)
             photo = None
             if s.get("img_url"):

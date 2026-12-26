@@ -10,7 +10,7 @@ import base64
 import re
 from urllib.parse import quote
 
-from . import affiliates, brickset, catalog, deals, fx, pages
+from . import affiliates, brickset, catalog, deals, fx, names, pages
 from .scrape import load_shops
 
 TEMPLATE_DIR = os.path.join(os.path.dirname(__file__), "site_template")
@@ -106,7 +106,7 @@ def price_history(prices: list[dict]) -> dict[str, list[list]]:
     return {s: sorted([d, p] for d, p in days.items()) for s, days in best.items()}
 
 
-def build_sets(sets: list[dict], ages: dict[str, dict], offers, history) -> list[dict]:
+def build_sets(sets: list[dict], ages: dict[str, dict], offers, history, polish: dict[str, str] | None = None) -> list[dict]:
     latest = max((h[-1][0] for h in history.values() if h), default=None)
     out = []
     for s in sets:
@@ -114,6 +114,7 @@ def build_sets(sets: list[dict], ages: dict[str, dict], offers, history) -> list
         out.append({
             "num": s["set_num"],
             "name": s["name"],
+            "name_pl": (polish or {}).get(s["set_num"]),  # what people see; filters keep matching the English name
             "year": s["year"],
             "pieces": s["num_parts"],
             "theme": s["theme"],
@@ -134,7 +135,8 @@ def build_sets(sets: list[dict], ages: dict[str, dict], offers, history) -> list
 def stats(payload: list[dict], page_count: int) -> str:
     with_age = sum(s["age_min"] is not None for s in payload)
     with_offers = sum(bool(s["offers"]) for s in payload)
-    return f"{len(payload)} sets, {with_age} with age, {with_offers} with prices, {page_count} pages in sitemap"
+    with_polish = sum(bool(s.get("name_pl")) for s in payload)
+    return f"{len(payload)} sets, {with_age} with age, {with_polish} with a Polish name, {with_offers} with prices, {page_count} pages in sitemap"
 
 
 def build(data_dir: str = "data", out_dir: str = "site") -> str:
@@ -142,7 +144,8 @@ def build(data_dir: str = "data", out_dir: str = "site") -> str:
     ages = brickset.load(os.path.join(data_dir, "brickset.csv"))
     prices = load_prices(os.path.join(data_dir, "prices.csv"))
     shops = load_shops(os.path.join(data_dir, "shops.json"))
-    payload = build_sets(sets, ages, latest_offers(prices, shops), price_history(prices))
+    payload = build_sets(sets, ages, latest_offers(prices, shops), price_history(prices),
+                         names.load(os.path.join(data_dir, "shop_names.csv"), {s["set_num"]: s["name"] for s in sets}))
 
     if os.path.exists(out_dir):
         shutil.rmtree(out_dir)

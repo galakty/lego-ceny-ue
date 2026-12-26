@@ -80,7 +80,7 @@ function card({ s, o }) {
   return el("li", { class: "gift" },
     el("a", { class: "img", href: `${ROOT}zestaw/${s.num}/` }, s.img ? el("img", { src: s.img, alt: "", loading: "lazy" }) : null),
     el("div", { class: "body" },
-      el("h2", {}, el("a", { href: `${ROOT}zestaw/${s.num}/` }, s.name)),
+      el("h2", {}, el("a", { href: `${ROOT}zestaw/${s.num}/` }, s.name_pl || s.name)),
       el("div", { class: "meta" }, [s.num, `${int.format(s.pieces)} ${plural(s.pieces, "klocek", "klocki", "klocków")}`, ageText(s), s.theme].filter(Boolean).join(" · ")),
       el("div", { class: "price" }, pln.format(price)),
       s.pieces ? el("div", { class: "meta" }, `${pln.format(price / s.pieces)} za klocek`) : null,

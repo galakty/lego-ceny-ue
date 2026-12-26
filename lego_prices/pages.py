@@ -164,6 +164,11 @@ def ranked(sets: list[dict], age: int | None = None) -> list[dict]:
     return sorted(sets, key=lambda s: (best_cost(s) is None, age - s["age_min"] if age is not None else 0, -s["year"], s["num"]))
 
 
+def display_name(s: dict) -> str:
+    """The Polish name when shops gave us one, else the catalog's English name."""
+    return s.get("name_pl") or s["name"]
+
+
 def has_price(s: dict) -> bool:
     """A list page is worth indexing once one of its sets has a price (now or in the history)."""
     return bool(s["offers"] or s["history"])
@@ -410,7 +415,7 @@ def card_list(root: str, sets: list[dict], notes: dict[str, tuple[float, str]] |
         img = f'<img src="{e(s["img"])}" alt="" loading="lazy">' if s["img"] else ""
         items.append(
             f'<li><a class="card" href="{root}{set_path(s)}"><div class="img">{img}</div>'
-            f'<div class="body"><h2>{e(s["name"])}</h2><div class="meta">{e(meta)}</div>'
+            f'<div class="body"><h2>{e(display_name(s))}</h2><div class="meta">{e(meta)}</div>'
             f'<div class="meta">{e(" · ".join(str(x) for x in (s["theme"], s["year"]) if x))}</div>{price}</div></a></li>')
     return f'<ul class="grid">{"".join(items)}</ul>'
 
@@ -530,7 +535,7 @@ def age_phrase(s: dict) -> str:
 
 def set_faq(s: dict, cost: float | None, shop_names: list[str]) -> list[tuple[str, str]]:
     """Questions people type with a set number ("lego 11377 cena", "ile klocków ma lego 11377"), answered from our data."""
-    name = f"LEGO {s['num']} {s['name']}"
+    name = f"LEGO {s['num']} {display_name(s)}"
     faq = []
     if cost is not None:
         offers = len(s["offers"])
@@ -555,7 +560,7 @@ def set_faq(s: dict, cost: float | None, shop_names: list[str]) -> list[tuple[st
         faq.append((f"Ile klocków ma LEGO {s['num']}?", answer))
     if age_phrase(s):
         faq.append((f"Dla jakiego wieku jest LEGO {s['num']}?",
-                    f"LEGO poleca zestaw {s['num']} {s['name']} {age_phrase(s)}. Wiek na pudełku oznacza, że dziecko zbuduje model samodzielnie."))
+                    f"LEGO poleca zestaw {s['num']} {display_name(s)} {age_phrase(s)}. Wiek na pudełku oznacza, że dziecko zbuduje model samodzielnie."))
     if s.get("exit_date") and s["exit_date"] >= dt.date.today().isoformat():
         faq.append((f"Kiedy LEGO {s['num']} zostanie wycofany?",
                     f"Według Brickset LEGO planuje zakończyć sprzedaż zestawu {name}: {month_text(s['exit_date'])}. "
@@ -581,11 +586,11 @@ def set_page(s: dict, related: list[dict], site_url: str, affiliates: dict | Non
     url = f"{site_url}/{set_path(s)}"
     facts = [f"Numer {s['num']}", pieces_text(s["pieces"]), age_text(s) and f"wiek {age_text(s)}", s["theme"], str(s["year"])]
     cost = best_cost(s)
-    title = f"LEGO {s['num']} {s['name']} – {'cena od ' + pln(cost) if cost is not None else 'ceny'}, {pieces_text(s['pieces'])}"
+    title = f"LEGO {s['num']} {display_name(s)} – {'cena od ' + pln(cost) if cost is not None else 'ceny'}, {pieces_text(s['pieces'])}"
     # the price goes first: it is what a searcher compares between results
     shops = len(s["offers"])
     price_part = (f"cena od {pln(cost)}" + (f" w {shops} sklepach" if shops > 1 else "") + ", " if cost is not None else "")
-    description = (f"LEGO {s['num']} {s['name']}: {price_part}{pieces_text(s['pieces'])}"
+    description = (f"LEGO {s['num']} {display_name(s)}: {price_part}{pieces_text(s['pieces'])}"
                    + (f", {age_text(s)}" if age_text(s) else "") + f", {s['theme']} {s['year']}. "
                    + ("Wykres i najniższa cena z 30 dni. " if s["history"] else "")
                    + "Porównaj ceny w sklepach, sprawdzane codziennie.")
@@ -610,12 +615,13 @@ def set_page(s: dict, related: list[dict], site_url: str, affiliates: dict | Non
                 f'<a href="{root}{RETIRING_PATH}">Inne wycofywane zestawy</a></p>')
 
     trail = [(s["theme"], f"seria/{slugify(s['theme'])}/")] if s["theme"] else []
-    body = f"""{breadcrumbs(root, trail + [(s['name'], None)])}
+    body = f"""{breadcrumbs(root, trail + [(display_name(s), None)])}
     <article class="set">
       <div class="set-head">
-        {f'<img src="{e(s["img"])}" alt="LEGO {e(s["num"])} {e(s["name"])}">' if s["img"] else ""}
+        {f'<img src="{e(s["img"])}" alt="LEGO {e(s["num"])} {e(display_name(s))}">' if s["img"] else ""}
         <div>
-          <h1>LEGO {e(s['num'])} {e(s['name'])}</h1>
+          <h1>LEGO {e(s['num'])} {e(display_name(s))}</h1>
+          {f'<p class="meta">Angielska nazwa: {e(s["name"])}</p>' if s.get("name_pl") else ""}
           <p class="meta">{e(" · ".join(f for f in facts if f))}</p>
           {ref}
         </div>
@@ -631,8 +637,10 @@ def set_page(s: dict, related: list[dict], site_url: str, affiliates: dict | Non
     </article>
     {f'<h2>Podobne zestawy</h2>{card_list(root, related)}' if related else ""}"""
 
-    product = {"@type": "Product", "name": f"LEGO {s['num']} {s['name']}",
+    product = {"@type": "Product", "name": f"LEGO {s['num']} {display_name(s)}",
                "sku": s["num"], "brand": {"@type": "Brand", "name": "LEGO"}, "url": url}
+    if s.get("name_pl"):
+        product["alternateName"] = s["name"]
     if s["img"]:
         product["image"] = s["img"]
     if s["offers"]:
@@ -663,7 +671,7 @@ def value_table(root: str, sets: list[dict]) -> str:
         cost = deals.best_in_stock(s)
         if cost is None or not s["pieces"]:
             break
-        rows.append(f'<tr><td>{i}</td><td><a href="{root}{set_path(s)}">LEGO {e(s["num"])} {e(s["name"])}</a></td>'
+        rows.append(f'<tr><td>{i}</td><td><a href="{root}{set_path(s)}">LEGO {e(s["num"])} {e(display_name(s))}</a></td>'
                     f'<td class="num">{s["pieces"]}</td><td class="num">{pln(cost)}</td><td class="num"><strong>{pln(cost / s["pieces"])}</strong></td></tr>')
     if not rows:
         return ""
@@ -685,7 +693,7 @@ def series_budgets(root: str, name: str, sets: list[dict]) -> str:
         below = budget
         if not found:
             continue
-        rows = "".join(f'<li><a href="{root}{set_path(s)}">LEGO {e(s["num"])} {e(s["name"])}</a>: {pln(p)}, {pieces_text(s["pieces"])}</li>'
+        rows = "".join(f'<li><a href="{root}{set_path(s)}">LEGO {e(s["num"])} {e(display_name(s))}</a>: {pln(p)}, {pieces_text(s["pieces"])}</li>'
                        for s, p in found[:SERIES_PICKS])
         out.append(f'<h2>LEGO {e(name)} do {budget} zł</h2><ul>{rows}</ul>')
     return f'<section class="about">{"".join(out)}</section>' if out else ""
@@ -699,7 +707,7 @@ def series_faq(name: str, sets: list[dict]) -> list[tuple[str, str]]:
     counts = [(b, sum(p <= b for _, p in priced)) for b in SERIES_BUDGETS]
     within = ", ".join(f"do {b} zł: {n}" for b, n in counts if n)
     return [(f"Ile kosztują klocki LEGO {name}?",
-             f"Najtańszy dostępny dziś zestaw LEGO {name} to {low['num']} {low['name']} za {pln(price)}. "
+             f"Najtańszy dostępny dziś zestaw LEGO {name} to {low['num']} {display_name(low)} za {pln(price)}. "
              f"W sprzedaży mamy {count_text(len(priced))}" + (f" ({within})." if within else "."))]
 
 
@@ -1082,7 +1090,7 @@ def seasonal_pages(sets: list[dict], site_url: str, year: int, today: dt.date | 
 def gift_budget_faq(items: list[tuple[dict, float]], budget: int, xmas: bool, year: int) -> list[tuple[str, str]]:
     faq = []
     if items:
-        top = ", ".join(f"LEGO {s['num']} {s['name']} ({pln(p)}, {pieces_text(s['pieces'])})" for s, p in items[:3])
+        top = ", ".join(f"LEGO {s['num']} {display_name(s)} ({pln(p)}, {pieces_text(s['pieces'])})" for s, p in items[:3])
         faq.append((f"Jaki zestaw LEGO do {budget} zł wybrać?",
                     f"Dziś najwięcej klocków za {budget} zł dają: {top}. Wybierając prezent, sprawdź też wiek podany na pudełku "
                     "i serię, którą dziecko lubi."))
@@ -1270,14 +1278,14 @@ def pieces_faq(title: str, sets: list[dict]) -> list[tuple[str, str]]:
     value = min((t for t in priced if t[0]["pieces"]), key=lambda t: t[1] / t[0]["pieces"])
     biggest = max(priced, key=lambda t: t[0]["pieces"])
     faq = [(f"Ile kosztuje {name}?",
-            f"Dziś najtańszy jest LEGO {cheapest[0]['num']} {cheapest[0]['name']} za {pln(cheapest[1])}. "
+            f"Dziś najtańszy jest LEGO {cheapest[0]['num']} {display_name(cheapest[0])} za {pln(cheapest[1])}. "
             f"W sprzedaży mamy {count_text(len(priced))} z tego przedziału."),
            ("Który zestaw ma najtańszy klocek?",
-            f"Najmniej za klocek płacisz dziś w LEGO {value[0]['num']} {value[0]['name']}: {per_piece(value[1], value[0]['pieces'])} "
+            f"Najmniej za klocek płacisz dziś w LEGO {value[0]['num']} {display_name(value[0])}: {per_piece(value[1], value[0]['pieces'])} "
             f"({pln(value[1])} za {pieces_text(value[0]['pieces'])}).")]
     if biggest is not value:
         faq.append(("Jaki jest największy zestaw z tej listy?",
-                    f"Najwięcej klocków ma LEGO {biggest[0]['num']} {biggest[0]['name']}: {pieces_text(biggest[0]['pieces'])}, "
+                    f"Najwięcej klocków ma LEGO {biggest[0]['num']} {display_name(biggest[0])}: {pieces_text(biggest[0]['pieces'])}, "
                     f"dziś od {pln(biggest[1])}."))
     return faq
 
