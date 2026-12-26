@@ -8,6 +8,7 @@ microdata (itemprop="price"), which Shoper shops use.
 import json
 import re
 from dataclasses import dataclass
+from html import unescape
 from html.parser import HTMLParser
 from urllib.parse import urlencode, urlparse
 
@@ -132,7 +133,7 @@ def _amazon_offer(html: str) -> Offer | None:
 
 # Magento PWA shops (Świat Książki) render the product page in the browser: the HTML has no price,
 # so we ask the shop's GraphQL API for the product behind the page's URL key.
-_MAGENTO_QUERY = ('{products(filter:{url_key:{eq:%s}}){items{stock_status '
+_MAGENTO_QUERY = ('{products(filter:{url_key:{eq:%s}}){items{name stock_status '
                   'price_range{minimum_price{final_price{value currency}}}}}}')
 
 
@@ -157,9 +158,51 @@ def magento_offer(body: str) -> Offer | None:
     return Offer(value, (price.get("currency") or "PLN").upper(), None if status is None else status == "IN_STOCK")
 
 
+def magento_name(body: str) -> str:
+    """Product name from the GraphQL answer, or ""."""
+    try:
+        return re.sub(r"\s+", " ", json.loads(body)["data"]["products"]["items"][0]["name"]).strip()
+    except (ValueError, KeyError, IndexError, TypeError, AttributeError):
+        return ""
+
+
 def page_title(html: str) -> str:
     m = re.search(r"<title[^>]*>(.*?)</title>", html, re.S | re.I)
     return re.sub(r"\s+", " ", m.group(1)).strip()[:80] if m else ""
+
+
+_H1 = re.compile(r"<h1[^>]*>(.*?)</h1>", re.S | re.I)
+
+
+def product_name(html: str) -> str:
+    """Name of the product the page sells: JSON-LD Product, then the first <h1>, then <title>."""
+    c = _Collector()
+    c.feed(html)
+    for raw in c.jsonld:
+        try:
+            data = json.loads(raw.strip())
+        except json.JSONDecodeError:
+            continue
+        for node in _walk(data):
+            types = node.get("@type", "")
+            if "Product" in (types if isinstance(types, list) else [types]) and isinstance(node.get("name"), str):
+                return re.sub(r"\s+", " ", unescape(node["name"])).strip()
+    m = _H1.search(html)
+    text = re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", m.group(1)))).strip() if m else ""
+    return text or unescape(page_title(html))
+
+
+_SET_NUMBER = re.compile(r"(?<!\d)\d{5}(?!\d)")
+
+
+def named_set(name: str, set_num: str) -> str | None:
+    """Number of the set the product name is about, when it is clearly not `set_num`; None otherwise.
+    Shops reuse old addresses: the page behind ".../lego-71872-..." may sell set 71871. Only five-digit
+    numbers are compared, since four digits in a name are often a year or a piece count."""
+    found = set(_SET_NUMBER.findall(name))
+    if not _SET_NUMBER.fullmatch(set_num) or set_num in found or len(found) != 1:
+        return None
+    return found.pop()
 
 
 def extract_offer(html: str) -> Offer | None:

@@ -55,9 +55,14 @@ def is_sponsored(url: str, shop: dict) -> bool:
     return shop_link(url, shop) != url
 
 
+MAX_OFFER_AGE_DAYS = 3  # a page that failed for longer (removed product, blocked shop) no longer proves the price
+
+
 def latest_offers(prices: list[dict], shops: dict[str, dict]) -> dict[str, list[dict]]:
     """Newest price per (set, shop), cheapest first by total cost (or price when shipping is unknown).
-    Shops whose newest offer is sold out are left out."""
+    Shops whose newest offer is sold out, or older than MAX_OFFER_AGE_DAYS before the last scrape, are left out."""
+    last = max((r["date"] for r in prices), default=None)
+    oldest = (dt.date.fromisoformat(last) - dt.timedelta(days=MAX_OFFER_AGE_DAYS)).isoformat() if last else ""
     newest: dict[tuple[str, str], dict] = {}
     for row in prices:
         key = (row["set_num"], row["shop"])
@@ -66,6 +71,8 @@ def latest_offers(prices: list[dict], shops: dict[str, dict]) -> dict[str, list[
     offers = defaultdict(list)
     for (set_num, shop_id), row in newest.items():
         if row["in_stock"] == "0":  # a sold-out offer is no real price, so it never shows or counts as cheapest
+            continue
+        if row["date"] < oldest:
             continue
         shop = shops.get(shop_id, {})
         offers[set_num].append({
