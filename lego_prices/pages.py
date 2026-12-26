@@ -169,6 +169,27 @@ def display_name(s: dict) -> str:
     return s.get("name_pl") or s["name"]
 
 
+REBRICKABLE_SETS = "https://cdn.rebrickable.com/media/sets/"
+
+
+def thumb(img: str, size: int) -> str:
+    """Rebrickable's resized copy of a set photo, at most size x size pixels. The originals are up to 2400 px and
+    about 2 MB, far too heavy for a phone; keep in sync with thumb in app.js and gift.js."""
+    if not img.startswith(REBRICKABLE_SETS):
+        return img
+    return f"{img.replace(REBRICKABLE_SETS, 'https://cdn.rebrickable.com/media/thumbs/sets/', 1)}/{size}x{size}p.jpg"
+
+
+def img_tag(img: str, alt: str, sizes: str, small: int = 250, large: int = 500, lazy: bool = True) -> str:
+    """<img> that lets the browser pick the smaller or the larger thumbnail for the screen."""
+    loading = ' loading="lazy"' if lazy else ""
+    return (f'<img src="{e(thumb(img, large))}" srcset="{e(thumb(img, small))} {small}w, {e(thumb(img, large))} {large}w" '
+            f'sizes="{sizes}" alt="{e(alt)}"{loading}>')
+
+
+CARD_SIZES = "(max-width: 760px) 50vw, 240px"  # two cards a row on a phone, see .grid in style.css
+
+
 def has_price(s: dict) -> bool:
     """A list page is worth indexing once one of its sets has a price (now or in the history)."""
     return bool(s["offers"] or s["history"])
@@ -343,7 +364,7 @@ def layout(root: str, title: str, description: str, canonical: str, body: str, j
   <link rel="stylesheet" href="{root}style.css">{ld}
 </head>
 <body>
-  <header class="top"><div class="wrap">
+  <header class="top sub"><div class="wrap">
     <a class="brand" href="{root}"><img src="{root}brick.png" alt="" width="48" height="43">{SITE_NAME}</a>
     <a class="nav-link" href="{root}promocje/">Promocje dnia</a>
     <p class="tagline"><strong>Najtańsze LEGO w jednym miejscu.</strong> Codziennie porównujemy ceny w sklepach. Szukaj po wieku dziecka, liczbie klocków i serii.</p>
@@ -412,7 +433,7 @@ def card_list(root: str, sets: list[dict], notes: dict[str, tuple[float, str]] |
         if note:
             price = f'<div class="deal">{e(note)}</div>{price}'
         price += price_notes(s, cost)
-        img = f'<img src="{e(s["img"])}" alt="" loading="lazy">' if s["img"] else ""
+        img = img_tag(s["img"], "", CARD_SIZES) if s["img"] else ""
         items.append(
             f'<li><a class="card" href="{root}{set_path(s)}"><div class="img">{img}</div>'
             f'<div class="body"><h2>{e(display_name(s))}</h2><div class="meta">{e(meta)}</div>'
@@ -581,6 +602,32 @@ def set_links(s: dict, cost: float | None) -> list[tuple[str, str]]:
     return links
 
 
+SET_IMG_SIZES = "(max-width: 760px) 220px, 280px"  # .set-head img in style.css
+
+
+def has_delivery(offers: list[dict]) -> bool:
+    """Whether the delivery and total columns say anything: no shop has a delivery cost yet, so they would only
+    show "?" and "–". Keep in sync with hasDelivery in app.js."""
+    return any(o["shipping"] is not None or o["total"] is not None or o["ships_to_pl"] is False for o in offers)
+
+
+def shop_rel(o: dict) -> str:
+    return f'{"sponsored " if o.get("sponsored") else ""}nofollow noopener'
+
+
+def best_offer_box(s: dict, cost: float | None) -> str:
+    """The cheapest price and a button to that shop right under the title, so a phone shows them without scrolling."""
+    if cost is None:
+        return ""
+    o = s["offers"][0]
+    others = len(s["offers"]) - 1
+    compare = (f' <a href="#ceny">Porównaj {others + 1} {plural(others + 1, "ofertę", "oferty", "ofert")} ↓</a>'
+               if others else "")
+    return (f'<div class="best-offer"><p><span class="meta">Najtaniej dziś</span> <strong>{pln(cost)}</strong> '
+            f'w sklepie {e(o["shop"])}.{compare}</p>'
+            f'<a class="shop-btn go" href="{e(o["url"])}" rel="{shop_rel(o)}" target="_blank">Zobacz w sklepie {e(o["shop"])}</a></div>')
+
+
 def set_page(s: dict, related: list[dict], site_url: str, affiliates: dict | None = None) -> str:
     root = "../../"
     url = f"{site_url}/{set_path(s)}"
@@ -597,14 +644,17 @@ def set_page(s: dict, related: list[dict], site_url: str, affiliates: dict | Non
     faq = set_faq(s, cost, [a["name"] for a in (affiliates or {}).values()])
 
     if s["offers"]:
+        delivery = has_delivery(s["offers"])
         rows = "".join(
-            f'<tr{" class=best" if i == 0 else ""}><td><a href="{e(o["url"])}" rel="{"sponsored " if o.get("sponsored") else ""}nofollow noopener" target="_blank">{e(o["shop"])}</a></td>'
+            f'<tr{" class=best" if i == 0 else ""}><td><a href="{e(o["url"])}" rel="{shop_rel(o)}" target="_blank">{e(o["shop"])}</a></td>'
             f'<td>{e(o["country"])}</td><td class="num">{pln(o["pln"])}</td>'
-            f'<td class="num">{pln(o["shipping"]) if o["shipping"] is not None else ("nie wysyła do PL" if o["ships_to_pl"] is False else "?")}</td>'
-            f'<td class="num">{pln(o["total"]) if o["total"] is not None else "–"}</td></tr>'
+            + (f'<td class="num">{pln(o["shipping"]) if o["shipping"] is not None else ("nie wysyła do PL" if o["ships_to_pl"] is False else "?")}</td>'
+               f'<td class="num">{pln(o["total"]) if o["total"] is not None else "–"}</td>' if delivery else "")
+            + '</tr>'
             for i, o in enumerate(s["offers"]))
+        heads = '<th class="num">Dostawa do PL</th><th class="num">Razem</th>' if delivery else ""
         offers = ('<div class="table-scroll"><table><thead><tr><th>Sklep</th><th>Kraj</th><th class="num">Cena</th>'
-                  f'<th class="num">Dostawa do PL</th><th class="num">Razem</th></tr></thead><tbody>{rows}</tbody></table></div>'
+                  f'{heads}</tr></thead><tbody>{rows}</tbody></table></div>'
                   f'<p class="meta">Ceny z {e(s["offers"][0]["date"])}. Aktualizujemy je codziennie.</p>')
         offers = price_summary(s, cost) + offers
     else:
@@ -615,18 +665,21 @@ def set_page(s: dict, related: list[dict], site_url: str, affiliates: dict | Non
                 f'<a href="{root}{RETIRING_PATH}">Inne wycofywane zestawy</a></p>')
 
     trail = [(s["theme"], f"seria/{slugify(s['theme'])}/")] if s["theme"] else []
+    hero = (img_tag(s["img"], f"LEGO {s['num']} {display_name(s)}", SET_IMG_SIZES, 500, 800, lazy=False)
+            if s["img"] else "")
     body = f"""{breadcrumbs(root, trail + [(display_name(s), None)])}
     <article class="set">
       <div class="set-head">
-        {f'<img src="{e(s["img"])}" alt="LEGO {e(s["num"])} {e(display_name(s))}">' if s["img"] else ""}
+        {hero}
         <div>
           <h1>LEGO {e(s['num'])} {e(display_name(s))}</h1>
+          {best_offer_box(s, cost)}
           {f'<p class="meta">Angielska nazwa: {e(s["name"])}</p>' if s.get("name_pl") else ""}
           <p class="meta">{e(" · ".join(f for f in facts if f))}</p>
           {ref}
         </div>
       </div>
-      <h2>Ceny</h2>
+      <h2 id="ceny">Ceny</h2>
       {offers}
       {affiliate_buttons(s, affiliates or {}) if s["offers"] else ""}
       {price_chart(s["history"])}

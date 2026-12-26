@@ -209,3 +209,20 @@ class DecodeBodyTest(unittest.TestCase):
         raw = zlib.compressobj(wbits=-zlib.MAX_WBITS)
         self.assertEqual(decode_body(raw.compress(body) + raw.flush(), "deflate"), body)
         self.assertEqual(decode_body(body, None), body)
+
+
+class BrowserDataTest(unittest.TestCase):
+    def test_split_and_slim(self):
+        from lego_prices import site
+        offer = {"shop": "A", "pln": 10.0, "shipping": None, "total": None, "date": "2026-12-26", "url": "u"}
+        priced = {"num": "1", "name": "A", "name_pl": None, "offers": [offer], "history": [["2026-12-25", 11.0], ["2026-12-26", 10.0]]}
+        bare = {"num": "2", "name": "B", "name_pl": None, "offers": [], "history": []}
+        with tempfile.TemporaryDirectory() as d:
+            site.write_browser_data([priced, bare], d)
+            with open(os.path.join(d, "sets.json"), encoding="utf-8") as f:
+                self.assertEqual(json.load(f), [{"num": "1", "name": "A", "offers": [{"shop": "A", "pln": 10.0, "url": "u"}]}])
+            with open(os.path.join(d, "sets-more.json"), encoding="utf-8") as f:
+                self.assertEqual(json.load(f), [{"num": "2", "name": "B"}])
+            with open(os.path.join(d, "history", "1.json"), encoding="utf-8") as f:
+                self.assertEqual(json.load(f), priced["history"])
+            self.assertFalse(os.path.exists(os.path.join(d, "history", "2.json")))

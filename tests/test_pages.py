@@ -355,3 +355,31 @@ class ValueRankingTest(unittest.TestCase):
         self.assertIn("?od=3000&sort=ppp-asc", page)
         small = pages.pieces_page(sets, "do-250", "LEGO do 250 klocków", None, 250, "https://example.org")
         self.assertNotIn("Najtańszy klocek", small)
+
+
+class PhoneTest(unittest.TestCase):
+    IMG = "https://cdn.rebrickable.com/media/sets/10270-1/18774.jpg"
+
+    def test_thumb(self):
+        self.assertEqual(pages.thumb(self.IMG, 250),
+                         "https://cdn.rebrickable.com/media/thumbs/sets/10270-1/18774.jpg/250x250p.jpg")
+        self.assertEqual(pages.thumb("https://example.com/a.jpg", 250), "https://example.com/a.jpg")
+
+    def test_card_uses_thumbnails(self):
+        s = make_set("10270", 2504, offers=[OFFER])
+        s["img"] = self.IMG
+        html = pages.card_list("", [s])
+        self.assertIn("250x250p.jpg 250w", html)
+        self.assertNotIn(f'"{self.IMG}"', html)
+
+    def test_delivery_columns_only_with_data(self):
+        self.assertFalse(pages.has_delivery([OFFER]))
+        self.assertTrue(pages.has_delivery([{**OFFER, "shipping": 9.99, "total": 175.81}]))
+        self.assertTrue(pages.has_delivery([{**OFFER, "ships_to_pl": False}]))
+
+    def test_set_page_shows_best_offer_first(self):
+        s = make_set("10270", 2504, offers=[OFFER, {**OFFER, "shop": "Morele", "pln": 170.0}])
+        html = pages.set_page(s, [], "https://klockownik.pl")
+        self.assertLess(html.index('class="best-offer"'), html.index('id="ceny"'))
+        self.assertIn("Zobacz w sklepie MediaMarkt.pl", html)
+        self.assertNotIn("Dostawa do PL", html)

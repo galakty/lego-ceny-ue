@@ -41,6 +41,11 @@ function interestMatch(s, key) {
   return it.themes.some((t) => theme.includes(t)) || (it.words ? it.words.test(s.name) : false);
 }
 
+// Rebrickable's resized copy of a set photo; the originals are up to 2400 px and ~2 MB (pages.thumb)
+const REBRICKABLE_SETS = "https://cdn.rebrickable.com/media/sets/";
+const thumb = (img, size) => img.startsWith(REBRICKABLE_SETS)
+  ? `${img.replace(REBRICKABLE_SETS, "https://cdn.rebrickable.com/media/thumbs/sets/")}/${size}x${size}p.jpg` : img;
+
 // cheapest offer not marked as sold out (sold-out shops are already left out of the data)
 const bestOffer = (s) => s.offers.find((o) => o.in_stock !== false) || null;
 const cost = (o) => o.total ?? o.pln;
@@ -78,7 +83,7 @@ function card({ s, o }) {
     ? el("div", { class: "low30 best" }, "Najtaniej od 30 dni")
     : (s.low_30d != null ? el("div", { class: "low30" }, `Najniżej w 30 dni: ${pln.format(s.low_30d)}`) : null);
   return el("li", { class: "gift" },
-    el("a", { class: "img", href: `${ROOT}zestaw/${s.num}/` }, s.img ? el("img", { src: s.img, alt: "", loading: "lazy" }) : null),
+    el("a", { class: "img", href: `${ROOT}zestaw/${s.num}/` }, s.img ? el("img", { src: thumb(s.img, 250), srcset: `${thumb(s.img, 250)} 250w, ${thumb(s.img, 500)} 500w`, sizes: "140px", alt: "", loading: "lazy" }) : null),
     el("div", { class: "body" },
       el("h2", {}, el("a", { href: `${ROOT}zestaw/${s.num}/` }, s.name_pl || s.name)),
       el("div", { class: "meta" }, [s.num, `${int.format(s.pieces)} ${plural(s.pieces, "klocek", "klocki", "klocków")}`, ageText(s), s.theme].filter(Boolean).join(" · ")),
