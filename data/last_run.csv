@@ -1,35 +1,36 @@
 set_num,shop,status,detail
-60510,mediamarkt-pl,ok,230.03 PLN
-10270,mediamarkt-pl,ok,1252.09 PLN
+60510,mediamarkt-pl,error,HTTP Error 410: Gone
+10270,mediamarkt-pl,ok,1252.32 PLN
 10273,mediamarkt-pl,ok,1521.09 PLN
 10274,mediamarkt-pl,ok,1100.0 PLN
-10275,mediamarkt-pl,ok,765.39 PLN
-10277,mediamarkt-pl,ok,1252.09 PLN
-10279,mediamarkt-pl,ok,1154.75 PLN
+10275,mediamarkt-pl,ok,765.54 PLN
+10277,mediamarkt-pl,ok,1252.32 PLN
+10279,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Creator Expert Volkswagen T2 Camper Van Wielobarwny | sprawdź cenę i', 1045766 chars)"
 10280,mediamarkt-pl,ok,165.99 PLN
 10281,mediamarkt-pl,ok,303.18 PLN
 10283,mediamarkt-pl,ok,1049.0 PLN
-10290,mediamarkt-pl,ok,911.4 PLN
-10291,mediamarkt-pl,ok,424.71 PLN
-10295,mediamarkt-pl,ok,911.4 PLN
-10300,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Creator Back to the Future Time Machine Wielobarwny | sprawdź cenę i', 1050200 chars)"
+10290,mediamarkt-pl,ok,911.57 PLN
+10291,mediamarkt-pl,ok,424.79 PLN
+10295,mediamarkt-pl,ok,911.57 PLN
 10302,mediamarkt-pl,ok,369.99 PLN
-10305,mediamarkt-pl,ok,2712.18 PLN
-10306,mediamarkt-pl,ok,1252.09 PLN
+10303,mediamarkt-pl,ok,3442.86 PLN
+10304,mediamarkt-pl,ok,1252.32 PLN
+10305,mediamarkt-pl,ok,2712.68 PLN
+10306,mediamarkt-pl,ok,1252.32 PLN
 10307,mediamarkt-pl,ok,3733.0 PLN
-10309,mediamarkt-pl,ok,327.37 PLN
-10311,mediamarkt-pl,ok,327.78 PLN
-10312,mediamarkt-pl,ok,1738.79 PLN
+10309,mediamarkt-pl,ok,327.43 PLN
+10311,mediamarkt-pl,ok,327.54 PLN
+10312,mediamarkt-pl,ok,1739.11 PLN
 10313,mediamarkt-pl,ok,197.99 PLN
-10320,mediamarkt-pl,ok,1495.44 PLN
-10325,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO ICONS Alpine Lodge Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1039703 chars)"
+10317,mediamarkt-pl,ok,1495.72 PLN
+10320,mediamarkt-pl,ok,1495.72 PLN
 10328,mediamarkt-pl,ok,177.99 PLN
 10329,mediamarkt-pl,ok,137.99 PLN
 10330,mediamarkt-pl,ok,292.25 PLN
 10331,mediamarkt-pl,ok,249.0 PLN
 10333,mediamarkt-pl,ok,2220.0 PLN
-10334,mediamarkt-pl,ok,765.39 PLN
-10335,mediamarkt-pl,ok,2468.83 PLN
+10334,mediamarkt-pl,ok,765.54 PLN
+10335,mediamarkt-pl,ok,2469.29 PLN
 10337,mediamarkt-pl,ok,890.35 PLN
 10341,mediamarkt-pl,ok,1311.0 PLN
 10342,mediamarkt-pl,ok,177.99 PLN
@@ -39,26 +40,25 @@ set_num,shop,status,detail
 10359,mediamarkt-pl,ok,234.97 PLN
 10360,mediamarkt-pl,ok,1082.65 PLN
 10362,mediamarkt-pl,ok,378.99 PLN
-10363,mediamarkt-pl,ok,327.37 PLN
-10367,mediamarkt-pl,ok,517.18 PLN
+10363,mediamarkt-pl,ok,327.43 PLN
+10367,mediamarkt-pl,ok,517.28 PLN
 10368,mediamarkt-pl,ok,107.99 PLN
-10411,mediamarkt-pl,ok,424.71 PLN
-10418,mediamarkt-pl,ok,195.96 PLN
+10370,mediamarkt-pl,ok,284.78 PLN
+10411,mediamarkt-pl,ok,424.79 PLN
+10418,mediamarkt-pl,ok,196.0 PLN
 10428,mediamarkt-pl,ok,589.99 PLN
-10431,mediamarkt-pl,ok,97.29 PLN
-10434,mediamarkt-pl,ok,376.04 PLN
+10431,mediamarkt-pl,ok,97.31 PLN
+10434,mediamarkt-pl,ok,376.11 PLN
 10442,mediamarkt-pl,ok,49.45 PLN
 10444,mediamarkt-pl,ok,79.19 PLN
-10446,mediamarkt-pl,ok,424.71 PLN
+10446,mediamarkt-pl,ok,424.79 PLN
 10447,mediamarkt-pl,ok,77.79 PLN
-10458,mediamarkt-pl,ok,181.36 PLN
+10458,mediamarkt-pl,ok,181.39 PLN
 10459,mediamarkt-pl,ok,262.0 PLN
-10463,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Duplo 10463 | Dinozaur Spidey-Rex i Zielony Goblin - sprawdź cenę i ', 1052513 chars)"
-10465,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Duplo 10465 | Klub Myszki Miki z Minnie i Pluto - sprawdź cenę i opi', 1048282 chars)"
-10467,mediamarkt-pl,ok,327.37 PLN
-10468,mediamarkt-pl,ok,82.69 PLN
+10467,mediamarkt-pl,ok,327.43 PLN
+10468,mediamarkt-pl,ok,82.71 PLN
 10469,mediamarkt-pl,ok,151.99 PLN
-10471,mediamarkt-pl,ok,32.99 PLN
+10471,mediamarkt-pl,ok,31.99 PLN
 10472,mediamarkt-pl,ok,192.99 PLN
 10475,mediamarkt-pl,ok,149.99 PLN
 10477,mediamarkt-pl,ok,31.99 PLN
@@ -74,16 +74,16 @@ set_num,shop,status,detail
 10913,mediamarkt-pl,ok,110.99 PLN
 10914,mediamarkt-pl,ok,195.99 PLN
 10930,mediamarkt-pl,ok,39.99 PLN
-10931,mediamarkt-pl,ok,157.03 PLN
-10935,mediamarkt-pl,ok,327.37 PLN
+10931,mediamarkt-pl,ok,157.05 PLN
+10935,mediamarkt-pl,ok,327.43 PLN
 10938,mediamarkt-pl,ok,69.99 PLN
 10941,mediamarkt-pl,ok,138.99 PLN
 10945,mediamarkt-pl,ok,69.99 PLN
 10948,mediamarkt-pl,ok,399.0 PLN
 10949,mediamarkt-pl,ok,39.99 PLN
-10954,mediamarkt-pl,ok,166.84 PLN
+10954,mediamarkt-pl,ok,166.72 PLN
 10955,mediamarkt-pl,ok,64.99 PLN
-10956,mediamarkt-pl,ok,668.06 PLN
+10956,mediamarkt-pl,ok,668.18 PLN
 10959,mediamarkt-pl,ok,167.99 PLN
 10960,mediamarkt-pl,ok,74.99 PLN
 10961,mediamarkt-pl,ok,107.99 PLN
@@ -101,7 +101,7 @@ set_num,shop,status,detail
 10974,mediamarkt-pl,ok,157.99 PLN
 10975,mediamarkt-pl,ok,439.99 PLN
 10976,mediamarkt-pl,ok,129.99 PLN
-10977,mediamarkt-pl,ok,254.36 PLN
+10977,mediamarkt-pl,ok,254.41 PLN
 10980,mediamarkt-pl,ok,54.99 PLN
 10981,mediamarkt-pl,ok,24.99 PLN
 10982,mediamarkt-pl,ok,57.99 PLN
@@ -117,16 +117,16 @@ set_num,shop,status,detail
 10995,mediamarkt-pl,ok,87.99 PLN
 10996,mediamarkt-pl,ok,117.99 PLN
 11008,mediamarkt-pl,ok,74.99 PLN
-11010,mediamarkt-pl,ok,43.76 PLN
+11010,mediamarkt-pl,ok,43.77 PLN
 11013,mediamarkt-pl,ok,59.99 PLN
 11014,mediamarkt-pl,ok,199.99 PLN
 11018,mediamarkt-pl,ok,39.99 PLN
 11019,mediamarkt-pl,ok,49.99 PLN
 11023,mediamarkt-pl,ok,66.26 PLN
 11024,mediamarkt-pl,ok,58.29 PLN
-11025,mediamarkt-pl,ok,43.76 PLN
+11025,mediamarkt-pl,ok,43.77 PLN
 11026,mediamarkt-pl,ok,39.99 PLN
-11027,mediamarkt-pl,ok,97.29 PLN
+11027,mediamarkt-pl,ok,97.31 PLN
 11028,mediamarkt-pl,ok,74.99 PLN
 11029,mediamarkt-pl,ok,187.99 PLN
 11030,mediamarkt-pl,ok,219.0 PLN
@@ -142,30 +142,29 @@ set_num,shop,status,detail
 11215,mediamarkt-pl,ok,135.97 PLN
 11217,mediamarkt-pl,ok,257.0 PLN
 11370,mediamarkt-pl,ok,1674.97 PLN
-11372,mediamarkt-pl,ok,492.85 PLN
+11372,mediamarkt-pl,ok,492.94 PLN
 11373,mediamarkt-pl,ok,289.99 PLN
 11375,mediamarkt-pl,ok,299.0 PLN
 11376,mediamarkt-pl,ok,505.99 PLN
 11377,mediamarkt-pl,ok,3219.0 PLN
 11378,mediamarkt-pl,ok,1150.0 PLN
 11379,mediamarkt-pl,ok,553.99 PLN
-11381,mediamarkt-pl,ok,614.52 PLN
+11381,mediamarkt-pl,ok,614.63 PLN
 11382,mediamarkt-pl,ok,505.99 PLN
-11384,mediamarkt-pl,ok,614.52 PLN
-11386,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Icons SpongeBob Kanciastoporty: Bikini Dolne 11386 | sprawdź cenę i ', 1039050 chars)"
+11384,mediamarkt-pl,ok,614.63 PLN
 11501,mediamarkt-pl,ok,197.99 PLN
 11502,mediamarkt-pl,ok,199.0 PLN
 11504,mediamarkt-pl,ok,225.84 PLN
 11505,mediamarkt-pl,ok,365.99 PLN
-11506,mediamarkt-pl,ok,158.86 PLN
+11506,mediamarkt-pl,ok,158.74 PLN
 11507,mediamarkt-pl,ok,166.99 PLN
 11508,mediamarkt-pl,ok,62.09 PLN
 11509,mediamarkt-pl,ok,107.99 PLN
 11510,mediamarkt-pl,ok,180.99 PLN
 11511,mediamarkt-pl,ok,151.99 PLN
-21054,mediamarkt-pl,ok,814.06 PLN
+21054,mediamarkt-pl,ok,814.22 PLN
 21057,mediamarkt-pl,ok,209.99 PLN
-21060,mediamarkt-pl,ok,814.06 PLN
+21060,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Architecture 21060 | Zamek Himeji Wielobarwny - sprawdź cenę i opini', 1058382 chars)"
 21061,mediamarkt-pl,ok,990.99 PLN
 21062,mediamarkt-pl,ok,676.99 PLN
 21063,mediamarkt-pl,ok,1114.99 PLN
@@ -190,58 +189,53 @@ set_num,shop,status,detail
 21188,mediamarkt-pl,ok,549.0 PLN
 21189,mediamarkt-pl,ok,129.99 PLN
 21190,mediamarkt-pl,ok,209.0 PLN
-21226,mediamarkt-pl,ok,668.06 PLN
+21226,mediamarkt-pl,ok,668.18 PLN
 21242,mediamarkt-pl,ok,99.99 PLN
 21243,mediamarkt-pl,ok,49.99 PLN
 21245,mediamarkt-pl,ok,197.99 PLN
 21247,mediamarkt-pl,ok,49.99 PLN
-21248,mediamarkt-pl,ok,220.3 PLN
-21249,mediamarkt-pl,ok,400.37 PLN
+21248,mediamarkt-pl,ok,220.34 PLN
+21249,mediamarkt-pl,ok,400.45 PLN
 21250,mediamarkt-pl,ok,399.99 PLN
 21251,mediamarkt-pl,ok,48.63 PLN
 21253,mediamarkt-pl,ok,74.99 PLN
 21254,mediamarkt-pl,ok,80.99 PLN
-21255,mediamarkt-pl,ok,220.3 PLN
-21256,mediamarkt-pl,ok,303.03 PLN
+21255,mediamarkt-pl,ok,220.34 PLN
+21256,mediamarkt-pl,ok,303.09 PLN
 21257,mediamarkt-pl,ok,169.99 PLN
-21260,mediamarkt-pl,ok,171.63 PLN
+21260,mediamarkt-pl,ok,171.66 PLN
 21267,mediamarkt-pl,ok,64.9 PLN
 21268,mediamarkt-pl,ok,80.47 PLN
-21270,mediamarkt-pl,ok,278.7 PLN
+21270,mediamarkt-pl,ok,278.75 PLN
 21272,mediamarkt-pl,ok,199.99 PLN
 21273,mediamarkt-pl,ok,255.0 PLN
 21279,mediamarkt-pl,ok,521.99 PLN
-21322,mediamarkt-pl,ok,2225.48 PLN
-21323,mediamarkt-pl,ok,2468.83 PLN
-21324,mediamarkt-pl,ok,1057.41 PLN
+21322,mediamarkt-pl,ok,2225.9 PLN
+21323,mediamarkt-pl,ok,2469.29 PLN
+21324,mediamarkt-pl,ok,1057.61 PLN
 21325,mediamarkt-pl,ok,1062.96 PLN
-21326,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Ideas Winnie the Pooh Wielobarwny | sprawdź cenę i opinie w MediaMar', 1048299 chars)"
-21328,mediamarkt-pl,ok,765.39 PLN
-21331,mediamarkt-pl,ok,424.71 PLN
-21336,mediamarkt-pl,ok,1252.09 PLN
-21338,mediamarkt-pl,ok,1252.09 PLN
-21339,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Ideas BTS Dynamite Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1044863 chars)"
-21340,mediamarkt-pl,ok,522.05 PLN
-21342,mediamarkt-pl,ok,522.05 PLN
+21328,mediamarkt-pl,ok,765.54 PLN
+21331,mediamarkt-pl,ok,424.79 PLN
+21336,mediamarkt-pl,ok,1252.32 PLN
+21338,mediamarkt-pl,ok,1252.32 PLN
+21340,mediamarkt-pl,ok,522.14 PLN
+21342,mediamarkt-pl,ok,522.14 PLN
 21343,mediamarkt-pl,ok,706.0 PLN
-21344,mediamarkt-pl,ok,2468.83 PLN
+21344,mediamarkt-pl,ok,2469.29 PLN
 21345,mediamarkt-pl,ok,272.06 PLN
-21347,mediamarkt-pl,ok,765.39 PLN
-21349,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Ideas 21349 | Biało-czarny kot Wielobarwny - sprawdź cenę i opinie w', 1046430 chars)"
+21346,mediamarkt-pl,ok,619.5 PLN
+21347,mediamarkt-pl,ok,765.54 PLN
 21353,mediamarkt-pl,ok,2018.0 PLN
-21362,mediamarkt-pl,error,HTTP Error 410: Gone
 21366,mediamarkt-pl,ok,491.99 PLN
 21367,mediamarkt-pl,ok,696.99 PLN
-21368,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Ideas 21368 | Fistaszki: Buda Snoopy’ego - sprawdź cenę i opinie w M', 1040268 chars)"
 21370,mediamarkt-pl,ok,435.0 PLN
 21372,mediamarkt-pl,ok,470.99 PLN
-21376,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Ideas 21376 | Rudy kot - sprawdź cenę i opinie w MediaMarkt', 1028189 chars)"
 21582,mediamarkt-pl,ok,143.99 PLN
 21583,mediamarkt-pl,ok,31.99 PLN
 21584,mediamarkt-pl,ok,72.89 PLN
 21585,mediamarkt-pl,ok,82.59 PLN
 21586,mediamarkt-pl,ok,78.31 PLN
-21587,mediamarkt-pl,ok,84.99 PLN
+21587,mediamarkt-pl,ok,83.99 PLN
 21588,mediamarkt-pl,ok,137.99 PLN
 21589,mediamarkt-pl,ok,187.99 PLN
 21590,mediamarkt-pl,ok,250.99 PLN
@@ -249,84 +243,84 @@ set_num,shop,status,detail
 21595,mediamarkt-pl,ok,229.99 PLN
 21596,mediamarkt-pl,ok,409.99 PLN
 21597,mediamarkt-pl,ok,491.99 PLN
-30333,mediamarkt-pl,ok,24.29 PLN
-30389,mediamarkt-pl,ok,24.29 PLN
-30390,mediamarkt-pl,ok,24.29 PLN
-30413,mediamarkt-pl,ok,24.29 PLN
-30414,mediamarkt-pl,ok,24.29 PLN
-30416,mediamarkt-pl,ok,24.29 PLN
-30417,mediamarkt-pl,ok,24.29 PLN
+30333,mediamarkt-pl,ok,24.3 PLN
+30389,mediamarkt-pl,ok,24.3 PLN
+30390,mediamarkt-pl,ok,24.3 PLN
+30413,mediamarkt-pl,ok,24.3 PLN
+30414,mediamarkt-pl,ok,24.3 PLN
+30416,mediamarkt-pl,ok,24.3 PLN
+30417,mediamarkt-pl,ok,24.3 PLN
 30435,mediamarkt-pl,ok,35.36 PLN
-30455,mediamarkt-pl,ok,24.29 PLN
-30463,mediamarkt-pl,ok,24.29 PLN
-30503,mediamarkt-pl,ok,24.29 PLN
-30548,mediamarkt-pl,ok,24.29 PLN
-30556,mediamarkt-pl,ok,24.29 PLN
-30560,mediamarkt-pl,ok,24.29 PLN
-30563,mediamarkt-pl,ok,24.29 PLN
-30567,mediamarkt-pl,ok,24.29 PLN
-30570,mediamarkt-pl,ok,24.29 PLN
-30582,mediamarkt-pl,ok,24.29 PLN
-30588,mediamarkt-pl,ok,24.29 PLN
-30589,mediamarkt-pl,ok,24.29 PLN
-30591,mediamarkt-pl,ok,24.29 PLN
+30455,mediamarkt-pl,ok,24.3 PLN
+30463,mediamarkt-pl,ok,24.3 PLN
+30503,mediamarkt-pl,ok,24.3 PLN
+30548,mediamarkt-pl,ok,24.3 PLN
+30556,mediamarkt-pl,ok,24.3 PLN
+30560,mediamarkt-pl,ok,24.3 PLN
+30563,mediamarkt-pl,ok,24.3 PLN
+30567,mediamarkt-pl,ok,24.3 PLN
+30570,mediamarkt-pl,ok,24.3 PLN
+30582,mediamarkt-pl,ok,24.3 PLN
+30588,mediamarkt-pl,ok,24.3 PLN
+30589,mediamarkt-pl,ok,24.3 PLN
+30591,mediamarkt-pl,ok,24.3 PLN
 30592,mediamarkt-pl,ok,24.19 PLN
-30593,mediamarkt-pl,ok,24.29 PLN
-30594,mediamarkt-pl,ok,24.29 PLN
+30593,mediamarkt-pl,ok,24.3 PLN
+30594,mediamarkt-pl,ok,24.3 PLN
 30635,mediamarkt-pl,ok,21.99 PLN
-30636,mediamarkt-pl,ok,24.29 PLN
-30638,mediamarkt-pl,ok,24.29 PLN
-30640,mediamarkt-pl,ok,24.29 PLN
-30641,mediamarkt-pl,ok,24.29 PLN
-30644,mediamarkt-pl,ok,24.29 PLN
-30648,mediamarkt-pl,ok,24.29 PLN
+30636,mediamarkt-pl,ok,24.3 PLN
+30638,mediamarkt-pl,ok,24.3 PLN
+30640,mediamarkt-pl,ok,24.3 PLN
+30641,mediamarkt-pl,ok,24.3 PLN
+30644,mediamarkt-pl,ok,24.3 PLN
+30648,mediamarkt-pl,ok,24.3 PLN
 30650,mediamarkt-pl,ok,0.99 PLN
-30652,mediamarkt-pl,ok,24.29 PLN
-30657,mediamarkt-pl,ok,24.29 PLN
-30658,mediamarkt-pl,ok,24.29 PLN
+30652,mediamarkt-pl,ok,24.3 PLN
+30657,mediamarkt-pl,ok,24.3 PLN
+30658,mediamarkt-pl,ok,24.3 PLN
 30659,mediamarkt-pl,ok,24.19 PLN
 30660,mediamarkt-pl,ok,21.79 PLN
-30661,mediamarkt-pl,ok,24.29 PLN
-30662,mediamarkt-pl,ok,24.29 PLN
-30663,mediamarkt-pl,ok,24.29 PLN
-30664,mediamarkt-pl,ok,24.29 PLN
+30661,mediamarkt-pl,ok,24.3 PLN
+30662,mediamarkt-pl,ok,24.3 PLN
+30663,mediamarkt-pl,ok,24.3 PLN
+30664,mediamarkt-pl,ok,24.3 PLN
 30665,mediamarkt-pl,ok,24.19 PLN
-30671,mediamarkt-pl,ok,24.29 PLN
-30672,mediamarkt-pl,ok,24.29 PLN
-30674,mediamarkt-pl,ok,24.29 PLN
+30671,mediamarkt-pl,ok,24.3 PLN
+30672,mediamarkt-pl,ok,24.3 PLN
+30674,mediamarkt-pl,ok,24.3 PLN
 30675,mediamarkt-pl,ok,24.19 PLN
-30676,mediamarkt-pl,ok,24.29 PLN
-30677,mediamarkt-pl,ok,24.29 PLN
-30679,mediamarkt-pl,ok,24.29 PLN
-30680,mediamarkt-pl,ok,24.29 PLN
-30682,mediamarkt-pl,ok,24.29 PLN
-30685,mediamarkt-pl,ok,24.29 PLN
-30686,mediamarkt-pl,ok,24.29 PLN
-30690,mediamarkt-pl,ok,24.19 PLN
-30691,mediamarkt-pl,ok,24.29 PLN
+30676,mediamarkt-pl,ok,24.3 PLN
+30677,mediamarkt-pl,ok,24.3 PLN
+30679,mediamarkt-pl,ok,24.3 PLN
+30680,mediamarkt-pl,ok,24.3 PLN
+30682,mediamarkt-pl,ok,24.3 PLN
+30685,mediamarkt-pl,ok,24.3 PLN
+30686,mediamarkt-pl,ok,24.3 PLN
+30690,mediamarkt-pl,ok,24.29 PLN
+30691,mediamarkt-pl,ok,24.3 PLN
 30692,mediamarkt-pl,ok,14.99 PLN
 30693,mediamarkt-pl,ok,24.09 PLN
-30695,mediamarkt-pl,ok,24.29 PLN
-30698,mediamarkt-pl,ok,24.29 PLN
-30699,mediamarkt-pl,ok,24.29 PLN
+30695,mediamarkt-pl,ok,24.3 PLN
+30698,mediamarkt-pl,ok,24.3 PLN
+30699,mediamarkt-pl,ok,24.3 PLN
 30702,mediamarkt-pl,ok,32.3 PLN
-30704,mediamarkt-pl,ok,24.29 PLN
+30704,mediamarkt-pl,ok,24.3 PLN
 30706,mediamarkt-pl,ok,32.65 PLN
 30709,mediamarkt-pl,ok,34.35 PLN
-30710,mediamarkt-pl,ok,24.29 PLN
-30711,mediamarkt-pl,ok,24.29 PLN
+30710,mediamarkt-pl,ok,24.3 PLN
+30711,mediamarkt-pl,ok,24.3 PLN
 30723,mediamarkt-pl,ok,31.37 PLN
-30724,mediamarkt-pl,ok,24.29 PLN
+30724,mediamarkt-pl,ok,24.3 PLN
 30726,mediamarkt-pl,ok,24.19 PLN
 30728,mediamarkt-pl,ok,31.37 PLN
 30731,mediamarkt-pl,ok,23.69 PLN
 30732,mediamarkt-pl,ok,31.37 PLN
 30734,mediamarkt-pl,ok,23.39 PLN
-30735,mediamarkt-pl,ok,16.99 PLN
+30735,mediamarkt-pl,ok,15.99 PLN
 30736,mediamarkt-pl,ok,32.01 PLN
 31102,mediamarkt-pl,ok,74.99 PLN
-31103,mediamarkt-pl,ok,97.29 PLN
-31109,mediamarkt-pl,ok,668.06 PLN
+31103,mediamarkt-pl,ok,97.31 PLN
+31109,mediamarkt-pl,ok,668.18 PLN
 31111,mediamarkt-pl,ok,29.99 PLN
 31114,mediamarkt-pl,ok,74.99 PLN
 31125,mediamarkt-pl,ok,49.99 PLN
@@ -337,39 +331,39 @@ set_num,shop,status,detail
 31132,mediamarkt-pl,ok,399.99 PLN
 31133,mediamarkt-pl,ok,79.99 PLN
 31135,mediamarkt-pl,ok,29.99 PLN
-31136,mediamarkt-pl,ok,157.03 PLN
+31136,mediamarkt-pl,ok,157.05 PLN
 31137,mediamarkt-pl,ok,86.99 PLN
 31139,mediamarkt-pl,ok,187.99 PLN
 31140,mediamarkt-pl,ok,27.99 PLN
-31141,mediamarkt-pl,ok,716.73 PLN
-31144,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Exotic Pink Parrot Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1038492 chars)"
+31141,mediamarkt-pl,ok,716.86 PLN
+31144,mediamarkt-pl,ok,230.07 PLN
 31145,mediamarkt-pl,ok,49.0 PLN
-31146,mediamarkt-pl,ok,166.84 PLN
-31147,mediamarkt-pl,ok,59.99 PLN
-31148,mediamarkt-pl,ok,181.36 PLN
+31146,mediamarkt-pl,ok,166.72 PLN
+31147,mediamarkt-pl,ok,66.99 PLN
+31148,mediamarkt-pl,ok,181.39 PLN
 31149,mediamarkt-pl,ok,149.99 PLN
 31163,mediamarkt-pl,ok,67.99 PLN
 31165,mediamarkt-pl,ok,155.99 PLN
-31166,mediamarkt-pl,ok,225.16 PLN
+31166,mediamarkt-pl,ok,225.21 PLN
 31167,mediamarkt-pl,ok,352.99 PLN
 31168,mediamarkt-pl,ok,463.36 PLN
 31170,mediamarkt-pl,ok,78.99 PLN
 31171,mediamarkt-pl,ok,298.0 PLN
 31173,mediamarkt-pl,ok,64.32 PLN
-31174,mediamarkt-pl,ok,98.99 PLN
-31197,mediamarkt-pl,ok,765.39 PLN
-31198,mediamarkt-pl,ok,1349.43 PLN
-31204,mediamarkt-pl,ok,1008.74 PLN
+31174,mediamarkt-pl,ok,99.99 PLN
+31197,mediamarkt-pl,ok,765.54 PLN
+31198,mediamarkt-pl,ok,1349.68 PLN
+31204,mediamarkt-pl,ok,1008.93 PLN
 31205,mediamarkt-pl,ok,499.0 PLN
 31206,mediamarkt-pl,ok,639.0 PLN
 31214,mediamarkt-pl,ok,345.99 PLN
 31215,mediamarkt-pl,ok,756.0 PLN
-31217,mediamarkt-pl,ok,327.37 PLN
+31217,mediamarkt-pl,ok,327.43 PLN
 31220,mediamarkt-pl,ok,775.99 PLN
-31376,mediamarkt-pl,ok,120.17 PLN
+31376,mediamarkt-pl,ok,120.08 PLN
 31377,mediamarkt-pl,ok,29.99 PLN
 31379,mediamarkt-pl,ok,97.16 PLN
-31380,mediamarkt-pl,ok,59.99 PLN
+31380,mediamarkt-pl,ok,60.99 PLN
 31381,mediamarkt-pl,ok,122.99 PLN
 31382,mediamarkt-pl,ok,81.99 PLN
 31383,mediamarkt-pl,ok,107.99 PLN
@@ -380,99 +374,97 @@ set_num,shop,status,detail
 31390,mediamarkt-pl,ok,116.99 PLN
 31391,mediamarkt-pl,ok,111.99 PLN
 31392,mediamarkt-pl,ok,157.99 PLN
-40373,mediamarkt-pl,ok,72.96 PLN
-40377,mediamarkt-pl,ok,97.29 PLN
-40378,mediamarkt-pl,ok,157.03 PLN
-40391,mediamarkt-pl,ok,157.03 PLN
-40409,mediamarkt-pl,ok,205.7 PLN
-40411,mediamarkt-pl,ok,157.03 PLN
-40421,mediamarkt-pl,ok,181.36 PLN
-40443,mediamarkt-pl,ok,157.03 PLN
-40448,mediamarkt-pl,ok,205.7 PLN
-40460,mediamarkt-pl,ok,67.98 PLN
-40466,mediamarkt-pl,ok,181.36 PLN
-40476,mediamarkt-pl,ok,97.29 PLN
-40486,mediamarkt-pl,ok,278.7 PLN
-40487,mediamarkt-pl,ok,278.7 PLN
-40491,mediamarkt-pl,ok,97.29 PLN
-40492,mediamarkt-pl,ok,157.03 PLN
-40496,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 40496 Harry Potter | Lord Voldemort, Nagini i Bellatrix Lestrange Wi', 1025608 chars)"
-40497,mediamarkt-pl,ok,157.03 PLN
-40521,mediamarkt-pl,ok,303.03 PLN
-40524,mediamarkt-pl,ok,39.97 PLN
-40529,mediamarkt-pl,ok,181.36 PLN
-40548,mediamarkt-pl,ok,376.04 PLN
-40553,mediamarkt-pl,ok,181.36 PLN
-40554,mediamarkt-pl,ok,157.03 PLN
-40569,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 40569 Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1025954 chars)"
-40575,mediamarkt-pl,ok,97.29 PLN
-40578,mediamarkt-pl,ok,181.36 PLN
-40580,mediamarkt-pl,ok,376.04 PLN
-40588,mediamarkt-pl,ok,327.37 PLN
-40589,mediamarkt-pl,ok,205.7 PLN
-40593,mediamarkt-pl,ok,157.03 PLN
+40373,mediamarkt-pl,ok,72.97 PLN
+40377,mediamarkt-pl,ok,97.31 PLN
+40378,mediamarkt-pl,ok,157.05 PLN
+40391,mediamarkt-pl,ok,157.05 PLN
+40409,mediamarkt-pl,ok,205.73 PLN
+40411,mediamarkt-pl,ok,157.05 PLN
+40421,mediamarkt-pl,ok,181.39 PLN
+40443,mediamarkt-pl,ok,157.05 PLN
+40448,mediamarkt-pl,ok,205.73 PLN
+40460,mediamarkt-pl,ok,58.37 PLN
+40466,mediamarkt-pl,ok,181.39 PLN
+40476,mediamarkt-pl,ok,97.31 PLN
+40486,mediamarkt-pl,ok,278.75 PLN
+40487,mediamarkt-pl,ok,278.75 PLN
+40491,mediamarkt-pl,ok,97.31 PLN
+40492,mediamarkt-pl,ok,157.05 PLN
+40497,mediamarkt-pl,ok,157.05 PLN
+40521,mediamarkt-pl,ok,303.09 PLN
+40524,mediamarkt-pl,ok,58.29 PLN
+40529,mediamarkt-pl,ok,181.39 PLN
+40548,mediamarkt-pl,ok,376.11 PLN
+40553,mediamarkt-pl,ok,181.39 PLN
+40554,mediamarkt-pl,ok,157.05 PLN
+40575,mediamarkt-pl,ok,97.31 PLN
+40578,mediamarkt-pl,ok,181.39 PLN
+40580,mediamarkt-pl,ok,376.11 PLN
+40588,mediamarkt-pl,ok,327.43 PLN
+40589,mediamarkt-pl,ok,205.73 PLN
+40593,mediamarkt-pl,ok,157.05 PLN
 40595,mediamarkt-pl,ok,252.0 PLN
 40597,mediamarkt-pl,ok,269.4 PLN
-40601,mediamarkt-pl,ok,278.7 PLN
-40602,mediamarkt-pl,ok,205.7 PLN
-40613,mediamarkt-pl,ok,278.7 PLN
-40616,mediamarkt-pl,ok,181.36 PLN
-40617,mediamarkt-pl,ok,181.36 PLN
-40618,mediamarkt-pl,ok,181.36 PLN
-40620,mediamarkt-pl,ok,157.03 PLN
-40621,mediamarkt-pl,ok,181.36 PLN
-40622,mediamarkt-pl,ok,278.7 PLN
-40623,mediamarkt-pl,ok,376.04 PLN
-40640,mediamarkt-pl,ok,147.29 PLN
+40601,mediamarkt-pl,ok,278.75 PLN
+40602,mediamarkt-pl,ok,205.73 PLN
+40613,mediamarkt-pl,ok,278.75 PLN
+40616,mediamarkt-pl,ok,181.39 PLN
+40617,mediamarkt-pl,ok,181.39 PLN
+40618,mediamarkt-pl,ok,181.39 PLN
+40620,mediamarkt-pl,ok,157.05 PLN
+40621,mediamarkt-pl,ok,181.39 PLN
+40622,mediamarkt-pl,ok,278.75 PLN
+40623,mediamarkt-pl,ok,376.11 PLN
+40640,mediamarkt-pl,ok,147.32 PLN
 40643,mediamarkt-pl,ok,83.46 PLN
-40644,mediamarkt-pl,ok,72.96 PLN
+40644,mediamarkt-pl,ok,72.97 PLN
 40647,mediamarkt-pl,ok,44.99 PLN
-40668,mediamarkt-pl,ok,181.36 PLN
-40669,mediamarkt-pl,ok,97.29 PLN
-40673,mediamarkt-pl,ok,97.29 PLN
-40674,mediamarkt-pl,ok,147.29 PLN
-40678,mediamarkt-pl,ok,181.36 PLN
-40682,mediamarkt-pl,ok,181.36 PLN
-40683,mediamarkt-pl,ok,230.03 PLN
-40689,mediamarkt-pl,ok,157.03 PLN
-40701,mediamarkt-pl,ok,230.03 PLN
-40712,mediamarkt-pl,ok,278.7 PLN
-40716,mediamarkt-pl,ok,157.03 PLN
-40725,mediamarkt-pl,ok,72.96 PLN
+40668,mediamarkt-pl,ok,181.39 PLN
+40669,mediamarkt-pl,ok,97.31 PLN
+40673,mediamarkt-pl,ok,97.31 PLN
+40674,mediamarkt-pl,ok,147.32 PLN
+40678,mediamarkt-pl,ok,181.39 PLN
+40682,mediamarkt-pl,ok,181.39 PLN
+40683,mediamarkt-pl,ok,230.07 PLN
+40689,mediamarkt-pl,ok,157.05 PLN
+40701,mediamarkt-pl,ok,230.07 PLN
+40712,mediamarkt-pl,ok,278.75 PLN
+40716,mediamarkt-pl,ok,157.05 PLN
+40725,mediamarkt-pl,ok,72.97 PLN
 40747,mediamarkt-pl,ok,72.89 PLN
-40749,mediamarkt-pl,ok,205.7 PLN
-40752,mediamarkt-pl,ok,205.7 PLN
-40757,mediamarkt-pl,ok,327.37 PLN
-40763,mediamarkt-pl,ok,181.36 PLN
-40772,mediamarkt-pl,ok,157.03 PLN
+40749,mediamarkt-pl,ok,205.73 PLN
+40752,mediamarkt-pl,ok,205.73 PLN
+40757,mediamarkt-pl,ok,327.43 PLN
+40763,mediamarkt-pl,ok,181.39 PLN
+40772,mediamarkt-pl,ok,157.05 PLN
 40775,mediamarkt-pl,ok,137.08 PLN
-40779,mediamarkt-pl,ok,97.29 PLN
-40783,mediamarkt-pl,ok,230.03 PLN
-40785,mediamarkt-pl,ok,205.7 PLN
-40788,mediamarkt-pl,ok,327.37 PLN
-40795,mediamarkt-pl,ok,97.29 PLN
-40797,mediamarkt-pl,ok,147.29 PLN
-40798,mediamarkt-pl,ok,97.29 PLN
-40799,mediamarkt-pl,ok,278.7 PLN
-40804,mediamarkt-pl,ok,181.36 PLN
+40778,mediamarkt-pl,ok,230.07 PLN
+40779,mediamarkt-pl,ok,97.31 PLN
+40783,mediamarkt-pl,ok,230.07 PLN
+40785,mediamarkt-pl,ok,205.73 PLN
+40788,mediamarkt-pl,ok,327.43 PLN
+40795,mediamarkt-pl,ok,97.31 PLN
+40797,mediamarkt-pl,ok,147.32 PLN
+40798,mediamarkt-pl,ok,97.31 PLN
+40799,mediamarkt-pl,ok,278.75 PLN
+40804,mediamarkt-pl,ok,181.39 PLN
 40806,mediamarkt-pl,ok,218.65 PLN
-40809,mediamarkt-pl,ok,200.83 PLN
+40809,mediamarkt-pl,ok,200.87 PLN
 40811,mediamarkt-pl,ok,66.58 PLN
 40812,mediamarkt-pl,ok,58.66 PLN
 40816,mediamarkt-pl,ok,73.44 PLN
-40819,mediamarkt-pl,ok,424.71 PLN
-40820,mediamarkt-pl,ok,280.99 PLN
+40819,mediamarkt-pl,ok,424.79 PLN
+40820,mediamarkt-pl,ok,281.99 PLN
 40822,mediamarkt-pl,ok,63.99 PLN
 40824,mediamarkt-pl,ok,132.99 PLN
 40825,mediamarkt-pl,ok,147.99 PLN
-40881,mediamarkt-pl,ok,205.7 PLN
-40884,mediamarkt-pl,ok,181.36 PLN
-40915,mediamarkt-pl,ok,230.03 PLN
-40920,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 40920 | Looney Tunes, Bugs Bunny, 605 cz., 14 lat - sprawdź cenę i o', 1036383 chars)"
-40924,mediamarkt-pl,ok,205.7 PLN
+40881,mediamarkt-pl,ok,205.73 PLN
+40884,mediamarkt-pl,ok,181.39 PLN
+40915,mediamarkt-pl,ok,230.07 PLN
+40924,mediamarkt-pl,ok,205.73 PLN
 40955,mediamarkt-pl,ok,872.53 PLN
-41250,mediamarkt-pl,ok,87.56 PLN
-41400,mediamarkt-pl,ok,63.23 PLN
+41250,mediamarkt-pl,ok,87.58 PLN
+41400,mediamarkt-pl,ok,63.24 PLN
 41405,mediamarkt-pl,ok,48.63 PLN
 41406,mediamarkt-pl,ok,48.63 PLN
 41408,mediamarkt-pl,ok,48.63 PLN
@@ -480,10 +472,10 @@ set_num,shop,status,detail
 41410,mediamarkt-pl,ok,48.63 PLN
 41411,mediamarkt-pl,ok,48.63 PLN
 41413,mediamarkt-pl,ok,48.63 PLN
-41433,mediamarkt-pl,ok,307.9 PLN
+41433,mediamarkt-pl,ok,307.96 PLN
 41439,mediamarkt-pl,ok,45.99 PLN
 41443,mediamarkt-pl,ok,59.99 PLN
-41447,mediamarkt-pl,ok,171.63 PLN
+41447,mediamarkt-pl,ok,171.66 PLN
 41448,mediamarkt-pl,ok,229.99 PLN
 41449,mediamarkt-pl,ok,279.99 PLN
 41667,mediamarkt-pl,ok,48.63 PLN
@@ -496,38 +488,38 @@ set_num,shop,status,detail
 41684,mediamarkt-pl,ok,399.99 PLN
 41689,mediamarkt-pl,ok,229.99 PLN
 41694,mediamarkt-pl,ok,45.99 PLN
-41695,mediamarkt-pl,ok,97.29 PLN
+41695,mediamarkt-pl,ok,97.31 PLN
 41696,mediamarkt-pl,ok,18.99 PLN
 41697,mediamarkt-pl,ok,48.63 PLN
 41699,mediamarkt-pl,ok,109.99 PLN
 41700,mediamarkt-pl,ok,59.99 PLN
-41701,mediamarkt-pl,ok,278.7 PLN
+41701,mediamarkt-pl,ok,278.75 PLN
 41702,mediamarkt-pl,ok,299.99 PLN
 41703,mediamarkt-pl,ok,319.99 PLN
 41704,mediamarkt-pl,ok,259.99 PLN
 41705,mediamarkt-pl,ok,39.99 PLN
 41706,mediamarkt-pl,ok,77.99 PLN
-41707,mediamarkt-pl,ok,181.36 PLN
+41707,mediamarkt-pl,ok,181.39 PLN
 41708,mediamarkt-pl,ok,219.99 PLN
-41709,mediamarkt-pl,ok,376.04 PLN
-41710,mediamarkt-pl,ok,181.36 PLN
+41709,mediamarkt-pl,ok,376.11 PLN
+41710,mediamarkt-pl,ok,181.39 PLN
 41711,mediamarkt-pl,ok,279.0 PLN
 41712,mediamarkt-pl,ok,49.99 PLN
 41713,mediamarkt-pl,ok,249.99 PLN
 41714,mediamarkt-pl,ok,399.99 PLN
 41715,mediamarkt-pl,ok,29.99 PLN
-41716,mediamarkt-pl,ok,254.36 PLN
+41716,mediamarkt-pl,ok,254.41 PLN
 41717,mediamarkt-pl,ok,167.99 PLN
 41718,mediamarkt-pl,ok,259.0 PLN
 41719,mediamarkt-pl,ok,39.99 PLN
-41721,mediamarkt-pl,ok,570.72 PLN
+41721,mediamarkt-pl,ok,570.82 PLN
 41723,mediamarkt-pl,ok,39.99 PLN
 41724,mediamarkt-pl,ok,210.99 PLN
 41725,mediamarkt-pl,ok,40.11 PLN
 41726,mediamarkt-pl,ok,87.99 PLN
 41727,mediamarkt-pl,ok,229.0 PLN
-41728,mediamarkt-pl,ok,181.36 PLN
-41729,mediamarkt-pl,ok,473.38 PLN
+41728,mediamarkt-pl,ok,181.39 PLN
+41729,mediamarkt-pl,ok,473.47 PLN
 41730,mediamarkt-pl,ok,137.99 PLN
 41731,mediamarkt-pl,ok,187.99 PLN
 41732,mediamarkt-pl,ok,299.99 PLN
@@ -551,7 +543,7 @@ set_num,shop,status,detail
 41754,mediamarkt-pl,ok,41.99 PLN
 41755,mediamarkt-pl,ok,61.99 PLN
 41756,mediamarkt-pl,ok,269.99 PLN
-41758,mediamarkt-pl,ok,166.76 PLN
+41758,mediamarkt-pl,ok,166.79 PLN
 41760,mediamarkt-pl,ok,69.99 PLN
 41801,mediamarkt-pl,ok,24.99 PLN
 41802,mediamarkt-pl,ok,24.99 PLN
@@ -560,70 +552,66 @@ set_num,shop,status,detail
 41806,mediamarkt-pl,ok,79.99 PLN
 41807,mediamarkt-pl,ok,117.99 PLN
 41809,mediamarkt-pl,ok,74.99 PLN
-41811,mediamarkt-pl,ok,254.36 PLN
-41921,mediamarkt-pl,ok,19.42 PLN
-41931,mediamarkt-pl,ok,19.42 PLN
-41932,mediamarkt-pl,ok,19.42 PLN
+41811,mediamarkt-pl,ok,254.41 PLN
+41921,mediamarkt-pl,ok,19.43 PLN
+41931,mediamarkt-pl,ok,19.43 PLN
+41932,mediamarkt-pl,ok,19.43 PLN
 41935,mediamarkt-pl,ok,74.99 PLN
-41936,mediamarkt-pl,ok,97.29 PLN
+41936,mediamarkt-pl,ok,97.31 PLN
 41942,mediamarkt-pl,ok,24.99 PLN
-41943,mediamarkt-pl,ok,34.02 PLN
-41946,mediamarkt-pl,ok,19.42 PLN
+41943,mediamarkt-pl,ok,34.03 PLN
+41946,mediamarkt-pl,ok,19.43 PLN
 41947,mediamarkt-pl,ok,54.99 PLN
-41949,mediamarkt-pl,ok,137.56 PLN
+41949,mediamarkt-pl,ok,137.58 PLN
 41950,mediamarkt-pl,ok,39.99 PLN
 41951,mediamarkt-pl,ok,74.99 PLN
 41952,mediamarkt-pl,ok,147.99 PLN
-41954,mediamarkt-pl,ok,34.02 PLN
-41955,mediamarkt-pl,ok,34.02 PLN
+41954,mediamarkt-pl,ok,34.03 PLN
+41955,mediamarkt-pl,ok,34.03 PLN
 41957,mediamarkt-pl,ok,89.99 PLN
-41960,mediamarkt-pl,ok,157.03 PLN
-41962,mediamarkt-pl,ok,278.7 PLN
-41963,mediamarkt-pl,ok,34.02 PLN
-41964,mediamarkt-pl,ok,254.36 PLN
-42103,mediamarkt-pl,ok,147.29 PLN
-42107,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Technic Ducati Panigale V4 R Model Set Wielobarwny | sprawdź cenę i ', 1027582 chars)"
+41960,mediamarkt-pl,ok,157.05 PLN
+41962,mediamarkt-pl,ok,278.75 PLN
+41963,mediamarkt-pl,ok,34.03 PLN
+41964,mediamarkt-pl,ok,254.41 PLN
+42103,mediamarkt-pl,ok,147.32 PLN
 42108,mediamarkt-pl,ok,970.0 PLN
-42111,mediamarkt-pl,ok,1252.09 PLN
+42111,mediamarkt-pl,ok,1252.32 PLN
 42112,mediamarkt-pl,ok,399.99 PLN
-42115,mediamarkt-pl,ok,2225.48 PLN
+42115,mediamarkt-pl,ok,2225.9 PLN
 42116,mediamarkt-pl,ok,45.99 PLN
 42117,mediamarkt-pl,ok,39.99 PLN
 42122,mediamarkt-pl,ok,209.99 PLN
 42123,mediamarkt-pl,ok,197.99 PLN
-42126,mediamarkt-pl,ok,1495.44 PLN
-42128,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Technic Ciężki samochód pomocy drogowej 42128 Wielobarwny | sprawdź ', 1045356 chars)"
-42129,mediamarkt-pl,ok,1641.45 PLN
+42126,mediamarkt-pl,ok,1495.72 PLN
+42129,mediamarkt-pl,ok,1641.75 PLN
+42130,mediamarkt-pl,ok,1398.36 PLN
 42132,mediamarkt-pl,ok,30.99 PLN
 42133,mediamarkt-pl,ok,39.99 PLN
 42134,mediamarkt-pl,ok,74.99 PLN
 42135,mediamarkt-pl,ok,39.99 PLN
 42136,mediamarkt-pl,ok,227.0 PLN
-42137,mediamarkt-pl,ok,327.37 PLN
+42137,mediamarkt-pl,ok,327.43 PLN
 42138,mediamarkt-pl,ok,219.99 PLN
 42139,mediamarkt-pl,ok,309.99 PLN
 42140,mediamarkt-pl,ok,599.0 PLN
-42141,mediamarkt-pl,ok,1008.74 PLN
-42143,mediamarkt-pl,error,HTTP Error 410: Gone
-42144,mediamarkt-pl,ok,1008.74 PLN
+42141,mediamarkt-pl,ok,1008.93 PLN
+42144,mediamarkt-pl,ok,1008.93 PLN
 42145,mediamarkt-pl,ok,749.0 PLN
 42147,mediamarkt-pl,ok,39.99 PLN
 42148,mediamarkt-pl,ok,39.99 PLN
 42149,mediamarkt-pl,ok,79.99 PLN
-42151,mediamarkt-pl,ok,278.7 PLN
-42153,mediamarkt-pl,ok,278.7 PLN
-42154,mediamarkt-pl,ok,619.39 PLN
-42155,mediamarkt-pl,ok,303.03 PLN
-42156,mediamarkt-pl,ok,1008.74 PLN
-42160,mediamarkt-pl,ok,862.73 PLN
-42166,mediamarkt-pl,ok,166.76 PLN
-42167,mediamarkt-pl,error,HTTP Error 410: Gone
-42168,mediamarkt-pl,error,HTTP Error 410: Gone
-42169,mediamarkt-pl,ok,293.3 PLN
-42171,mediamarkt-pl,ok,1106.08 PLN
+42151,mediamarkt-pl,ok,278.75 PLN
+42153,mediamarkt-pl,ok,278.75 PLN
+42154,mediamarkt-pl,ok,619.5 PLN
+42155,mediamarkt-pl,ok,303.09 PLN
+42156,mediamarkt-pl,ok,1008.93 PLN
+42160,mediamarkt-pl,ok,862.9 PLN
+42166,mediamarkt-pl,ok,166.79 PLN
+42169,mediamarkt-pl,ok,293.36 PLN
+42171,mediamarkt-pl,ok,1106.29 PLN
 42172,mediamarkt-pl,ok,2721.18 PLN
-42173,mediamarkt-pl,ok,293.3 PLN
-42175,mediamarkt-pl,ok,1008.74 PLN
+42173,mediamarkt-pl,ok,293.36 PLN
+42175,mediamarkt-pl,ok,1008.93 PLN
 42199,mediamarkt-pl,ok,84.99 PLN
 42204,mediamarkt-pl,ok,209.99 PLN
 42205,mediamarkt-pl,ok,197.99 PLN
@@ -632,11 +620,11 @@ set_num,shop,status,detail
 42208,mediamarkt-pl,ok,209.99 PLN
 42210,mediamarkt-pl,ok,598.99 PLN
 42211,mediamarkt-pl,ok,475.99 PLN
-42212,mediamarkt-pl,ok,268.97 PLN
-42213,mediamarkt-pl,ok,374.45 PLN
+42212,mediamarkt-pl,ok,269.02 PLN
+42213,mediamarkt-pl,ok,374.17 PLN
 42214,mediamarkt-pl,ok,788.99 PLN
 42215,mediamarkt-pl,ok,1981.99 PLN
-42218,mediamarkt-pl,ok,43.76 PLN
+42218,mediamarkt-pl,ok,43.77 PLN
 42219,mediamarkt-pl,ok,109.99 PLN
 42220,mediamarkt-pl,ok,113.98 PLN
 42222,mediamarkt-pl,ok,250.99 PLN
@@ -652,39 +640,36 @@ set_num,shop,status,detail
 42236,mediamarkt-pl,ok,409.99 PLN
 42239,mediamarkt-pl,ok,696.16 PLN
 42240,mediamarkt-pl,ok,845.15 PLN
-42610,mediamarkt-pl,ok,97.29 PLN
+42610,mediamarkt-pl,ok,97.31 PLN
 42612,mediamarkt-pl,ok,29.99 PLN
 42614,mediamarkt-pl,ok,253.99 PLN
-42616,mediamarkt-pl,ok,351.7 PLN
+42616,mediamarkt-pl,ok,351.77 PLN
 42649,mediamarkt-pl,ok,134.99 PLN
-42675,mediamarkt-pl,ok,29.99 PLN
+42675,mediamarkt-pl,ok,31.99 PLN
 42676,mediamarkt-pl,ok,150.15 PLN
 42677,mediamarkt-pl,ok,116.99 PLN
 42678,mediamarkt-pl,ok,82.7 PLN
-42679,mediamarkt-pl,ok,157.03 PLN
+42679,mediamarkt-pl,ok,157.05 PLN
 42681,mediamarkt-pl,ok,50.46 PLN
-42682,mediamarkt-pl,ok,142.42 PLN
-42684,mediamarkt-pl,error,HTTP Error 410: Gone
-42685,mediamarkt-pl,ok,278.7 PLN
+42682,mediamarkt-pl,ok,142.45 PLN
+42685,mediamarkt-pl,ok,278.75 PLN
 42686,mediamarkt-pl,ok,282.99 PLN
-42688,mediamarkt-pl,error,HTTP Error 410: Gone
-42689,mediamarkt-pl,error,HTTP Error 410: Gone
-42692,mediamarkt-pl,ok,23.97 PLN
+42692,mediamarkt-pl,ok,50.46 PLN
 42693,mediamarkt-pl,ok,153.99 PLN
-42696,mediamarkt-pl,ok,66.97 PLN
+42695,mediamarkt-pl,ok,115.99 PLN
+42696,mediamarkt-pl,ok,116.99 PLN
+42697,mediamarkt-pl,ok,253.6 PLN
 42698,mediamarkt-pl,ok,94.99 PLN
-42699,mediamarkt-pl,error,HTTP Error 410: Gone
 42700,mediamarkt-pl,ok,225.99 PLN
 42702,mediamarkt-pl,ok,158.99 PLN
-43012,mediamarkt-pl,ok,188.93 PLN
-43013,mediamarkt-pl,ok,161.89 PLN
-43014,mediamarkt-pl,ok,410.11 PLN
+42705,mediamarkt-pl,ok,406.99 PLN
+43012,mediamarkt-pl,ok,188.79 PLN
+43013,mediamarkt-pl,ok,161.92 PLN
+43014,mediamarkt-pl,ok,410.18 PLN
 43015,mediamarkt-pl,ok,466.99 PLN
-43016,mediamarkt-pl,error,HTTP Error 410: Gone
 43017,mediamarkt-pl,ok,340.99 PLN
 43018,mediamarkt-pl,ok,663.05 PLN
 43019,mediamarkt-pl,ok,519.98 PLN
-43020,mediamarkt-pl,error,HTTP Error 410: Gone
 43022,mediamarkt-pl,ok,299.0 PLN
 43023,mediamarkt-pl,ok,299.0 PLN
 43024,mediamarkt-pl,ok,299.0 PLN
@@ -692,7 +677,7 @@ set_num,shop,status,detail
 43028,mediamarkt-pl,ok,118.99 PLN
 43030,mediamarkt-pl,ok,269.0 PLN
 43031,mediamarkt-pl,ok,519.99 PLN
-43101,mediamarkt-pl,ok,24.29 PLN
+43101,mediamarkt-pl,ok,24.3 PLN
 43102,mediamarkt-pl,ok,48.63 PLN
 43103,mediamarkt-pl,ok,48.63 PLN
 43104,mediamarkt-pl,ok,48.63 PLN
@@ -700,20 +685,20 @@ set_num,shop,status,detail
 43106,mediamarkt-pl,ok,48.63 PLN
 43107,mediamarkt-pl,ok,48.63 PLN
 43110,mediamarkt-pl,ok,48.63 PLN
-43111,mediamarkt-pl,ok,97.29 PLN
-43112,mediamarkt-pl,ok,97.29 PLN
-43113,mediamarkt-pl,ok,97.29 PLN
-43114,mediamarkt-pl,ok,205.7 PLN
-43115,mediamarkt-pl,ok,278.7 PLN
+43111,mediamarkt-pl,ok,97.31 PLN
+43112,mediamarkt-pl,ok,97.31 PLN
+43113,mediamarkt-pl,ok,97.31 PLN
+43114,mediamarkt-pl,ok,205.73 PLN
+43115,mediamarkt-pl,ok,278.75 PLN
 43179,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Classic Mickey Mouse &amp; Minnie Mouse Buildable Characters Wieloba', 1039627 chars)"
-43181,mediamarkt-pl,ok,341.97 PLN
-43185,mediamarkt-pl,ok,278.7 PLN
+43181,mediamarkt-pl,ok,342.03 PLN
+43185,mediamarkt-pl,ok,278.75 PLN
 43189,mediamarkt-pl,ok,79.99 PLN
 43195,mediamarkt-pl,ok,229.99 PLN
 43198,mediamarkt-pl,ok,17.99 PLN
 43199,mediamarkt-pl,ok,39.99 PLN
 43204,mediamarkt-pl,ok,137.99 PLN
-43206,mediamarkt-pl,ok,449.04 PLN
+43206,mediamarkt-pl,ok,449.13 PLN
 43207,mediamarkt-pl,ok,399.0 PLN
 43208,mediamarkt-pl,ok,69.99 PLN
 43209,mediamarkt-pl,ok,59.99 PLN
@@ -725,30 +710,31 @@ set_num,shop,status,detail
 43219,mediamarkt-pl,ok,49.99 PLN
 43220,mediamarkt-pl,ok,81.19 PLN
 43221,mediamarkt-pl,ok,214.75 PLN
-43223,mediamarkt-pl,ok,137.56 PLN
+43223,mediamarkt-pl,ok,137.58 PLN
 43224,mediamarkt-pl,ok,347.67 PLN
-43225,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Disney The Little Mermaid Royal Clam Shell Wielobarwny | sprawdź cen', 1034665 chars)"
-43229,mediamarkt-pl,ok,268.97 PLN
-43231,mediamarkt-pl,ok,293.3 PLN
+43229,mediamarkt-pl,ok,269.02 PLN
+43231,mediamarkt-pl,ok,293.36 PLN
 43234,mediamarkt-pl,ok,48.99 PLN
-43239,mediamarkt-pl,ok,147.29 PLN
-43242,mediamarkt-pl,ok,1738.79 PLN
-43247,mediamarkt-pl,ok,668.06 PLN
-43248,mediamarkt-pl,ok,205.7 PLN
+43239,mediamarkt-pl,ok,147.32 PLN
+43242,mediamarkt-pl,ok,1739.11 PLN
+43247,mediamarkt-pl,ok,668.18 PLN
+43248,mediamarkt-pl,ok,205.73 PLN
 43249,mediamarkt-pl,ok,343.99 PLN
 43257,mediamarkt-pl,ok,305.99 PLN
 43258,mediamarkt-pl,ok,418.99 PLN
-43260,mediamarkt-pl,ok,97.29 PLN
+43260,mediamarkt-pl,ok,97.31 PLN
+43264,mediamarkt-pl,ok,165.99 PLN
 43268,mediamarkt-pl,ok,379.99 PLN
 43269,mediamarkt-pl,ok,541.21 PLN
-43270,mediamarkt-pl,ok,268.97 PLN
+43270,mediamarkt-pl,ok,269.02 PLN
+43277,mediamarkt-pl,ok,327.43 PLN
 43280,mediamarkt-pl,ok,83.97 PLN
-43283,mediamarkt-pl,ok,213.47 PLN
+43283,mediamarkt-pl,ok,213.31 PLN
 43284,mediamarkt-pl,ok,51.08 PLN
 43286,mediamarkt-pl,ok,199.99 PLN
 43287,mediamarkt-pl,ok,220.99 PLN
 43288,mediamarkt-pl,ok,220.99 PLN
-43289,mediamarkt-pl,ok,199.99 PLN
+43289,mediamarkt-pl,ok,197.99 PLN
 43290,mediamarkt-pl,ok,214.95 PLN
 43291,mediamarkt-pl,ok,205.99 PLN
 43292,mediamarkt-pl,ok,272.99 PLN
@@ -762,8 +748,8 @@ set_num,shop,status,detail
 43301,mediamarkt-pl,ok,565.0 PLN
 43303,mediamarkt-pl,ok,51.13 PLN
 43304,mediamarkt-pl,ok,209.08 PLN
-45345,mediamarkt-pl,ok,2225.48 PLN
-45681,mediamarkt-pl,ok,1252.09 PLN
+45345,mediamarkt-pl,ok,2225.9 PLN
+45681,mediamarkt-pl,ok,1252.32 PLN
 60241,mediamarkt-pl,ok,39.99 PLN
 60245,mediamarkt-pl,ok,167.99 PLN
 60247,mediamarkt-pl,ok,39.99 PLN
@@ -776,20 +762,20 @@ set_num,shop,status,detail
 60261,mediamarkt-pl,ok,197.99 PLN
 60263,mediamarkt-pl,ok,39.99 PLN
 60265,mediamarkt-pl,ok,239.99 PLN
-60271,mediamarkt-pl,ok,911.4 PLN
+60271,mediamarkt-pl,ok,911.57 PLN
 60275,mediamarkt-pl,ok,45.99 PLN
 60281,mediamarkt-pl,ok,107.99 PLN
 60282,mediamarkt-pl,ok,229.99 PLN
 60283,mediamarkt-pl,ok,64.99 PLN
 60287,mediamarkt-pl,ok,79.99 PLN
-60293,mediamarkt-pl,ok,181.36 PLN
-60294,mediamarkt-pl,ok,327.37 PLN
+60293,mediamarkt-pl,ok,181.39 PLN
+60294,mediamarkt-pl,ok,327.43 PLN
 60296,mediamarkt-pl,ok,29.99 PLN
 60297,mediamarkt-pl,ok,29.99 PLN
-60299,mediamarkt-pl,ok,157.03 PLN
+60299,mediamarkt-pl,ok,157.05 PLN
 60300,mediamarkt-pl,ok,45.99 PLN
 60301,mediamarkt-pl,ok,207.0 PLN
-60302,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO City Wildlife Rescue Operation Wielobarwny | sprawdź cenę i opinie w', 1045129 chars)"
+60304,mediamarkt-pl,ok,77.59 PLN
 60309,mediamarkt-pl,ok,29.99 PLN
 60310,mediamarkt-pl,ok,29.99 PLN
 60311,mediamarkt-pl,ok,29.99 PLN
@@ -809,28 +795,28 @@ set_num,shop,status,detail
 60330,mediamarkt-pl,ok,399.99 PLN
 60331,mediamarkt-pl,ok,24.99 PLN
 60332,mediamarkt-pl,ok,9.99 PLN
-60333,mediamarkt-pl,ok,38.89 PLN
-60337,mediamarkt-pl,ok,1008.74 PLN
-60338,mediamarkt-pl,ok,205.7 PLN
-60339,mediamarkt-pl,ok,505.81 PLN
-60340,mediamarkt-pl,ok,157.03 PLN
-60341,mediamarkt-pl,ok,97.29 PLN
-60342,mediamarkt-pl,ok,97.29 PLN
+60333,mediamarkt-pl,ok,38.9 PLN
+60337,mediamarkt-pl,ok,1008.93 PLN
+60338,mediamarkt-pl,ok,205.73 PLN
+60339,mediamarkt-pl,ok,505.9 PLN
+60340,mediamarkt-pl,ok,157.05 PLN
+60341,mediamarkt-pl,ok,97.31 PLN
+60342,mediamarkt-pl,ok,97.31 PLN
 60343,mediamarkt-pl,ok,107.99 PLN
 60344,mediamarkt-pl,ok,45.99 PLN
 60346,mediamarkt-pl,ok,167.99 PLN
 60349,mediamarkt-pl,ok,197.99 PLN
 60350,mediamarkt-pl,ok,399.0 PLN
 60352,mediamarkt-pl,ok,107.99 PLN
-60353,mediamarkt-pl,ok,181.36 PLN
+60353,mediamarkt-pl,ok,181.39 PLN
 60354,mediamarkt-pl,ok,91.99 PLN
-60355,mediamarkt-pl,ok,181.36 PLN
+60355,mediamarkt-pl,ok,181.39 PLN
 60356,mediamarkt-pl,ok,14.99 PLN
 60357,mediamarkt-pl,ok,99.99 PLN
 60358,mediamarkt-pl,ok,12.99 PLN
 60359,mediamarkt-pl,ok,69.99 PLN
 60360,mediamarkt-pl,ok,114.99 PLN
-60361,mediamarkt-pl,ok,341.97 PLN
+60361,mediamarkt-pl,ok,342.03 PLN
 60363,mediamarkt-pl,ok,79.99 PLN
 60366,mediamarkt-pl,ok,349.99 PLN
 60367,mediamarkt-pl,ok,413.99 PLN
@@ -850,27 +836,28 @@ set_num,shop,status,detail
 60389,mediamarkt-pl,ok,189.99 PLN
 60390,mediamarkt-pl,ok,39.99 PLN
 60391,mediamarkt-pl,ok,69.99 PLN
+60392,mediamarkt-pl,ok,48.63 PLN
 60393,mediamarkt-pl,ok,39.99 PLN
-60396,mediamarkt-pl,ok,230.03 PLN
-60402,mediamarkt-pl,ok,72.96 PLN
+60396,mediamarkt-pl,ok,230.07 PLN
+60402,mediamarkt-pl,ok,72.97 PLN
 60411,mediamarkt-pl,ok,34.99 PLN
 60413,mediamarkt-pl,ok,187.99 PLN
-60414,mediamarkt-pl,ok,579.75 PLN
+60414,mediamarkt-pl,ok,579.32 PLN
 60415,mediamarkt-pl,ok,88.0 PLN
 60436,mediamarkt-pl,ok,109.99 PLN
-60441,mediamarkt-pl,ok,230.03 PLN
+60441,mediamarkt-pl,ok,230.07 PLN
 60442,mediamarkt-pl,ok,34.97 PLN
 60443,mediamarkt-pl,ok,89.99 PLN
-60444,mediamarkt-pl,ok,424.71 PLN
-60445,mediamarkt-pl,ok,522.05 PLN
-60452,mediamarkt-pl,ok,97.29 PLN
+60444,mediamarkt-pl,ok,424.79 PLN
+60445,mediamarkt-pl,ok,522.14 PLN
+60452,mediamarkt-pl,ok,97.31 PLN
 60455,mediamarkt-pl,ok,26.97 PLN
 60456,mediamarkt-pl,ok,107.99 PLN
-60464,mediamarkt-pl,ok,97.29 PLN
-60469,mediamarkt-pl,ok,473.38 PLN
+60464,mediamarkt-pl,ok,97.31 PLN
+60469,mediamarkt-pl,ok,473.47 PLN
 60478,mediamarkt-pl,ok,150.99 PLN
 60479,mediamarkt-pl,ok,82.7 PLN
-60480,mediamarkt-pl,ok,161.89 PLN
+60480,mediamarkt-pl,ok,161.92 PLN
 60481,mediamarkt-pl,ok,50.46 PLN
 60482,mediamarkt-pl,ok,48.94 PLN
 60483,mediamarkt-pl,ok,50.46 PLN
@@ -880,85 +867,82 @@ set_num,shop,status,detail
 60487,mediamarkt-pl,ok,65.09 PLN
 60488,mediamarkt-pl,ok,82.7 PLN
 60489,mediamarkt-pl,ok,112.99 PLN
-60490,mediamarkt-pl,ok,157.03 PLN
-60491,mediamarkt-pl,ok,97.29 PLN
+60490,mediamarkt-pl,ok,157.05 PLN
+60491,mediamarkt-pl,ok,97.31 PLN
 60492,mediamarkt-pl,ok,116.99 PLN
 60493,mediamarkt-pl,ok,166.99 PLN
 60494,mediamarkt-pl,ok,530.99 PLN
 60496,mediamarkt-pl,ok,192.99 PLN
 60497,mediamarkt-pl,ok,263.99 PLN
-60498,mediamarkt-pl,ok,82.69 PLN
+60498,mediamarkt-pl,ok,82.71 PLN
 60499,mediamarkt-pl,ok,250.99 PLN
 60500,mediamarkt-pl,ok,110.99 PLN
 60503,mediamarkt-pl,ok,282.99 PLN
-60504,mediamarkt-pl,ok,492.85 PLN
+60504,mediamarkt-pl,ok,492.94 PLN
 60505,mediamarkt-pl,ok,251.0 PLN
 60506,mediamarkt-pl,ok,252.0 PLN
 60508,mediamarkt-pl,ok,665.0 PLN
 60511,mediamarkt-pl,ok,318.0 PLN
-70428,mediamarkt-pl,ok,68.09 PLN
-70430,mediamarkt-pl,ok,137.56 PLN
+70428,mediamarkt-pl,ok,68.11 PLN
+70430,mediamarkt-pl,ok,137.58 PLN
 70689,mediamarkt-pl,ok,45.99 PLN
 70690,mediamarkt-pl,ok,45.99 PLN
 71029,mediamarkt-pl,ok,14.99 PLN
 71032,mediamarkt-pl,ok,16.99 PLN
 71033,mediamarkt-pl,ok,16.99 PLN
 71045,mediamarkt-pl,ok,16.99 PLN
-71046,mediamarkt-pl,error,HTTP Error 410: Gone
-71048,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Minifigurki 71048 | Seria 27 - sprawdź cenę i opinie w MediaMarkt', 1036929 chars)"
-71049,mediamarkt-pl,ok,19.42 PLN
+71049,mediamarkt-pl,ok,19.43 PLN
 71051,mediamarkt-pl,ok,29.21 PLN
 71052,mediamarkt-pl,ok,14.99 PLN
 71053,mediamarkt-pl,ok,19.99 PLN
 71360,mediamarkt-pl,ok,257.0 PLN
-71362,mediamarkt-pl,ok,327.37 PLN
-71365,mediamarkt-pl,ok,181.36 PLN
-71366,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Mario Boomer Bill Baraj Ateşi Ek Macera Seti 71366 | sprawdź cenę i ', 1027736 chars)"
-71368,mediamarkt-pl,ok,326.0 PLN
-71369,mediamarkt-pl,ok,765.39 PLN
+71362,mediamarkt-pl,ok,327.43 PLN
+71365,mediamarkt-pl,ok,181.39 PLN
+71368,mediamarkt-pl,ok,326.06 PLN
+71369,mediamarkt-pl,ok,765.54 PLN
 71372,mediamarkt-pl,ok,39.99 PLN
-71374,mediamarkt-pl,ok,2225.48 PLN
-71376,mediamarkt-pl,ok,230.03 PLN
-71377,mediamarkt-pl,ok,351.7 PLN
-71382,mediamarkt-pl,ok,181.36 PLN
+71374,mediamarkt-pl,ok,2225.9 PLN
+71376,mediamarkt-pl,ok,230.07 PLN
+71377,mediamarkt-pl,ok,351.77 PLN
+71382,mediamarkt-pl,ok,181.39 PLN
 71387,mediamarkt-pl,ok,259.99 PLN
-71388,mediamarkt-pl,ok,157.03 PLN
-71390,mediamarkt-pl,ok,273.83 PLN
+71388,mediamarkt-pl,ok,157.05 PLN
+71390,mediamarkt-pl,ok,273.88 PLN
 71393,mediamarkt-pl,ok,45.99 PLN
 71394,mediamarkt-pl,ok,48.63 PLN
 71396,mediamarkt-pl,ok,45.99 PLN
 71397,mediamarkt-pl,ok,99.99 PLN
 71398,mediamarkt-pl,ok,137.99 PLN
-71400,mediamarkt-pl,ok,327.37 PLN
+71400,mediamarkt-pl,ok,327.43 PLN
 71401,mediamarkt-pl,ok,379.99 PLN
-71403,mediamarkt-pl,ok,327.37 PLN
+71403,mediamarkt-pl,ok,327.43 PLN
 71404,mediamarkt-pl,ok,31.99 PLN
 71405,mediamarkt-pl,ok,84.99 PLN
-71406,mediamarkt-pl,ok,205.7 PLN
+71406,mediamarkt-pl,ok,205.73 PLN
 71407,mediamarkt-pl,ok,99.99 PLN
 71408,mediamarkt-pl,ok,549.0 PLN
 71409,mediamarkt-pl,ok,259.79 PLN
-71411,mediamarkt-pl,ok,1349.43 PLN
+71411,mediamarkt-pl,ok,1349.68 PLN
 71413,mediamarkt-pl,ok,24.99 PLN
 71414,mediamarkt-pl,ok,59.99 PLN
 71416,mediamarkt-pl,ok,59.99 PLN
 71417,mediamarkt-pl,ok,248.4 PLN
-71418,mediamarkt-pl,ok,327.37 PLN
-71421,mediamarkt-pl,ok,166.76 PLN
+71418,mediamarkt-pl,ok,327.43 PLN
+71421,mediamarkt-pl,ok,166.79 PLN
 71422,mediamarkt-pl,ok,137.23 PLN
-71426,mediamarkt-pl,ok,351.7 PLN
-71433,mediamarkt-pl,ok,72.96 PLN
-71453,mediamarkt-pl,ok,137.56 PLN
+71426,mediamarkt-pl,ok,351.77 PLN
+71433,mediamarkt-pl,ok,72.97 PLN
+71453,mediamarkt-pl,ok,137.58 PLN
 71454,mediamarkt-pl,ok,74.99 PLN
 71455,mediamarkt-pl,ok,117.99 PLN
-71457,mediamarkt-pl,ok,293.3 PLN
+71457,mediamarkt-pl,ok,293.36 PLN
 71458,mediamarkt-pl,ok,99.99 PLN
 71459,mediamarkt-pl,ok,335.99 PLN
 71460,mediamarkt-pl,ok,339.99 PLN
-71469,mediamarkt-pl,ok,1106.08 PLN
+71469,mediamarkt-pl,ok,1106.29 PLN
 71497,mediamarkt-pl,ok,499.99 PLN
 71499,mediamarkt-pl,ok,521.99 PLN
-71512,mediamarkt-pl,ok,376.04 PLN
+71512,mediamarkt-pl,ok,376.11 PLN
 71513,mediamarkt-pl,ok,255.99 PLN
 71514,mediamarkt-pl,ok,486.99 PLN
 71700,mediamarkt-pl,ok,45.99 PLN
@@ -967,7 +951,7 @@ set_num,shop,status,detail
 71749,mediamarkt-pl,ok,177.99 PLN
 71754,mediamarkt-pl,ok,299.0 PLN
 71757,mediamarkt-pl,ok,39.99 PLN
-71759,mediamarkt-pl,ok,254.36 PLN
+71759,mediamarkt-pl,ok,254.41 PLN
 71760,mediamarkt-pl,ok,79.99 PLN
 71761,mediamarkt-pl,ok,43.99 PLN
 71762,mediamarkt-pl,ok,109.99 PLN
@@ -980,7 +964,7 @@ set_num,shop,status,detail
 71780,mediamarkt-pl,ok,48.63 PLN
 71781,mediamarkt-pl,ok,61.99 PLN
 71782,mediamarkt-pl,ok,107.99 PLN
-71783,mediamarkt-pl,ok,254.36 PLN
+71783,mediamarkt-pl,ok,254.41 PLN
 71784,mediamarkt-pl,ok,39.99 PLN
 71785,mediamarkt-pl,ok,99.99 PLN
 71786,mediamarkt-pl,ok,399.0 PLN
@@ -992,28 +976,25 @@ set_num,shop,status,detail
 71793,mediamarkt-pl,ok,157.99 PLN
 71794,mediamarkt-pl,ok,259.99 PLN
 71796,mediamarkt-pl,ok,359.99 PLN
-71797,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Destiny&#x27;s BountyRace Against Time Wielobarwny | sprawdź cenę i ', 1057646 chars)"
-71798,mediamarkt-pl,ok,239.76 PLN
-71799,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO NINJAGO City Markets Wielobarwny | sprawdź cenę i opinie w MediaMark', 1054634 chars)"
-71804,mediamarkt-pl,ok,72.96 PLN
+71798,mediamarkt-pl,ok,239.81 PLN
+71804,mediamarkt-pl,ok,72.97 PLN
 71805,mediamarkt-pl,ok,48.63 PLN
-71813,mediamarkt-pl,ok,716.73 PLN
+71813,mediamarkt-pl,ok,716.86 PLN
 71816,mediamarkt-pl,ok,48.63 PLN
-71819,mediamarkt-pl,ok,716.73 PLN
-71826,mediamarkt-pl,ok,59.97 PLN
+71819,mediamarkt-pl,ok,716.86 PLN
+71826,mediamarkt-pl,ok,97.31 PLN
 71828,mediamarkt-pl,ok,69.97 PLN
-71831,mediamarkt-pl,ok,230.03 PLN
-71834,mediamarkt-pl,ok,522.05 PLN
-71844,mediamarkt-pl,ok,473.38 PLN
-71846,mediamarkt-pl,ok,619.39 PLN
-71847,mediamarkt-pl,ok,765.39 PLN
+71831,mediamarkt-pl,ok,230.07 PLN
+71834,mediamarkt-pl,ok,522.14 PLN
+71844,mediamarkt-pl,ok,473.47 PLN
+71846,mediamarkt-pl,ok,619.5 PLN
+71847,mediamarkt-pl,ok,765.54 PLN
 71849,mediamarkt-pl,ok,26.97 PLN
 71850,mediamarkt-pl,ok,24.97 PLN
 71853,mediamarkt-pl,ok,75.36 PLN
 71854,mediamarkt-pl,ok,108.34 PLN
-71855,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO 71855 | Ninjago, Bitwa smoka ninja Riyu, 347 el., 7 lat - sprawdź ce', 1051966 chars)"
 71856,mediamarkt-pl,ok,255.99 PLN
-71857,mediamarkt-pl,ok,424.71 PLN
+71857,mediamarkt-pl,ok,424.79 PLN
 71858,mediamarkt-pl,ok,349.0 PLN
 71859,mediamarkt-pl,ok,402.99 PLN
 71860,mediamarkt-pl,ok,439.0 PLN
@@ -1022,12 +1003,11 @@ set_num,shop,status,detail
 71866,mediamarkt-pl,ok,157.99 PLN
 71867,mediamarkt-pl,ok,365.99 PLN
 71868,mediamarkt-pl,ok,338.99 PLN
-71869,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Ninjago 71869 | Perła Lądu - sprawdź cenę i opinie w MediaMarkt', 1041721 chars)"
 71870,mediamarkt-pl,ok,505.32 PLN
 71871,mediamarkt-pl,ok,334.99 PLN
 71872,mediamarkt-pl,ok,861.99 PLN
-72032,mediamarkt-pl,ok,157.03 PLN
-72035,mediamarkt-pl,ok,230.03 PLN
+72032,mediamarkt-pl,ok,157.05 PLN
+72035,mediamarkt-pl,ok,230.07 PLN
 72036,mediamarkt-pl,ok,401.99 PLN
 72050,mediamarkt-pl,ok,663.08 PLN
 72150,mediamarkt-pl,ok,271.99 PLN
@@ -1043,76 +1023,74 @@ set_num,shop,status,detail
 75265,mediamarkt-pl,ok,84.99 PLN
 75277,mediamarkt-pl,ok,279.99 PLN
 75286,mediamarkt-pl,ok,279.99 PLN
-75288,mediamarkt-pl,ok,1495.44 PLN
-75290,mediamarkt-pl,ok,2244.14 PLN
+75288,mediamarkt-pl,ok,1495.72 PLN
+75290,mediamarkt-pl,ok,2238.02 PLN
 75295,mediamarkt-pl,ok,45.99 PLN
 75300,mediamarkt-pl,ok,177.99 PLN
 75301,mediamarkt-pl,ok,209.0 PLN
-75304,mediamarkt-pl,ok,522.05 PLN
+75304,mediamarkt-pl,ok,522.14 PLN
 75312,mediamarkt-pl,ok,209.99 PLN
 75317,mediamarkt-pl,ok,71.99 PLN
 75320,mediamarkt-pl,ok,89.99 PLN
 75322,mediamarkt-pl,ok,239.99 PLN
-75323,mediamarkt-pl,ok,862.73 PLN
+75323,mediamarkt-pl,ok,862.9 PLN
 75324,mediamarkt-pl,ok,137.99 PLN
-75325,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Star Wars The Mandalorian’s N-1 Starfighter Wielobarwny | sprawdź ce', 1056483 chars)"
-75328,mediamarkt-pl,ok,376.04 PLN
+75328,mediamarkt-pl,ok,376.11 PLN
 75329,mediamarkt-pl,ok,209.99 PLN
 75330,mediamarkt-pl,ok,369.99 PLN
-75332,mediamarkt-pl,ok,205.7 PLN
+75332,mediamarkt-pl,ok,205.73 PLN
 75333,mediamarkt-pl,ok,107.99 PLN
 75334,mediamarkt-pl,ok,209.0 PLN
 75336,mediamarkt-pl,ok,419.0 PLN
 75337,mediamarkt-pl,ok,589.0 PLN
 75340,mediamarkt-pl,ok,157.99 PLN
-75342,mediamarkt-pl,ok,376.04 PLN
-75343,mediamarkt-pl,ok,469.14 PLN
+75342,mediamarkt-pl,ok,376.11 PLN
+75343,mediamarkt-pl,ok,467.22 PLN
 75344,mediamarkt-pl,ok,39.99 PLN
-75345,mediamarkt-pl,ok,97.29 PLN
+75345,mediamarkt-pl,ok,97.31 PLN
 75346,mediamarkt-pl,ok,59.99 PLN
-75347,mediamarkt-pl,ok,351.7 PLN
-75348,mediamarkt-pl,ok,522.05 PLN
-75349,mediamarkt-pl,ok,376.04 PLN
+75347,mediamarkt-pl,ok,351.77 PLN
+75348,mediamarkt-pl,ok,522.14 PLN
+75349,mediamarkt-pl,ok,376.11 PLN
 75350,mediamarkt-pl,ok,239.99 PLN
-75351,mediamarkt-pl,ok,362.91 PLN
+75351,mediamarkt-pl,ok,331.4 PLN
 75353,mediamarkt-pl,ok,305.9 PLN
-75356,mediamarkt-pl,ok,473.38 PLN
+75356,mediamarkt-pl,ok,473.47 PLN
 75358,mediamarkt-pl,ok,158.99 PLN
-75359,mediamarkt-pl,ok,137.56 PLN
+75359,mediamarkt-pl,ok,137.58 PLN
 75360,mediamarkt-pl,ok,127.99 PLN
 75363,mediamarkt-pl,ok,74.99 PLN
-75364,mediamarkt-pl,ok,546.38 PLN
-75366,mediamarkt-pl,ok,220.3 PLN
+75364,mediamarkt-pl,ok,546.48 PLN
+75366,mediamarkt-pl,ok,220.34 PLN
 75368,mediamarkt-pl,ok,69.99 PLN
 75369,mediamarkt-pl,ok,47.99 PLN
 75370,mediamarkt-pl,ok,121.0 PLN
 75371,mediamarkt-pl,ok,795.0 PLN
 75372,mediamarkt-pl,ok,156.99 PLN
-75375,mediamarkt-pl,error,HTTP Error 410: Gone
-75376,mediamarkt-pl,ok,424.71 PLN
-75378,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO BARC Speeder Escape Wielobarwny | sprawdź cenę i opinie w MediaMarkt', 1053108 chars)"
-75379,mediamarkt-pl,ok,419.84 PLN
-75380,mediamarkt-pl,ok,424.71 PLN
-75381,mediamarkt-pl,ok,351.7 PLN
+75376,mediamarkt-pl,ok,424.79 PLN
+75379,mediamarkt-pl,ok,419.92 PLN
+75380,mediamarkt-pl,ok,424.79 PLN
+75381,mediamarkt-pl,ok,351.77 PLN
 75383,mediamarkt-pl,ok,337.2 PLN
-75385,mediamarkt-pl,ok,376.04 PLN
-75389,mediamarkt-pl,ok,911.4 PLN
-75398,mediamarkt-pl,ok,599.92 PLN
+75385,mediamarkt-pl,ok,376.11 PLN
+75389,mediamarkt-pl,ok,911.57 PLN
+75398,mediamarkt-pl,ok,600.03 PLN
 75399,mediamarkt-pl,ok,375.99 PLN
 75402,mediamarkt-pl,ok,198.97 PLN
 75407,mediamarkt-pl,ok,366.99 PLN
 75408,mediamarkt-pl,ok,291.99 PLN
 75410,mediamarkt-pl,ok,99.97 PLN
-75413,mediamarkt-pl,ok,765.39 PLN
+75413,mediamarkt-pl,ok,765.54 PLN
 75414,mediamarkt-pl,ok,260.99 PLN
 75416,mediamarkt-pl,ok,406.83 PLN
 75417,mediamarkt-pl,ok,756.0 PLN
-75421,mediamarkt-pl,ok,424.71 PLN
+75419,mediamarkt-pl,ok,4643.0 PLN
+75421,mediamarkt-pl,ok,424.79 PLN
 75431,mediamarkt-pl,ok,161.51 PLN
 75432,mediamarkt-pl,ok,238.86 PLN
 75433,mediamarkt-pl,ok,306.99 PLN
-75434,mediamarkt-pl,ok,380.91 PLN
-75435,mediamarkt-pl,ok,765.39 PLN
+75434,mediamarkt-pl,ok,380.98 PLN
+75435,mediamarkt-pl,ok,765.54 PLN
 75436,mediamarkt-pl,ok,43.69 PLN
 75437,mediamarkt-pl,ok,75.97 PLN
 75438,mediamarkt-pl,ok,199.99 PLN
@@ -1125,18 +1103,18 @@ set_num,shop,status,detail
 75446,mediamarkt-pl,ok,452.99 PLN
 75447,mediamarkt-pl,ok,518.99 PLN
 75448,mediamarkt-pl,ok,67.53 PLN
-75449,mediamarkt-pl,ok,82.59 PLN
+75449,mediamarkt-pl,ok,82.69 PLN
 75451,mediamarkt-pl,ok,194.99 PLN
 75452,mediamarkt-pl,ok,323.7 PLN
 75453,mediamarkt-pl,ok,679.0 PLN
 75455,mediamarkt-pl,ok,598.99 PLN
-75456,mediamarkt-pl,ok,205.7 PLN
+75456,mediamarkt-pl,ok,205.73 PLN
 75573,mediamarkt-pl,ok,371.61 PLN
 75575,mediamarkt-pl,ok,99.99 PLN
 75576,mediamarkt-pl,ok,117.99 PLN
 75578,mediamarkt-pl,ok,299.0 PLN
 75579,mediamarkt-pl,ok,157.99 PLN
-75583,mediamarkt-pl,ok,522.05 PLN
+75583,mediamarkt-pl,ok,522.14 PLN
 75641,mediamarkt-pl,ok,137.99 PLN
 75642,mediamarkt-pl,ok,218.99 PLN
 75643,mediamarkt-pl,ok,326.99 PLN
@@ -1148,20 +1126,20 @@ set_num,shop,status,detail
 75683,mediamarkt-pl,ok,243.72 PLN
 75684,mediamarkt-pl,ok,360.99 PLN
 75968,mediamarkt-pl,ok,329.0 PLN
-75978,mediamarkt-pl,ok,3198.87 PLN
-76143,mediamarkt-pl,ok,327.37 PLN
+75978,mediamarkt-pl,ok,3199.47 PLN
+76143,mediamarkt-pl,ok,327.43 PLN
 76154,mediamarkt-pl,ok,74.99 PLN
 76155,mediamarkt-pl,ok,260.06 PLN
-76156,mediamarkt-pl,ok,278.7 PLN
-76157,mediamarkt-pl,ok,230.03 PLN
+76156,mediamarkt-pl,ok,278.75 PLN
+76157,mediamarkt-pl,ok,230.07 PLN
 76160,mediamarkt-pl,ok,339.99 PLN
-76161,mediamarkt-pl,ok,1495.44 PLN
-76176,mediamarkt-pl,ok,205.7 PLN
-76177,mediamarkt-pl,ok,254.36 PLN
+76161,mediamarkt-pl,ok,1495.72 PLN
+76176,mediamarkt-pl,ok,205.73 PLN
+76177,mediamarkt-pl,ok,254.41 PLN
 76181,mediamarkt-pl,ok,59.99 PLN
 76183,mediamarkt-pl,ok,329.99 PLN
 76186,mediamarkt-pl,ok,74.99 PLN
-76191,mediamarkt-pl,ok,765.39 PLN
+76191,mediamarkt-pl,ok,369.0 PLN
 76193,mediamarkt-pl,ok,659.0 PLN
 76194,mediamarkt-pl,ok,157.99 PLN
 76202,mediamarkt-pl,ok,45.99 PLN
@@ -1169,20 +1147,18 @@ set_num,shop,status,detail
 76205,mediamarkt-pl,ok,137.99 PLN
 76206,mediamarkt-pl,ok,127.99 PLN
 76207,mediamarkt-pl,ok,29.99 PLN
-76208,mediamarkt-pl,ok,327.37 PLN
-76210,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Marvel Super Heroes 76210 | Hulkbuster Wielobarwny - sprawdź cenę i ', 1043330 chars)"
+76208,mediamarkt-pl,ok,327.43 PLN
 76211,mediamarkt-pl,ok,197.97 PLN
 76212,mediamarkt-pl,ok,48.63 PLN
 76213,mediamarkt-pl,ok,134.21 PLN
-76214,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Marvel Avengers Black Panther: War on the Water Wielobarwny | sprawd', 1035428 chars)"
 76216,mediamarkt-pl,ok,157.99 PLN
 76217,mediamarkt-pl,ok,209.0 PLN
 76218,mediamarkt-pl,ok,1049.0 PLN
 76225,mediamarkt-pl,ok,97.99 PLN
 76226,mediamarkt-pl,ok,107.99 PLN
 76230,mediamarkt-pl,ok,92.99 PLN
-76231,mediamarkt-pl,ok,205.7 PLN
-76232,mediamarkt-pl,ok,497.71 PLN
+76231,mediamarkt-pl,ok,205.73 PLN
+76232,mediamarkt-pl,ok,497.81 PLN
 76241,mediamarkt-pl,ok,59.99 PLN
 76242,mediamarkt-pl,ok,59.99 PLN
 76243,mediamarkt-pl,ok,45.99 PLN
@@ -1196,96 +1172,96 @@ set_num,shop,status,detail
 76257,mediamarkt-pl,ok,141.18 PLN
 76258,mediamarkt-pl,ok,141.18 PLN
 76260,mediamarkt-pl,ok,53.99 PLN
-76263,mediamarkt-pl,ok,100.88 PLN
+76263,mediamarkt-pl,ok,100.9 PLN
 76264,mediamarkt-pl,ok,49.99 PLN
 76265,mediamarkt-pl,ok,127.99 PLN
-76271,mediamarkt-pl,ok,2468.83 PLN
+76271,mediamarkt-pl,ok,2469.29 PLN
 76284,mediamarkt-pl,ok,191.99 PLN
 76293,mediamarkt-pl,ok,139.99 PLN
-76302,mediamarkt-pl,ok,72.96 PLN
-76312,mediamarkt-pl,ok,181.36 PLN
+76302,mediamarkt-pl,ok,72.97 PLN
+76312,mediamarkt-pl,ok,181.39 PLN
 76319,mediamarkt-pl,ok,140.99 PLN
-76324,mediamarkt-pl,ok,765.39 PLN
+76324,mediamarkt-pl,ok,765.54 PLN
 76330,mediamarkt-pl,ok,290.0 PLN
 76331,mediamarkt-pl,ok,121.12 PLN
-76332,mediamarkt-pl,ok,161.89 PLN
-76335,mediamarkt-pl,ok,43.76 PLN
-76337,mediamarkt-pl,ok,143.51 PLN
-76338,mediamarkt-pl,ok,161.89 PLN
+76332,mediamarkt-pl,ok,161.92 PLN
+76335,mediamarkt-pl,ok,43.77 PLN
+76337,mediamarkt-pl,ok,143.4 PLN
+76338,mediamarkt-pl,ok,161.92 PLN
 76339,mediamarkt-pl,ok,256.0 PLN
-76341,mediamarkt-pl,ok,283.57 PLN
-76342,mediamarkt-pl,ok,492.85 PLN
-76346,mediamarkt-pl,ok,449.04 PLN
-76347,mediamarkt-pl,ok,283.57 PLN
+76341,mediamarkt-pl,ok,283.62 PLN
+76342,mediamarkt-pl,ok,492.94 PLN
+76346,mediamarkt-pl,ok,449.13 PLN
+76347,mediamarkt-pl,ok,283.62 PLN
 76349,mediamarkt-pl,ok,198.01 PLN
 76354,mediamarkt-pl,ok,1341.75 PLN
+76356,mediamarkt-pl,ok,327.43 PLN
 76382,mediamarkt-pl,ok,137.99 PLN
 76386,mediamarkt-pl,ok,74.99 PLN
 76387,mediamarkt-pl,ok,157.99 PLN
 76388,mediamarkt-pl,ok,369.0 PLN
 76389,mediamarkt-pl,ok,569.0 PLN
-76391,mediamarkt-pl,ok,2225.48 PLN
+76391,mediamarkt-pl,ok,2225.9 PLN
 76395,mediamarkt-pl,ok,59.99 PLN
 76398,mediamarkt-pl,ok,209.0 PLN
-76399,mediamarkt-pl,ok,351.7 PLN
+76399,mediamarkt-pl,ok,351.77 PLN
 76400,mediamarkt-pl,ok,74.99 PLN
 76401,mediamarkt-pl,ok,209.99 PLN
 76402,mediamarkt-pl,ok,369.0 PLN
 76403,mediamarkt-pl,ok,399.99 PLN
-76404,mediamarkt-pl,ok,205.7 PLN
+76404,mediamarkt-pl,ok,205.73 PLN
 76409,mediamarkt-pl,ok,129.99 PLN
 76410,mediamarkt-pl,ok,129.99 PLN
 76411,mediamarkt-pl,ok,59.99 PLN
 76412,mediamarkt-pl,ok,69.99 PLN
 76413,mediamarkt-pl,ok,199.99 PLN
-76418,mediamarkt-pl,ok,254.36 PLN
+76418,mediamarkt-pl,ok,254.41 PLN
 76420,mediamarkt-pl,ok,147.99 PLN
 76424,mediamarkt-pl,ok,49.99 PLN
-76425,mediamarkt-pl,ok,97.29 PLN
-76433,mediamarkt-pl,ok,376.04 PLN
+76425,mediamarkt-pl,ok,97.31 PLN
+76433,mediamarkt-pl,ok,376.11 PLN
+76437,mediamarkt-pl,ok,1412.0 PLN
 76438,mediamarkt-pl,ok,139.99 PLN
-76440,mediamarkt-pl,ok,1008.74 PLN
-76443,mediamarkt-pl,ok,278.7 PLN
+76440,mediamarkt-pl,ok,1008.93 PLN
+76443,mediamarkt-pl,ok,278.75 PLN
 76444,mediamarkt-pl,ok,737.55 PLN
-76445,mediamarkt-pl,ok,264.99 PLN
-76447,mediamarkt-pl,ok,619.39 PLN
+76447,mediamarkt-pl,ok,619.5 PLN
 76459,mediamarkt-pl,ok,59.99 PLN
-76461,mediamarkt-pl,ok,89.99 PLN
+76461,mediamarkt-pl,ok,92.99 PLN
 76462,mediamarkt-pl,ok,194.99 PLN
-76463,mediamarkt-pl,error,HTTP Error 410: Gone
 76464,mediamarkt-pl,ok,282.99 PLN
 76466,mediamarkt-pl,ok,696.99 PLN
-76467,mediamarkt-pl,ok,521.99 PLN
-76469,mediamarkt-pl,ok,181.36 PLN
+76467,mediamarkt-pl,ok,522.14 PLN
+76469,mediamarkt-pl,ok,181.39 PLN
 76470,mediamarkt-pl,ok,292.25 PLN
 76471,mediamarkt-pl,ok,375.45 PLN
 76474,mediamarkt-pl,ok,356.9 PLN
 76475,mediamarkt-pl,ok,118.99 PLN
-76784,mediamarkt-pl,ok,157.03 PLN
+76784,mediamarkt-pl,ok,157.05 PLN
 76787,mediamarkt-pl,ok,153.99 PLN
 76788,mediamarkt-pl,ok,229.0 PLN
 76830,mediamarkt-pl,ok,62.99 PLN
-76831,mediamarkt-pl,ok,202.2 PLN
+76831,mediamarkt-pl,ok,202.24 PLN
 76832,mediamarkt-pl,ok,177.99 PLN
 76899,mediamarkt-pl,ok,239.99 PLN
 76900,mediamarkt-pl,ok,69.99 PLN
 76904,mediamarkt-pl,ok,239.99 PLN
-76906,mediamarkt-pl,ok,157.03 PLN
+76906,mediamarkt-pl,ok,157.05 PLN
 76907,mediamarkt-pl,ok,89.99 PLN
-76909,mediamarkt-pl,ok,376.04 PLN
-76910,mediamarkt-pl,ok,376.04 PLN
+76909,mediamarkt-pl,ok,376.11 PLN
+76910,mediamarkt-pl,ok,376.11 PLN
 76911,mediamarkt-pl,ok,65.99 PLN
 76912,mediamarkt-pl,ok,79.99 PLN
 76914,mediamarkt-pl,ok,109.99 PLN
 76915,mediamarkt-pl,ok,109.99 PLN
 76916,mediamarkt-pl,ok,84.99 PLN
-76918,mediamarkt-pl,ok,327.78 PLN
-76921,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Speed Champions 76921 | Wyścigowe Audi S1 E-tron Quattro Wielobarwny', 1054607 chars)"
-76925,mediamarkt-pl,ok,327.37 PLN
+76917,mediamarkt-pl,ok,181.39 PLN
+76918,mediamarkt-pl,ok,327.54 PLN
+76925,mediamarkt-pl,ok,327.43 PLN
 76935,mediamarkt-pl,ok,165.99 PLN
-76939,mediamarkt-pl,ok,254.36 PLN
+76939,mediamarkt-pl,ok,254.41 PLN
 76941,mediamarkt-pl,ok,239.99 PLN
-76943,mediamarkt-pl,ok,147.29 PLN
+76943,mediamarkt-pl,ok,147.32 PLN
 76944,mediamarkt-pl,ok,177.99 PLN
 76945,mediamarkt-pl,ok,59.99 PLN
 76946,mediamarkt-pl,ok,107.99 PLN
@@ -1294,19 +1270,19 @@ set_num,shop,status,detail
 76957,mediamarkt-pl,ok,127.99 PLN
 76958,mediamarkt-pl,ok,89.99 PLN
 76959,mediamarkt-pl,ok,167.99 PLN
-76960,mediamarkt-pl,ok,668.06 PLN
+76960,mediamarkt-pl,ok,668.18 PLN
 76963,mediamarkt-pl,ok,127.99 PLN
 76964,mediamarkt-pl,ok,137.99 PLN
-76967,mediamarkt-pl,ok,157.03 PLN
-76969,mediamarkt-pl,ok,254.36 PLN
-76970,mediamarkt-pl,ok,157.03 PLN
-76972,mediamarkt-pl,ok,205.7 PLN
-76976,mediamarkt-pl,ok,667.6 PLN
+76967,mediamarkt-pl,ok,157.05 PLN
+76969,mediamarkt-pl,ok,254.41 PLN
+76970,mediamarkt-pl,ok,157.05 PLN
+76972,mediamarkt-pl,ok,205.73 PLN
+76976,mediamarkt-pl,ok,658.89 PLN
 76989,mediamarkt-pl,ok,369.0 PLN
-76992,mediamarkt-pl,ok,244.63 PLN
-76997,mediamarkt-pl,error,HTTP Error 410: Gone
-77000,mediamarkt-pl,ok,424.71 PLN
-77001,mediamarkt-pl,ok,97.19 PLN
+76992,mediamarkt-pl,ok,244.68 PLN
+77000,mediamarkt-pl,ok,424.79 PLN
+77001,mediamarkt-pl,ok,97.29 PLN
+77005,mediamarkt-pl,ok,124.99 PLN
 77012,mediamarkt-pl,ok,175.0 PLN
 77013,mediamarkt-pl,ok,127.99 PLN
 77037,mediamarkt-pl,ok,214.99 PLN
@@ -1320,33 +1296,32 @@ set_num,shop,status,detail
 77056,mediamarkt-pl,ok,294.99 PLN
 77058,mediamarkt-pl,ok,73.53 PLN
 77059,mediamarkt-pl,ok,229.99 PLN
-77070,mediamarkt-pl,error,HTTP Error 410: Gone
+77070,mediamarkt-pl,ok,72.97 PLN
 77071,mediamarkt-pl,ok,117.99 PLN
-77073,mediamarkt-pl,ok,419.84 PLN
+77073,mediamarkt-pl,ok,419.92 PLN
 77077,mediamarkt-pl,ok,521.99 PLN
-77078,mediamarkt-pl,ok,1154.75 PLN
+77078,mediamarkt-pl,ok,1154.97 PLN
 77080,mediamarkt-pl,ok,151.99 PLN
 77081,mediamarkt-pl,ok,359.0 PLN
 77082,mediamarkt-pl,ok,765.99 PLN
 77117,mediamarkt-pl,ok,48.63 PLN
-77118,mediamarkt-pl,ok,230.03 PLN
+77118,mediamarkt-pl,ok,230.07 PLN
 77119,mediamarkt-pl,ok,112.99 PLN
 77237,mediamarkt-pl,ok,90.99 PLN
 77238,mediamarkt-pl,ok,157.99 PLN
 77239,mediamarkt-pl,ok,111.07 PLN
-77240,mediamarkt-pl,error,HTTP Error 410: Gone
-77242,mediamarkt-pl,ok,80.99 PLN
-77243,mediamarkt-pl,ok,74.99 PLN
+77242,mediamarkt-pl,ok,84.99 PLN
+77243,mediamarkt-pl,ok,134.99 PLN
 77244,mediamarkt-pl,ok,110.99 PLN
 77245,mediamarkt-pl,ok,88.99 PLN
 77246,mediamarkt-pl,ok,104.99 PLN
 77248,mediamarkt-pl,ok,104.99 PLN
 77249,mediamarkt-pl,ok,105.99 PLN
-77250,mediamarkt-pl,ok,66.97 PLN
+77250,mediamarkt-pl,ok,114.99 PLN
 77251,mediamarkt-pl,ok,110.99 PLN
-77253,mediamarkt-pl,ok,94.99 PLN
-77254,mediamarkt-pl,ok,181.3 PLN
-77255,mediamarkt-pl,ok,152.16 PLN
+77253,mediamarkt-pl,ok,97.99 PLN
+77254,mediamarkt-pl,ok,181.17 PLN
+77255,mediamarkt-pl,ok,152.19 PLN
 77256,mediamarkt-pl,ok,106.19 PLN
 77257,mediamarkt-pl,ok,105.99 PLN
 77258,mediamarkt-pl,ok,101.99 PLN
@@ -1359,17 +1334,16 @@ set_num,shop,status,detail
 77977,mediamarkt-pl,ok,101.99 PLN
 77978,mediamarkt-pl,ok,121.99 PLN
 77982,mediamarkt-pl,ok,255.0 PLN
-77983,mediamarkt-pl,ok,449.04 PLN
-77985,mediamarkt-pl,no_price,"price not found (page: 'Klocki LEGO Jurassic World 77985 | Szkielety dinozaurów: triceratops - sprawdź c', 1037762 chars)"
-80108,mediamarkt-pl,ok,473.38 PLN
-80109,mediamarkt-pl,ok,765.39 PLN
-80116,mediamarkt-pl,ok,570.72 PLN
-80118,mediamarkt-pl,ok,424.71 PLN
-88012,mediamarkt-pl,ok,424.71 PLN
+77983,mediamarkt-pl,ok,449.13 PLN
+80108,mediamarkt-pl,ok,473.47 PLN
+80109,mediamarkt-pl,ok,765.54 PLN
+80116,mediamarkt-pl,ok,570.82 PLN
+80118,mediamarkt-pl,ok,424.79 PLN
+88012,mediamarkt-pl,ok,424.79 PLN
 88015,mediamarkt-pl,ok,59.99 PLN
-910030,mediamarkt-pl,ok,765.39 PLN
-92176,mediamarkt-pl,ok,1884.79 PLN
-92177,mediamarkt-pl,ok,1008.74 PLN
+910030,mediamarkt-pl,ok,765.54 PLN
+92176,mediamarkt-pl,ok,1885.15 PLN
+92177,mediamarkt-pl,ok,1008.93 PLN
 10271,morele-pl,ok,795.0 PLN
 10275,morele-pl,ok,650.0 PLN
 10277,morele-pl,ok,835.59 PLN
@@ -1391,8 +1365,9 @@ set_num,shop,status,detail
 10311,morele-pl,ok,225.0 PLN
 10313,morele-pl,ok,179.9 PLN
 10316,morele-pl,ok,2199.0 PLN
-10318,morele-pl,ok,809.11 PLN
+10318,morele-pl,ok,1150.0 PLN
 10320,morele-pl,ok,1450.0 PLN
+10323,morele-pl,ok,1368.99 PLN
 10325,morele-pl,ok,700.0 PLN
 10326,morele-pl,ok,1600.0 PLN
 10328,morele-pl,ok,237.99 PLN
@@ -1400,10 +1375,11 @@ set_num,shop,status,detail
 10330,morele-pl,ok,244.08 PLN
 10331,morele-pl,ok,249.0 PLN
 10332,morele-pl,ok,1500.0 PLN
-10333,morele-pl,ok,2119.73 PLN
+10333,morele-pl,ok,2183.32 PLN
 10337,morele-pl,ok,777.35 PLN
-10341,morele-pl,ok,1321.75 PLN
+10341,morele-pl,ok,1444.99 PLN
 10342,morele-pl,ok,225.47 PLN
+10343,morele-pl,ok,129.0 PLN
 10344,morele-pl,ok,119.99 PLN
 10347,morele-pl,ok,98.99 PLN
 10348,morele-pl,ok,249.0 PLN
@@ -1413,15 +1389,15 @@ set_num,shop,status,detail
 10353,morele-pl,ok,244.08 PLN
 10354,morele-pl,ok,1450.0 PLN
 10355,morele-pl,ok,750.0 PLN
-10358,morele-pl,ok,628.76 PLN
+10358,morele-pl,ok,628.78 PLN
 10359,morele-pl,ok,439.0 PLN
 10360,morele-pl,ok,919.0 PLN
 10362,morele-pl,ok,338.43 PLN
-10363,morele-pl,ok,253.24 PLN
 10365,morele-pl,ok,1700.0 PLN
 10367,morele-pl,ok,464.47 PLN
 10368,morele-pl,ok,121.99 PLN
 10369,morele-pl,ok,324.53 PLN
+10370,morele-pl,ok,251.47 PLN
 10372,morele-pl,ok,381.99 PLN
 10374,morele-pl,ok,343.99 PLN
 10375,morele-pl,ok,347.84 PLN
@@ -1432,10 +1408,11 @@ set_num,shop,status,detail
 10416,morele-pl,ok,350.0 PLN
 10417,morele-pl,ok,180.0 PLN
 10418,morele-pl,ok,170.0 PLN
-10421,morele-pl,ok,134.8 PLN
+10421,morele-pl,ok,143.35 PLN
 10422,morele-pl,ok,399.0 PLN
 10423,morele-pl,ok,217.14 PLN
 10425,morele-pl,ok,75.07 PLN
+10426,morele-pl,ok,169.99 PLN
 10427,morele-pl,ok,239.68 PLN
 10428,morele-pl,ok,459.9 PLN
 10433,morele-pl,ok,350.0 PLN
@@ -1445,21 +1422,24 @@ set_num,shop,status,detail
 10446,morele-pl,ok,499.0 PLN
 10447,morele-pl,ok,76.41 PLN
 10449,morele-pl,ok,300.0 PLN
+10450,morele-pl,ok,139.0 PLN
 10454,morele-pl,ok,150.0 PLN
 10456,morele-pl,ok,199.0 PLN
 10457,morele-pl,ok,120.0 PLN
 10458,morele-pl,ok,140.0 PLN
 10459,morele-pl,ok,248.64 PLN
 10460,morele-pl,ok,49.05 PLN
+10462,morele-pl,ok,74.0 PLN
 10463,morele-pl,ok,77.91 PLN
 10467,morele-pl,ok,286.39 PLN
 10469,morele-pl,ok,137.07 PLN
 10470,morele-pl,ok,335.7 PLN
 10471,morele-pl,ok,41.0 PLN
-10472,morele-pl,ok,157.77 PLN
+10472,morele-pl,ok,157.9 PLN
 10473,morele-pl,ok,126.32 PLN
 10474,morele-pl,ok,109.15 PLN
 10475,morele-pl,ok,112.3 PLN
+10477,morele-pl,ok,45.98 PLN
 10479,morele-pl,ok,66.19 PLN
 10480,morele-pl,ok,312.86 PLN
 10773,morele-pl,ok,199.99 PLN
@@ -1491,7 +1471,7 @@ set_num,shop,status,detail
 10941,morele-pl,ok,111.99 PLN
 10945,morele-pl,ok,175.0 PLN
 10950,morele-pl,ok,188.99 PLN
-10954,morele-pl,ok,61.99 PLN
+10954,morele-pl,ok,77.65 PLN
 10956,morele-pl,ok,999.0 PLN
 10957,morele-pl,ok,69.99 PLN
 10961,morele-pl,ok,250.0 PLN
@@ -1514,7 +1494,6 @@ set_num,shop,status,detail
 11025,morele-pl,ok,49.99 PLN
 11029,morele-pl,ok,399.0 PLN
 11039,morele-pl,ok,41.0 PLN
-11040,morele-pl,ok,94.99 PLN
 11041,morele-pl,ok,112.9 PLN
 11043,morele-pl,ok,164.99 PLN
 11045,morele-pl,ok,164.99 PLN
@@ -1524,11 +1503,10 @@ set_num,shop,status,detail
 11203,morele-pl,ok,224.5 PLN
 11205,morele-pl,ok,299.0 PLN
 11206,morele-pl,ok,65.99 PLN
-11208,morele-pl,ok,170.53 PLN
-11209,morele-pl,ok,71.14 PLN
+11207,morele-pl,ok,105.9 PLN
+11209,morele-pl,ok,71.57 PLN
 11211,morele-pl,ok,167.99 PLN
 11212,morele-pl,ok,45.29 PLN
-11214,morele-pl,ok,193.42 PLN
 11215,morele-pl,ok,148.94 PLN
 11216,morele-pl,ok,45.24 PLN
 11217,morele-pl,ok,179.0 PLN
@@ -1541,7 +1519,6 @@ set_num,shop,status,detail
 11378,morele-pl,ok,1038.21 PLN
 11379,morele-pl,ok,726.99 PLN
 11380,morele-pl,ok,382.33 PLN
-11381,morele-pl,ok,586.89 PLN
 11382,morele-pl,ok,428.5 PLN
 11383,morele-pl,ok,349.0 PLN
 11386,morele-pl,ok,1037.64 PLN
@@ -1550,13 +1527,13 @@ set_num,shop,status,detail
 11503,morele-pl,ok,378.57 PLN
 11504,morele-pl,ok,194.7 PLN
 11505,morele-pl,ok,309.64 PLN
-11506,morele-pl,ok,69.59 PLN
+11506,morele-pl,ok,69.57 PLN
 11507,morele-pl,ok,148.99 PLN
 11508,morele-pl,ok,50.85 PLN
 11509,morele-pl,ok,89.99 PLN
 11510,morele-pl,ok,148.04 PLN
 11511,morele-pl,ok,133.98 PLN
-11512,morele-pl,ok,504.44 PLN
+11512,morele-pl,ok,514.19 PLN
 11514,morele-pl,ok,71.35 PLN
 11717,morele-pl,ok,850.0 PLN
 21057,morele-pl,ok,301.83 PLN
@@ -1599,7 +1576,7 @@ set_num,shop,status,detail
 21272,morele-pl,ok,181.95 PLN
 21273,morele-pl,ok,209.0 PLN
 21274,morele-pl,ok,95.0 PLN
-21275,morele-pl,ok,144.94 PLN
+21275,morele-pl,ok,137.69 PLN
 21276,morele-pl,ok,167.16 PLN
 21277,morele-pl,ok,258.5 PLN
 21278,morele-pl,ok,359.49 PLN
@@ -1614,9 +1591,9 @@ set_num,shop,status,detail
 21333,morele-pl,ok,1128.47 PLN
 21335,morele-pl,ok,1549.0 PLN
 21343,morele-pl,ok,695.0 PLN
-21345,morele-pl,ok,327.6 PLN
+21345,morele-pl,ok,334.48 PLN
 21349,morele-pl,ok,449.0 PLN
-21356,morele-pl,ok,1513.99 PLN
+21354,morele-pl,ok,979.0 PLN
 21357,morele-pl,ok,269.6 PLN
 21360,morele-pl,ok,1240.79 PLN
 21362,morele-pl,ok,239.0 PLN
@@ -1625,12 +1602,11 @@ set_num,shop,status,detail
 21368,morele-pl,ok,288.02 PLN
 21370,morele-pl,ok,458.99 PLN
 21372,morele-pl,ok,398.99 PLN
-21376,morele-pl,ok,548.99 PLN
 21582,morele-pl,ok,92.44 PLN
 21583,morele-pl,ok,39.99 PLN
 21584,morele-pl,ok,87.98 PLN
 21585,morele-pl,ok,76.99 PLN
-21586,morele-pl,ok,62.99 PLN
+21586,morele-pl,ok,63.69 PLN
 21587,morele-pl,ok,109.29 PLN
 21588,morele-pl,ok,179.99 PLN
 21589,morele-pl,ok,217.18 PLN
@@ -1685,9 +1661,10 @@ set_num,shop,status,detail
 30665,morele-pl,ok,14.07 PLN
 30672,morele-pl,ok,19.99 PLN
 30673,morele-pl,ok,15.95 PLN
-30687,morele-pl,ok,32.82 PLN
+30687,morele-pl,ok,32.73 PLN
 30690,morele-pl,ok,16.9 PLN
 30692,morele-pl,ok,22.99 PLN
+30693,morele-pl,ok,22.76 PLN
 30698,morele-pl,ok,16.9 PLN
 30700,morele-pl,ok,18.99 PLN
 30701,morele-pl,ok,19.99 PLN
@@ -1719,20 +1696,20 @@ set_num,shop,status,detail
 31116,morele-pl,ok,199.99 PLN
 31124,morele-pl,ok,149.99 PLN
 31129,morele-pl,ok,399.0 PLN
-31134,morele-pl,ok,40.85 PLN
+31134,morele-pl,ok,43.7 PLN
 31136,morele-pl,ok,98.99 PLN
 31137,morele-pl,ok,299.0 PLN
 31140,morele-pl,ok,59.99 PLN
 31141,morele-pl,ok,999.0 PLN
 31145,morele-pl,ok,86.99 PLN
-31146,morele-pl,ok,67.49 PLN
+31146,morele-pl,ok,63.99 PLN
 31147,morele-pl,ok,89.99 PLN
 31148,morele-pl,ok,199.0 PLN
 31149,morele-pl,ok,119.99 PLN
 31150,morele-pl,ok,299.99 PLN
 31151,morele-pl,ok,295.0 PLN
 31152,morele-pl,ok,234.5 PLN
-31159,morele-pl,ok,37.36 PLN
+31159,morele-pl,ok,59.99 PLN
 31161,morele-pl,ok,259.99 PLN
 31162,morele-pl,ok,120.0 PLN
 31163,morele-pl,ok,115.0 PLN
@@ -1744,28 +1721,30 @@ set_num,shop,status,detail
 31170,morele-pl,ok,84.99 PLN
 31172,morele-pl,ok,250.0 PLN
 31173,morele-pl,ok,43.76 PLN
-31174,morele-pl,ok,100.85 PLN
+31174,morele-pl,ok,102.27 PLN
 31197,morele-pl,ok,895.62 PLN
 31198,morele-pl,ok,699.9 PLN
 31199,morele-pl,ok,600.99 PLN
 31200,morele-pl,ok,610.0 PLN
 31201,morele-pl,ok,659.49 PLN
 31202,morele-pl,ok,799.91 PLN
+31203,morele-pl,ok,3118.8 PLN
 31209,morele-pl,ok,995.0 PLN
 31214,morele-pl,ok,243.32 PLN
-31215,morele-pl,ok,696.76 PLN
-31216,morele-pl,ok,469.89 PLN
+31215,morele-pl,ok,696.68 PLN
+31218,morele-pl,ok,534.69 PLN
 31220,morele-pl,ok,665.09 PLN
-31377,morele-pl,ok,29.99 PLN
+31376,morele-pl,ok,72.98 PLN
+31377,morele-pl,ok,36.99 PLN
 31379,morele-pl,ok,79.99 PLN
 31380,morele-pl,ok,61.99 PLN
 31381,morele-pl,ok,104.72 PLN
 31382,morele-pl,ok,89.99 PLN
-31383,morele-pl,ok,94.0 PLN
-31384,morele-pl,ok,89.99 PLN
+31383,morele-pl,ok,94.96 PLN
+31384,morele-pl,ok,99.17 PLN
 31385,morele-pl,ok,164.99 PLN
 31386,morele-pl,ok,209.99 PLN
-31387,morele-pl,ok,518.54 PLN
+31387,morele-pl,ok,527.99 PLN
 31390,morele-pl,ok,84.87 PLN
 31391,morele-pl,ok,86.0 PLN
 31392,morele-pl,ok,133.47 PLN
@@ -1789,11 +1768,10 @@ set_num,shop,status,detail
 40639,morele-pl,ok,155.0 PLN
 40643,morele-pl,ok,83.46 PLN
 40647,morele-pl,ok,49.9 PLN
-40648,morele-pl,ok,144.0 PLN
 40668,morele-pl,ok,97.59 PLN
 40709,morele-pl,ok,60.99 PLN
 40721,morele-pl,ok,75.0 PLN
-40725,morele-pl,ok,87.98 PLN
+40725,morele-pl,ok,75.99 PLN
 40743,morele-pl,ok,137.03 PLN
 40746,morele-pl,ok,102.68 PLN
 40747,morele-pl,ok,65.0 PLN
@@ -1801,15 +1779,16 @@ set_num,shop,status,detail
 40806,morele-pl,ok,182.99 PLN
 40807,morele-pl,ok,61.0 PLN
 40808,morele-pl,ok,55.9 PLN
+40809,morele-pl,ok,267.0 PLN
 40811,morele-pl,ok,44.99 PLN
-40812,morele-pl,ok,41.26 PLN
+40812,morele-pl,ok,41.72 PLN
 40814,morele-pl,ok,86.99 PLN
 40815,morele-pl,ok,44.4 PLN
 40816,morele-pl,ok,65.04 PLN
 40820,morele-pl,ok,223.8 PLN
 40822,morele-pl,ok,42.09 PLN
 40824,morele-pl,ok,113.98 PLN
-40825,morele-pl,ok,119.57 PLN
+40825,morele-pl,ok,117.47 PLN
 40864,morele-pl,ok,102.6 PLN
 40867,morele-pl,ok,58.77 PLN
 40920,morele-pl,ok,140.9 PLN
@@ -1899,6 +1878,8 @@ set_num,shop,status,detail
 41932,morele-pl,ok,22.24 PLN
 41933,morele-pl,ok,32.99 PLN
 41934,morele-pl,ok,27.99 PLN
+41939,morele-pl,ok,35.7 PLN
+41940,morele-pl,ok,26.99 PLN
 42102,morele-pl,ok,149.99 PLN
 42104,morele-pl,ok,124.99 PLN
 42106,morele-pl,ok,311.35 PLN
@@ -1907,6 +1888,7 @@ set_num,shop,status,detail
 42115,morele-pl,ok,2900.0 PLN
 42121,morele-pl,ok,595.0 PLN
 42123,morele-pl,ok,399.99 PLN
+42128,morele-pl,ok,840.84 PLN
 42130,morele-pl,ok,1500.0 PLN
 42132,morele-pl,ok,149.0 PLN
 42134,morele-pl,ok,250.0 PLN
@@ -1932,7 +1914,7 @@ set_num,shop,status,detail
 42167,morele-pl,ok,175.0 PLN
 42168,morele-pl,ok,299.0 PLN
 42169,morele-pl,ok,229.99 PLN
-42171,morele-pl,ok,1200.0 PLN
+42171,morele-pl,ok,1065.99 PLN
 42172,morele-pl,ok,1599.29 PLN
 42173,morele-pl,ok,299.99 PLN
 42176,morele-pl,ok,700.0 PLN
@@ -1940,7 +1922,7 @@ set_num,shop,status,detail
 42178,morele-pl,ok,250.0 PLN
 42179,morele-pl,ok,499.0 PLN
 42180,morele-pl,ok,950.0 PLN
-42182,morele-pl,ok,835.0 PLN
+42182,morele-pl,ok,793.25 PLN
 42184,morele-pl,ok,395.0 PLN
 42197,morele-pl,ok,49.99 PLN
 42198,morele-pl,ok,125.0 PLN
@@ -1957,20 +1939,20 @@ set_num,shop,status,detail
 42209,morele-pl,ok,425.0 PLN
 42210,morele-pl,ok,599.0 PLN
 42211,morele-pl,ok,450.0 PLN
-42212,morele-pl,ok,247.21 PLN
+42212,morele-pl,ok,252.38 PLN
 42213,morele-pl,ok,297.99 PLN
 42214,morele-pl,ok,906.99 PLN
 42215,morele-pl,ok,1500.0 PLN
-42218,morele-pl,ok,65.73 PLN
-42219,morele-pl,ok,91.99 PLN
+42218,morele-pl,ok,44.75 PLN
+42219,morele-pl,ok,94.45 PLN
 42220,morele-pl,ok,86.52 PLN
 42222,morele-pl,ok,214.0 PLN
 42223,morele-pl,ok,299.98 PLN
 42224,morele-pl,ok,505.94 PLN
 42225,morele-pl,ok,75.73 PLN
-42226,morele-pl,ok,266.86 PLN
+42226,morele-pl,ok,292.99 PLN
 42227,morele-pl,ok,214.0 PLN
-42228,morele-pl,ok,735.23 PLN
+42228,morele-pl,ok,749.9 PLN
 42229,morele-pl,ok,198.71 PLN
 42231,morele-pl,ok,529.0 PLN
 42232,morele-pl,ok,1852.02 PLN
@@ -1978,12 +1960,11 @@ set_num,shop,status,detail
 42234,morele-pl,ok,214.0 PLN
 42235,morele-pl,ok,214.0 PLN
 42236,morele-pl,ok,373.08 PLN
-42239,morele-pl,ok,629.0 PLN
+42239,morele-pl,ok,629.9 PLN
 42240,morele-pl,ok,629.0 PLN
 42606,morele-pl,ok,60.0 PLN
 42614,morele-pl,ok,175.0 PLN
 42623,morele-pl,ok,45.0 PLN
-42626,morele-pl,ok,334.22 PLN
 42632,morele-pl,ok,199.0 PLN
 42635,morele-pl,ok,60.0 PLN
 42637,morele-pl,ok,199.0 PLN
@@ -1993,6 +1974,7 @@ set_num,shop,status,detail
 42643,morele-pl,ok,99.0 PLN
 42644,morele-pl,ok,59.99 PLN
 42648,morele-pl,ok,149.99 PLN
+42649,morele-pl,ok,131.99 PLN
 42650,morele-pl,ok,159.99 PLN
 42651,morele-pl,ok,279.99 PLN
 42654,morele-pl,ok,399.0 PLN
@@ -2004,32 +1986,35 @@ set_num,shop,status,detail
 42666,morele-pl,ok,199.0 PLN
 42668,morele-pl,ok,189.68 PLN
 42675,morele-pl,ok,39.99 PLN
-42676,morele-pl,ok,129.35 PLN
+42676,morele-pl,ok,130.54 PLN
 42677,morele-pl,ok,98.54 PLN
 42678,morele-pl,ok,67.99 PLN
+42679,morele-pl,ok,125.99 PLN
 42681,morele-pl,ok,39.99 PLN
-42686,morele-pl,ok,192.99 PLN
+42686,morele-pl,ok,238.0 PLN
 42688,morele-pl,ok,300.13 PLN
 42690,morele-pl,ok,34.99 PLN
 42692,morele-pl,ok,41.0 PLN
 42695,morele-pl,ok,134.5 PLN
-42696,morele-pl,ok,97.03 PLN
-42697,morele-pl,ok,228.45 PLN
+42696,morele-pl,ok,100.17 PLN
+42697,morele-pl,ok,250.0 PLN
 42698,morele-pl,ok,85.62 PLN
 42700,morele-pl,ok,190.99 PLN
 42702,morele-pl,ok,133.98 PLN
+43012,morele-pl,ok,154.65 PLN
 43014,morele-pl,ok,297.29 PLN
 43015,morele-pl,ok,387.39 PLN
+43016,morele-pl,ok,9000.0 PLN
 43017,morele-pl,ok,286.25 PLN
 43018,morele-pl,ok,309.0 PLN
 43019,morele-pl,ok,519.99 PLN
-43020,morele-pl,ok,750.09 PLN
-43022,morele-pl,ok,287.0 PLN
+43020,morele-pl,ok,750.06 PLN
+43022,morele-pl,ok,289.36 PLN
 43023,morele-pl,ok,287.0 PLN
 43024,morele-pl,ok,341.23 PLN
 43027,morele-pl,ok,99.99 PLN
 43028,morele-pl,ok,99.94 PLN
-43030,morele-pl,ok,259.99 PLN
+43030,morele-pl,ok,259.51 PLN
 43031,morele-pl,ok,452.06 PLN
 43101,morele-pl,ok,19.59 PLN
 43102,morele-pl,ok,55.56 PLN
@@ -2053,6 +2038,7 @@ set_num,shop,status,detail
 43186,morele-pl,ok,199.99 PLN
 43187,morele-pl,ok,395.0 PLN
 43191,morele-pl,ok,173.99 PLN
+43193,morele-pl,ok,250.0 PLN
 43194,morele-pl,ok,450.0 PLN
 43206,morele-pl,ok,399.99 PLN
 43211,morele-pl,ok,399.0 PLN
@@ -2073,9 +2059,10 @@ set_num,shop,status,detail
 43261,morele-pl,ok,140.0 PLN
 43262,morele-pl,ok,249.5 PLN
 43263,morele-pl,ok,1249.0 PLN
+43264,morele-pl,ok,157.99 PLN
 43265,morele-pl,ok,195.0 PLN
 43268,morele-pl,ok,373.7 PLN
-43269,morele-pl,ok,481.59 PLN
+43269,morele-pl,ok,482.76 PLN
 43270,morele-pl,ok,295.0 PLN
 43271,morele-pl,ok,107.99 PLN
 43272,morele-pl,ok,169.99 PLN
@@ -2093,17 +2080,16 @@ set_num,shop,status,detail
 43289,morele-pl,ok,165.99 PLN
 43290,morele-pl,ok,181.79 PLN
 43291,morele-pl,ok,135.99 PLN
-43292,morele-pl,ok,238.3 PLN
+43292,morele-pl,ok,238.15 PLN
 43293,morele-pl,ok,135.92 PLN
 43295,morele-pl,ok,191.99 PLN
 43296,morele-pl,ok,229.99 PLN
 43298,morele-pl,ok,124.99 PLN
-43299,morele-pl,ok,304.79 PLN
 43300,morele-pl,ok,469.0 PLN
 43301,morele-pl,ok,498.86 PLN
-43303,morele-pl,ok,45.1 PLN
+43303,morele-pl,ok,42.84 PLN
 43304,morele-pl,ok,164.0 PLN
-45678,morele-pl,ok,2874.45 PLN
+45678,morele-pl,ok,2649.97 PLN
 51515,morele-pl,ok,3999.0 PLN
 60243,morele-pl,ok,225.0 PLN
 60244,morele-pl,ok,399.99 PLN
@@ -2145,6 +2131,7 @@ set_num,shop,status,detail
 60401,morele-pl,ok,75.0 PLN
 60402,morele-pl,ok,69.0 PLN
 60403,morele-pl,ok,150.0 PLN
+60404,morele-pl,ok,74.65 PLN
 60407,morele-pl,ok,124.99 PLN
 60409,morele-pl,ok,999.0 PLN
 60410,morele-pl,ok,65.0 PLN
@@ -2170,7 +2157,7 @@ set_num,shop,status,detail
 60447,morele-pl,ok,75.0 PLN
 60448,morele-pl,ok,99.0 PLN
 60450,morele-pl,ok,125.0 PLN
-60451,morele-pl,ok,60.0 PLN
+60451,morele-pl,ok,73.99 PLN
 60452,morele-pl,ok,125.0 PLN
 60454,morele-pl,ok,135.0 PLN
 60455,morele-pl,ok,41.0 PLN
@@ -2178,14 +2165,13 @@ set_num,shop,status,detail
 60458,morele-pl,ok,79.99 PLN
 60459,morele-pl,ok,41.99 PLN
 60462,morele-pl,ok,259.99 PLN
-60463,morele-pl,ok,69.14 PLN
 60464,morele-pl,ok,86.99 PLN
 60465,morele-pl,ok,249.69 PLN
 60466,morele-pl,ok,259.0 PLN
 60469,morele-pl,ok,600.0 PLN
 60470,morele-pl,ok,1300.0 PLN
 60472,morele-pl,ok,499.0 PLN
-60478,morele-pl,ok,122.0 PLN
+60478,morele-pl,ok,117.95 PLN
 60479,morele-pl,ok,67.99 PLN
 60480,morele-pl,ok,134.5 PLN
 60481,morele-pl,ok,41.0 PLN
@@ -2193,7 +2179,7 @@ set_num,shop,status,detail
 60483,morele-pl,ok,44.29 PLN
 60484,morele-pl,ok,41.0 PLN
 60485,morele-pl,ok,29.9 PLN
-60486,morele-pl,ok,44.29 PLN
+60486,morele-pl,ok,45.62 PLN
 60487,morele-pl,ok,51.99 PLN
 60488,morele-pl,ok,67.99 PLN
 60489,morele-pl,ok,97.03 PLN
@@ -2204,9 +2190,10 @@ set_num,shop,status,detail
 60494,morele-pl,ok,396.43 PLN
 60496,morele-pl,ok,164.99 PLN
 60497,morele-pl,ok,179.9 PLN
-60498,morele-pl,ok,58.77 PLN
+60498,morele-pl,ok,84.99 PLN
 60499,morele-pl,ok,269.99 PLN
 60500,morele-pl,ok,84.87 PLN
+60502,morele-pl,ok,410.99 PLN
 60503,morele-pl,ok,219.99 PLN
 60504,morele-pl,ok,456.2 PLN
 60505,morele-pl,ok,209.0 PLN
@@ -2231,9 +2218,10 @@ set_num,shop,status,detail
 71046,morele-pl,ok,23.94 PLN
 71047,morele-pl,ok,908.99 PLN
 71050,morele-pl,ok,614.3 PLN
-71051,morele-pl,ok,30.09 PLN
+71051,morele-pl,ok,225.99 PLN
 71052,morele-pl,ok,278.99 PLN
 71053,morele-pl,ok,51.99 PLN
+71054,morele-pl,ok,21.57 PLN
 71361,morele-pl,ok,15.47 PLN
 71362,morele-pl,ok,276.43 PLN
 71363,morele-pl,ok,184.99 PLN
@@ -2249,6 +2237,8 @@ set_num,shop,status,detail
 71383,morele-pl,ok,299.99 PLN
 71384,morele-pl,ok,125.0 PLN
 71385,morele-pl,ok,125.0 PLN
+71392,morele-pl,ok,89.62 PLN
+71393,morele-pl,ok,95.0 PLN
 71403,morele-pl,ok,450.0 PLN
 71406,morele-pl,ok,195.0 PLN
 71408,morele-pl,ok,650.0 PLN
@@ -2264,10 +2254,11 @@ set_num,shop,status,detail
 71459,morele-pl,ok,395.0 PLN
 71486,morele-pl,ok,795.0 PLN
 71491,morele-pl,ok,226.98 PLN
+71492,morele-pl,ok,191.77 PLN
 71494,morele-pl,ok,130.59 PLN
 71495,morele-pl,ok,159.5 PLN
 71497,morele-pl,ok,350.0 PLN
-71499,morele-pl,ok,450.0 PLN
+71499,morele-pl,ok,427.5 PLN
 71512,morele-pl,ok,295.0 PLN
 71513,morele-pl,ok,245.0 PLN
 71514,morele-pl,ok,499.99 PLN
@@ -2332,7 +2323,7 @@ set_num,shop,status,detail
 71850,morele-pl,ok,28.51 PLN
 71851,morele-pl,ok,41.99 PLN
 71853,morele-pl,ok,58.58 PLN
-71854,morele-pl,ok,89.99 PLN
+71854,morele-pl,ok,91.77 PLN
 71856,morele-pl,ok,192.99 PLN
 71858,morele-pl,ok,302.99 PLN
 71860,morele-pl,ok,429.41 PLN
@@ -2341,15 +2332,15 @@ set_num,shop,status,detail
 71866,morele-pl,ok,133.66 PLN
 71867,morele-pl,ok,280.42 PLN
 71868,morele-pl,ok,313.83 PLN
-71869,morele-pl,ok,490.79 PLN
 71870,morele-pl,ok,369.0 PLN
 71871,morele-pl,ok,281.99 PLN
 71872,morele-pl,ok,803.02 PLN
 72032,morele-pl,ok,199.0 PLN
 72037,morele-pl,ok,749.0 PLN
 72038,morele-pl,ok,172.9 PLN
-72039,morele-pl,ok,349.22 PLN
+72039,morele-pl,ok,469.21 PLN
 72042,morele-pl,ok,449.99 PLN
+72043,morele-pl,ok,299.0 PLN
 72046,morele-pl,ok,248.5 PLN
 72050,morele-pl,ok,573.49 PLN
 72051,morele-pl,ok,947.99 PLN
@@ -2359,11 +2350,10 @@ set_num,shop,status,detail
 72153,morele-pl,ok,2923.53 PLN
 72154,morele-pl,ok,779.0 PLN
 72160,morele-pl,ok,268.0 PLN
-72166,morele-pl,ok,510.65 PLN
 72167,morele-pl,ok,519.49 PLN
 72168,morele-pl,ok,437.08 PLN
 72306,morele-pl,ok,666.99 PLN
-72423,morele-pl,ok,515.99 PLN
+72423,morele-pl,ok,519.99 PLN
 72537,morele-pl,ok,227.14 PLN
 75264,morele-pl,ok,199.99 PLN
 75268,morele-pl,ok,199.99 PLN
@@ -2376,7 +2366,7 @@ set_num,shop,status,detail
 75281,morele-pl,ok,499.99 PLN
 75283,morele-pl,ok,599.99 PLN
 75286,morele-pl,ok,999.99 PLN
-75290,morele-pl,ok,2244.14 PLN
+75290,morele-pl,ok,2238.02 PLN
 75295,morele-pl,ok,100.0 PLN
 75299,morele-pl,ok,299.0 PLN
 75301,morele-pl,ok,499.99 PLN
@@ -2386,19 +2376,19 @@ set_num,shop,status,detail
 75321,morele-pl,ok,74.99 PLN
 75325,morele-pl,ok,400.0 PLN
 75327,morele-pl,ok,495.0 PLN
-75328,morele-pl,ok,239.87 PLN
+75328,morele-pl,ok,251.86 PLN
 75331,morele-pl,ok,4000.0 PLN
 75333,morele-pl,ok,195.0 PLN
 75337,morele-pl,ok,999.0 PLN
 75341,morele-pl,ok,1700.0 PLN
 75342,morele-pl,ok,399.0 PLN
-75343,morele-pl,ok,396.97 PLN
+75343,morele-pl,ok,395.8 PLN
 75344,morele-pl,ok,140.0 PLN
 75345,morele-pl,ok,110.0 PLN
 75346,morele-pl,ok,225.0 PLN
 75347,morele-pl,ok,395.0 PLN
 75349,morele-pl,ok,319.0 PLN
-75351,morele-pl,ok,305.0 PLN
+75351,morele-pl,ok,303.35 PLN
 75352,morele-pl,ok,700.0 PLN
 75353,morele-pl,ok,495.0 PLN
 75355,morele-pl,ok,1999.0 PLN
@@ -2409,11 +2399,11 @@ set_num,shop,status,detail
 75367,morele-pl,ok,3500.0 PLN
 75368,morele-pl,ok,250.0 PLN
 75369,morele-pl,ok,150.0 PLN
-75370,morele-pl,ok,107.53 PLN
-75372,morele-pl,ok,111.99 PLN
+75370,morele-pl,ok,100.71 PLN
+75372,morele-pl,ok,105.99 PLN
 75373,morele-pl,ok,115.0 PLN
 75374,morele-pl,ok,595.0 PLN
-75375,morele-pl,ok,368.38 PLN
+75375,morele-pl,ok,368.37 PLN
 75376,morele-pl,ok,379.99 PLN
 75378,morele-pl,ok,195.0 PLN
 75379,morele-pl,ok,409.0 PLN
@@ -2427,20 +2417,20 @@ set_num,shop,status,detail
 75390,morele-pl,ok,140.0 PLN
 75394,morele-pl,ok,749.0 PLN
 75397,morele-pl,ok,2999.0 PLN
-75398,morele-pl,ok,518.03 PLN
+75398,morele-pl,ok,541.51 PLN
 75400,morele-pl,ok,79.0 PLN
 75401,morele-pl,ok,299.0 PLN
 75402,morele-pl,ok,299.99 PLN
 75403,morele-pl,ok,420.0 PLN
 75405,morele-pl,ok,299.99 PLN
-75407,morele-pl,ok,239.0 PLN
+75407,morele-pl,ok,299.98 PLN
 75408,morele-pl,ok,244.08 PLN
 75409,morele-pl,ok,1314.91 PLN
-75410,morele-pl,ok,99.97 PLN
+75410,morele-pl,ok,99.94 PLN
 75411,morele-pl,ok,51.7 PLN
 75412,morele-pl,ok,79.99 PLN
 75413,morele-pl,ok,606.75 PLN
-75414,morele-pl,ok,186.28 PLN
+75414,morele-pl,ok,167.89 PLN
 75416,morele-pl,ok,341.99 PLN
 75417,morele-pl,ok,693.44 PLN
 75418,morele-pl,ok,200.0 PLN
@@ -2459,7 +2449,7 @@ set_num,shop,status,detail
 75438,morele-pl,ok,149.99 PLN
 75439,morele-pl,ok,210.0 PLN
 75440,morele-pl,ok,193.0 PLN
-75441,morele-pl,ok,244.08 PLN
+75441,morele-pl,ok,258.9 PLN
 75443,morele-pl,ok,56.74 PLN
 75444,morele-pl,ok,164.99 PLN
 75445,morele-pl,ok,263.07 PLN
@@ -2478,9 +2468,9 @@ set_num,shop,status,detail
 75580,morele-pl,ok,250.0 PLN
 75581,morele-pl,ok,299.0 PLN
 75636,morele-pl,ok,199.0 PLN
-75637,morele-pl,ok,235.39 PLN
+75637,morele-pl,ok,222.99 PLN
 75640,morele-pl,ok,1137.29 PLN
-75641,morele-pl,ok,124.39 PLN
+75641,morele-pl,ok,119.64 PLN
 75642,morele-pl,ok,194.99 PLN
 75643,morele-pl,ok,272.99 PLN
 75644,morele-pl,ok,259.99 PLN
@@ -2549,14 +2539,13 @@ set_num,shop,status,detail
 76320,morele-pl,ok,95.0 PLN
 76330,morele-pl,ok,258.9 PLN
 76331,morele-pl,ok,102.34 PLN
-76332,morele-pl,ok,132.99 PLN
 76334,morele-pl,ok,250.0 PLN
 76335,morele-pl,ok,59.0 PLN
+76336,morele-pl,ok,92.99 PLN
 76337,morele-pl,ok,75.0 PLN
-76339,morele-pl,ok,225.56 PLN
-76340,morele-pl,ok,164.0 PLN
+76339,morele-pl,ok,224.0 PLN
+76341,morele-pl,ok,216.5 PLN
 76345,morele-pl,ok,326.69 PLN
-76346,morele-pl,ok,397.27 PLN
 76349,morele-pl,ok,198.01 PLN
 76354,morele-pl,ok,1176.37 PLN
 76384,morele-pl,ok,180.06 PLN
@@ -2567,12 +2556,11 @@ set_num,shop,status,detail
 76404,morele-pl,ok,299.0 PLN
 76412,morele-pl,ok,250.0 PLN
 76416,morele-pl,ok,600.0 PLN
-76419,morele-pl,ok,894.01 PLN
+76419,morele-pl,ok,893.99 PLN
 76421,morele-pl,ok,299.0 PLN
 76423,morele-pl,ok,950.0 PLN
 76424,morele-pl,ok,95.0 PLN
 76425,morele-pl,ok,157.99 PLN
-76427,morele-pl,ok,377.0 PLN
 76428,morele-pl,ok,600.0 PLN
 76429,morele-pl,ok,700.0 PLN
 76432,morele-pl,ok,299.0 PLN
@@ -2594,16 +2582,13 @@ set_num,shop,status,detail
 76460,morele-pl,ok,54.99 PLN
 76461,morele-pl,ok,99.99 PLN
 76462,morele-pl,ok,169.4 PLN
-76464,morele-pl,ok,239.76 PLN
-76466,morele-pl,ok,686.11 PLN
-76469,morele-pl,ok,111.7 PLN
+76466,morele-pl,ok,690.54 PLN
 76470,morele-pl,ok,249.0 PLN
 76471,morele-pl,ok,314.99 PLN
 76474,morele-pl,ok,301.52 PLN
 76475,morele-pl,ok,99.99 PLN
 76478,morele-pl,ok,679.0 PLN
 76780,morele-pl,ok,237.9 PLN
-76784,morele-pl,ok,112.43 PLN
 76787,morele-pl,ok,125.0 PLN
 76788,morele-pl,ok,215.38 PLN
 76895,morele-pl,ok,450.0 PLN
@@ -2615,7 +2600,7 @@ set_num,shop,status,detail
 76907,morele-pl,ok,119.0 PLN
 76908,morele-pl,ok,199.0 PLN
 76909,morele-pl,ok,395.0 PLN
-76911,morele-pl,ok,197.99 PLN
+76911,morele-pl,ok,217.92 PLN
 76914,morele-pl,ok,250.0 PLN
 76916,morele-pl,ok,150.0 PLN
 76917,morele-pl,ok,129.99 PLN
@@ -2631,6 +2616,7 @@ set_num,shop,status,detail
 76935,morele-pl,ok,95.74 PLN
 76939,morele-pl,ok,299.0 PLN
 76943,morele-pl,ok,160.0 PLN
+76945,morele-pl,ok,299.0 PLN
 76951,morele-pl,ok,499.0 PLN
 76959,morele-pl,ok,399.0 PLN
 76967,morele-pl,ok,174.5 PLN
@@ -2656,10 +2642,10 @@ set_num,shop,status,detail
 77049,morele-pl,ok,140.0 PLN
 77053,morele-pl,ok,56.33 PLN
 77056,morele-pl,ok,324.51 PLN
-77058,morele-pl,ok,89.02 PLN
+77058,morele-pl,ok,87.33 PLN
 77059,morele-pl,ok,198.15 PLN
 77070,morele-pl,ok,85.0 PLN
-77071,morele-pl,ok,164.37 PLN
+77071,morele-pl,ok,158.58 PLN
 77072,morele-pl,ok,439.99 PLN
 77073,morele-pl,ok,450.0 PLN
 77075,morele-pl,ok,99.99 PLN
@@ -2667,18 +2653,18 @@ set_num,shop,status,detail
 77077,morele-pl,ok,399.15 PLN
 77078,morele-pl,ok,1250.0 PLN
 77079,morele-pl,ok,51.99 PLN
-77080,morele-pl,ok,141.41 PLN
+77080,morele-pl,ok,137.33 PLN
 77081,morele-pl,ok,327.5 PLN
 77082,morele-pl,ok,685.15 PLN
 77119,morele-pl,ok,94.99 PLN
 77237,morele-pl,ok,92.99 PLN
 77238,morele-pl,ok,167.99 PLN
-77239,morele-pl,ok,92.99 PLN
+77239,morele-pl,ok,99.4 PLN
 77240,morele-pl,ok,112.52 PLN
 77241,morele-pl,ok,199.0 PLN
 77242,morele-pl,ok,89.0 PLN
 77243,morele-pl,ok,96.99 PLN
-77244,morele-pl,ok,92.99 PLN
+77244,morele-pl,ok,99.99 PLN
 77245,morele-pl,ok,92.35 PLN
 77246,morele-pl,ok,92.99 PLN
 77247,morele-pl,ok,299.0 PLN
@@ -2687,21 +2673,22 @@ set_num,shop,status,detail
 77250,morele-pl,ok,94.99 PLN
 77251,morele-pl,ok,92.99 PLN
 77252,morele-pl,ok,187.4 PLN
-77253,morele-pl,ok,94.49 PLN
+77253,morele-pl,ok,95.44 PLN
 77254,morele-pl,ok,117.99 PLN
 77255,morele-pl,ok,99.99 PLN
 77256,morele-pl,ok,75.0 PLN
 77257,morele-pl,ok,89.99 PLN
 77258,morele-pl,ok,86.99 PLN
-77259,morele-pl,ok,79.2 PLN
+77259,morele-pl,ok,89.99 PLN
 77260,morele-pl,ok,94.9 PLN
 77261,morele-pl,ok,92.99 PLN
 77262,morele-pl,ok,118.99 PLN
-77263,morele-pl,ok,92.99 PLN
+77263,morele-pl,ok,92.75 PLN
 77264,morele-pl,ok,166.94 PLN
 77977,morele-pl,ok,87.16 PLN
 77978,morele-pl,ok,102.99 PLN
 77982,morele-pl,ok,215.38 PLN
+77983,morele-pl,ok,404.74 PLN
 77985,morele-pl,ok,487.85 PLN
 80104,morele-pl,ok,562.74 PLN
 80105,morele-pl,ok,826.53 PLN
@@ -2757,7 +2744,7 @@ set_num,shop,status,detail
 10444,neonet-pl,ok,75.9 PLN
 10445,neonet-pl,ok,149.9 PLN
 10446,neonet-pl,ok,267.9 PLN
-10447,neonet-pl,ok,57.0 PLN
+10447,neonet-pl,ok,69.5 PLN
 10448,neonet-pl,ok,118.9 PLN
 10450,neonet-pl,ok,133.9 PLN
 10451,neonet-pl,ok,224.9 PLN
@@ -2842,7 +2829,7 @@ set_num,shop,status,detail
 11384,neonet-pl,ok,459.9 PLN
 11386,neonet-pl,ok,898.9 PLN
 11501,neonet-pl,ok,194.9 PLN
-11502,neonet-pl,ok,171.1 PLN
+11502,neonet-pl,ok,189.0 PLN
 11504,neonet-pl,ok,194.9 PLN
 11505,neonet-pl,ok,244.9 PLN
 11506,neonet-pl,ok,73.9 PLN
@@ -2906,7 +2893,7 @@ set_num,shop,status,detail
 30729,neonet-pl,ok,12.99 PLN
 30730,neonet-pl,ok,12.99 PLN
 31109,neonet-pl,ok,382.0 PLN
-31134,neonet-pl,ok,35.0 PLN
+31134,neonet-pl,ok,35.6 PLN
 31136,neonet-pl,ok,89.9 PLN
 31140,neonet-pl,ok,27.6 PLN
 31141,neonet-pl,ok,572.9 PLN
@@ -2937,7 +2924,7 @@ set_num,shop,status,detail
 31220,neonet-pl,ok,658.9 PLN
 31376,neonet-pl,ok,35.6 PLN
 31377,neonet-pl,ok,30.0 PLN
-31379,neonet-pl,ok,81.5 PLN
+31379,neonet-pl,ok,89.0 PLN
 31380,neonet-pl,ok,54.0 PLN
 31381,neonet-pl,ok,95.5 PLN
 31382,neonet-pl,ok,82.3 PLN
@@ -2947,7 +2934,7 @@ set_num,shop,status,detail
 31386,neonet-pl,ok,202.9 PLN
 31389,neonet-pl,ok,275.9 PLN
 31390,neonet-pl,ok,82.3 PLN
-31391,neonet-pl,ok,97.0 PLN
+31391,neonet-pl,ok,105.9 PLN
 31392,neonet-pl,ok,128.9 PLN
 40460,neonet-pl,ok,58.9 PLN
 40524,neonet-pl,ok,58.9 PLN
@@ -2967,7 +2954,7 @@ set_num,shop,status,detail
 40812,neonet-pl,ok,49.9 PLN
 40813,neonet-pl,ok,99.9 PLN
 40814,neonet-pl,ok,84.99 PLN
-40815,neonet-pl,ok,41.9 PLN
+40815,neonet-pl,ok,40.8 PLN
 40816,neonet-pl,ok,67.0 PLN
 40820,neonet-pl,ok,199.9 PLN
 40822,neonet-pl,ok,54.9 PLN
@@ -3025,7 +3012,7 @@ set_num,shop,status,detail
 42214,neonet-pl,ok,604.9 PLN
 42215,neonet-pl,ok,1309.9 PLN
 42218,neonet-pl,ok,44.99 PLN
-42219,neonet-pl,ok,83.9 PLN
+42219,neonet-pl,ok,95.0 PLN
 42220,neonet-pl,ok,99.0 PLN
 42221,neonet-pl,ok,189.9 PLN
 42223,neonet-pl,ok,243.9 PLN
@@ -3127,7 +3114,7 @@ set_num,shop,status,detail
 43106,neonet-pl,ok,33.9 PLN
 43185,neonet-pl,ok,190.9 PLN
 43198,neonet-pl,ok,47.9 PLN
-43217,neonet-pl,no_price,"price not found (page: 'NEONET - Sklep internetowy z RTV, AGD i elektroniką', 1260993 chars)"
+43217,neonet-pl,ok,199.99 PLN
 43220,neonet-pl,ok,76.9 PLN
 43221,neonet-pl,ok,189.9 PLN
 43224,neonet-pl,ok,329.0 PLN
@@ -3251,7 +3238,7 @@ set_num,shop,status,detail
 60504,neonet-pl,ok,367.9 PLN
 60505,neonet-pl,ok,224.9 PLN
 60506,neonet-pl,ok,217.0 PLN
-60508,neonet-pl,ok,609.3 PLN
+60508,neonet-pl,ok,700.0 PLN
 60511,neonet-pl,ok,274.9 PLN
 71045,neonet-pl,ok,23.9 PLN
 71047,neonet-pl,ok,20.0 PLN
@@ -3396,7 +3383,7 @@ set_num,shop,status,detail
 75440,neonet-pl,ok,213.9 PLN
 75441,neonet-pl,ok,258.9 PLN
 75443,neonet-pl,ok,56.7 PLN
-75444,neonet-pl,ok,132.4 PLN
+75444,neonet-pl,ok,138.0 PLN
 75445,neonet-pl,ok,219.0 PLN
 75446,neonet-pl,ok,399.0 PLN
 75447,neonet-pl,ok,504.9 PLN
@@ -3444,7 +3431,7 @@ set_num,shop,status,detail
 76303,neonet-pl,ok,192.9 PLN
 76304,neonet-pl,ok,344.9 PLN
 76307,neonet-pl,ok,62.9 PLN
-76308,neonet-pl,ok,51.7 PLN
+76308,neonet-pl,ok,52.2 PLN
 76309,neonet-pl,ok,106.9 PLN
 76315,neonet-pl,ok,186.9 PLN
 76316,neonet-pl,ok,204.9 PLN
@@ -3474,7 +3461,7 @@ set_num,shop,status,detail
 76352,neonet-pl,ok,429.9 PLN
 76354,neonet-pl,ok,1177.9 PLN
 76419,neonet-pl,ok,559.9 PLN
-76424,neonet-pl,ok,48.0 PLN
+76424,neonet-pl,ok,50.0 PLN
 76425,neonet-pl,ok,79.9 PLN
 76428,neonet-pl,ok,229.0 PLN
 76433,neonet-pl,ok,234.9 PLN
@@ -3492,7 +3479,7 @@ set_num,shop,status,detail
 76454,neonet-pl,ok,809.9 PLN
 76459,neonet-pl,ok,59.7 PLN
 76460,neonet-pl,ok,50.0 PLN
-76461,neonet-pl,ok,93.0 PLN
+76461,neonet-pl,ok,90.0 PLN
 76462,neonet-pl,ok,158.0 PLN
 76463,neonet-pl,ok,319.9 PLN
 76464,neonet-pl,ok,197.9 PLN
@@ -3566,7 +3553,7 @@ set_num,shop,status,detail
 77254,neonet-pl,ok,94.9 PLN
 77255,neonet-pl,ok,94.9 PLN
 77256,neonet-pl,ok,93.9 PLN
-77257,neonet-pl,ok,89.0 PLN
+77257,neonet-pl,ok,77.1 PLN
 77258,neonet-pl,ok,77.2 PLN
 77259,neonet-pl,ok,98.9 PLN
 77260,neonet-pl,ok,94.9 PLN
@@ -4248,7 +4235,7 @@ set_num,shop,status,detail
 60508,planetaklockow-pl,ok,849.99 PLN
 60510,planetaklockow-pl,ok,104.99 PLN
 60511,planetaklockow-pl,ok,359.99 PLN
-71031,planetaklockow-pl,no_price,"price not found (page: 'Już wiemy jak wyglądają minifigurki z serii LEGO Minifigures 71031 Marvel Studio', 148456 chars)"
+71031,planetaklockow-pl,no_price,"price not found (page: 'Już wiemy jak wyglądają minifigurki z serii LEGO Minifigures 71031 Marvel Studio', 148417 chars)"
 71046,planetaklockow-pl,ok,24.99 PLN
 71051,planetaklockow-pl,ok,15.34 PLN
 71052,planetaklockow-pl,ok,179.99 PLN
@@ -4662,81 +4649,775 @@ set_num,shop,status,detail
 80120,planetaklockow-pl,ok,199.99 PLN
 80121,planetaklockow-pl,ok,459.99 PLN
 88015,planetaklockow-pl,ok,154.99 PLN
+10280,swiatksiazki-pl,ok,203.99 PLN
+10281,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10302,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10311,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10313,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10315,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10327,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10328,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10329,swiatksiazki-pl,ok,189.99 PLN
+10330,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10331,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10342,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10343,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10344,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10347,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10348,swiatksiazki-pl,ok,221.99 PLN
+10349,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10353,swiatksiazki-pl,ok,275.97 PLN
+10358,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10359,swiatksiazki-pl,ok,340.94 PLN
+10363,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10368,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10369,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10374,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10412,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10413,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10414,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10415,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10416,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10421,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10423,swiatksiazki-pl,ok,197.99 PLN
+10425,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10426,swiatksiazki-pl,ok,138.0 PLN
+10427,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10428,swiatksiazki-pl,ok,487.06 PLN
+10441,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10442,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10443,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10444,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10445,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10446,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10447,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10448,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10450,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10451,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10452,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10453,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10454,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10455,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10456,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10458,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10459,swiatksiazki-pl,ok,259.99 PLN
+10460,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10462,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10463,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10464,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10465,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10467,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10468,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10469,swiatksiazki-pl,ok,138.0 PLN
+10470,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10471,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10472,swiatksiazki-pl,ok,170.46 PLN
+10473,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10474,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10475,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10476,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10477,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10478,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10479,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10480,swiatksiazki-pl,ok,276.0 PLN
+10788,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10913,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10914,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+10954,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11023,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11024,swiatksiazki-pl,ok,57.0 PLN
+11025,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11026,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11036,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11039,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11040,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11041,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11045,swiatksiazki-pl,ok,170.45 PLN
+11198,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11200,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11201,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11202,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11203,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11205,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11206,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11207,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11209,swiatksiazki-pl,ok,69.58 PLN
+11211,swiatksiazki-pl,ok,170.47 PLN
+11212,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11215,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11216,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11217,swiatksiazki-pl,ok,243.53 PLN
+11221,swiatksiazki-pl,ok,89.1 PLN
+11372,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11373,swiatksiazki-pl,ok,259.75 PLN
+11375,swiatksiazki-pl,ok,308.46 PLN
+11376,swiatksiazki-pl,ok,454.56 PLN
+11379,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11380,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11381,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11382,swiatksiazki-pl,ok,454.56 PLN
+11383,swiatksiazki-pl,ok,381.52 PLN
+11384,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11386,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11501,swiatksiazki-pl,ok,202.92 PLN
+11502,swiatksiazki-pl,ok,202.92 PLN
+11504,swiatksiazki-pl,ok,202.92 PLN
+11505,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11506,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11507,swiatksiazki-pl,ok,154.22 PLN
+11508,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+11509,swiatksiazki-pl,ok,106.08 PLN
+11510,swiatksiazki-pl,ok,170.45 PLN
+11511,swiatksiazki-pl,ok,138.0 PLN
+11514,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21058,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21060,swiatksiazki-pl,ok,675.3 PLN
+21063,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21064,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21066,swiatksiazki-pl,ok,487.07 PLN
+21067,swiatksiazki-pl,ok,1094.74 PLN
+21256,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21266,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21267,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21268,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21269,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21270,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21272,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21273,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21274,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21275,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21276,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21277,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21278,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21279,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21345,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21357,swiatksiazki-pl,ok,243.51 PLN
+21362,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21366,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21367,swiatksiazki-pl,ok,560.07 PLN
+21368,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21370,swiatksiazki-pl,ok,454.56 PLN
+21372,swiatksiazki-pl,ok,422.09 PLN
+21582,swiatksiazki-pl,ok,106.07 PLN
+21583,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21584,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21585,swiatksiazki-pl,ok,72.61 PLN
+21586,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21587,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21588,swiatksiazki-pl,ok,154.22 PLN
+21589,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21590,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21592,swiatksiazki-pl,ok,89.1 PLN
+21593,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+21594,swiatksiazki-pl,ok,154.22 PLN
+21595,swiatksiazki-pl,ok,202.93 PLN
+21596,swiatksiazki-pl,ok,308.48 PLN
+21597,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30635,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30659,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30660,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30665,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30672,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30675,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30677,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30687,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30688,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30691,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30692,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30693,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30694,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30696,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30697,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30699,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30700,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30701,swiatksiazki-pl,ok,15.2 PLN
+30706,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30707,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30712,swiatksiazki-pl,ok,15.2 PLN
+30713,swiatksiazki-pl,ok,15.5 PLN
+30714,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30715,swiatksiazki-pl,ok,17.7 PLN
+30717,swiatksiazki-pl,ok,15.2 PLN
+30718,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30719,swiatksiazki-pl,ok,15.2 PLN
+30720,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30721,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30722,swiatksiazki-pl,ok,15.2 PLN
+30723,swiatksiazki-pl,ok,15.2 PLN
+30724,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30725,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30726,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30727,swiatksiazki-pl,ok,15.5 PLN
+30728,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30729,swiatksiazki-pl,ok,15.5 PLN
+30730,swiatksiazki-pl,ok,15.5 PLN
+30731,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30732,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30733,swiatksiazki-pl,ok,15.5 PLN
+30734,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30735,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+30736,swiatksiazki-pl,ok,15.2 PLN
+31134,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31136,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31140,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31145,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31146,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31147,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31148,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31149,swiatksiazki-pl,ok,143.9 PLN
+31150,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31152,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31159,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31161,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31162,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31163,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31165,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31166,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31167,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31169,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31170,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31173,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31174,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31208,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31212,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31214,swiatksiazki-pl,ok,275.97 PLN
+31215,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31217,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31218,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31220,swiatksiazki-pl,ok,706.24 PLN
+31376,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31377,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31379,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31380,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31381,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31382,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31383,swiatksiazki-pl,ok,106.08 PLN
+31384,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31385,swiatksiazki-pl,ok,170.45 PLN
+31386,swiatksiazki-pl,ok,223.23 PLN
+31387,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31389,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+31390,swiatksiazki-pl,ok,106.08 PLN
+31391,swiatksiazki-pl,ok,106.08 PLN
+31392,swiatksiazki-pl,ok,138.0 PLN
+40460,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+40524,swiatksiazki-pl,ok,54.9 PLN
+40640,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+40647,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+40709,swiatksiazki-pl,ok,54.2 PLN
+40721,swiatksiazki-pl,ok,54.99 PLN
+40725,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+40743,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+40744,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+40747,swiatksiazki-pl,ok,57.99 PLN
+40806,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+40807,swiatksiazki-pl,ok,72.61 PLN
+40808,swiatksiazki-pl,ok,54.4 PLN
+40812,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+40813,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+40814,swiatksiazki-pl,ok,106.08 PLN
+40815,swiatksiazki-pl,ok,54.9 PLN
+40816,swiatksiazki-pl,ok,84.1 PLN
+40822,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+40824,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+41717,swiatksiazki-pl,ok,202.99 PLN
+41723,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42130,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42151,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42154,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42158,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42159,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42160,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42161,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42164,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42167,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42170,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42171,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42172,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42173,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42176,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42179,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42197,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42198,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42199,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42200,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42201,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42202,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42203,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42204,swiatksiazki-pl,ok,202.94 PLN
+42205,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42206,swiatksiazki-pl,ok,811.75 PLN
+42208,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42209,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42210,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42211,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42212,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42213,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42214,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42215,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42218,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42219,swiatksiazki-pl,ok,106.08 PLN
+42220,swiatksiazki-pl,ok,106.08 PLN
+42221,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42222,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42223,swiatksiazki-pl,ok,259.77 PLN
+42224,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42225,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42226,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42227,swiatksiazki-pl,ok,223.22 PLN
+42228,swiatksiazki-pl,ok,811.71 PLN
+42229,swiatksiazki-pl,ok,223.24 PLN
+42231,swiatksiazki-pl,ok,527.65 PLN
+42232,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42233,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42234,swiatksiazki-pl,ok,223.22 PLN
+42235,swiatksiazki-pl,ok,223.22 PLN
+42236,swiatksiazki-pl,ok,308.48 PLN
+42238,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42239,swiatksiazki-pl,ok,665.61 PLN
+42240,swiatksiazki-pl,ok,811.71 PLN
+42614,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42642,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42644,swiatksiazki-pl,ok,75.4 PLN
+42648,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42649,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42650,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42652,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42653,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42659,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42661,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42663,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42664,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42665,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42666,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42669,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42671,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42673,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42675,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42676,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42677,swiatksiazki-pl,ok,106.07 PLN
+42678,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42679,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42680,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42681,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42682,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42684,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42685,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42686,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42687,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42688,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42689,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42690,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42692,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42693,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42694,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42695,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42696,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42697,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42699,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42700,swiatksiazki-pl,ok,202.93 PLN
+42702,swiatksiazki-pl,ok,138.0 PLN
+42703,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42704,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+42705,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43011,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43012,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43013,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43014,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43015,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43016,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43017,swiatksiazki-pl,ok,308.47 PLN
+43018,swiatksiazki-pl,ok,633.13 PLN
+43019,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43020,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43022,swiatksiazki-pl,ok,308.48 PLN
+43023,swiatksiazki-pl,ok,308.47 PLN
+43024,swiatksiazki-pl,ok,308.48 PLN
+43027,swiatksiazki-pl,ok,106.07 PLN
+43028,swiatksiazki-pl,ok,106.07 PLN
+43029,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43030,swiatksiazki-pl,ok,275.97 PLN
+43031,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43102,swiatksiazki-pl,ok,95.0 PLN
+43217,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43247,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43248,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43249,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43257,swiatksiazki-pl,ok,223.24 PLN
+43258,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43264,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43265,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43266,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43267,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43268,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43269,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43270,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43271,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43272,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43273,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43279,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43280,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43281,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43282,swiatksiazki-pl,ok,72.61 PLN
+43283,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43284,swiatksiazki-pl,ok,37.19 PLN
+43286,swiatksiazki-pl,ok,137.99 PLN
+43287,swiatksiazki-pl,ok,170.47 PLN
+43288,swiatksiazki-pl,ok,170.47 PLN
+43289,swiatksiazki-pl,ok,138.0 PLN
+43290,swiatksiazki-pl,ok,202.94 PLN
+43291,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43292,swiatksiazki-pl,ok,243.53 PLN
+43293,swiatksiazki-pl,ok,138.0 PLN
+43294,swiatksiazki-pl,ok,72.61 PLN
+43295,swiatksiazki-pl,ok,170.47 PLN
+43296,swiatksiazki-pl,ok,243.53 PLN
+43297,swiatksiazki-pl,ok,340.93 PLN
+43299,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+43300,swiatksiazki-pl,ok,527.65 PLN
+43301,swiatksiazki-pl,ok,527.62 PLN
+43304,swiatksiazki-pl,ok,170.47 PLN
+60304,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60312,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60316,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60337,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60339,swiatksiazki-pl,ok,748.5 PLN
+60361,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60367,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60373,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60400,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60402,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60404,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60407,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60411,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60414,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60415,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60419,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60423,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60430,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60442,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60443,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60445,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60447,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60451,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60454,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60455,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60456,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60458,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60459,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60462,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60463,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60464,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60465,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60466,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60469,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60470,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60471,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60478,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60479,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60480,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60481,swiatksiazki-pl,ok,37.19 PLN
+60482,swiatksiazki-pl,ok,37.19 PLN
+60483,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60484,swiatksiazki-pl,ok,37.19 PLN
+60485,swiatksiazki-pl,ok,37.19 PLN
+60486,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60487,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60488,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60489,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60490,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60491,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60492,swiatksiazki-pl,ok,106.08 PLN
+60493,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60494,swiatksiazki-pl,ok,422.11 PLN
+60496,swiatksiazki-pl,ok,170.46 PLN
+60497,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60498,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60499,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60500,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60502,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60503,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60504,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60505,swiatksiazki-pl,ok,243.5 PLN
+60506,swiatksiazki-pl,ok,243.5 PLN
+60508,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+60511,swiatksiazki-pl,ok,308.46 PLN
+71050,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71052,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71426,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71441,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71491,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71492,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71495,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71499,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71512,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71514,swiatksiazki-pl,ok,340.95 PLN
+71780,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71808,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71826,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71827,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71828,swiatksiazki-pl,ok,91.99 PLN
+71829,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71830,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71831,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71832,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71834,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71836,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71838,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71839,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71843,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71846,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71847,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71849,swiatksiazki-pl,ok,37.19 PLN
+71850,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71851,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71853,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71854,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71856,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71857,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71858,swiatksiazki-pl,ok,340.95 PLN
+71859,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71860,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71862,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71863,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71864,swiatksiazki-pl,ok,106.08 PLN
+71866,swiatksiazki-pl,ok,137.99 PLN
+71867,swiatksiazki-pl,ok,276.0 PLN
+71868,swiatksiazki-pl,ok,308.46 PLN
+71869,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+71870,swiatksiazki-pl,ok,487.05 PLN
+71871,swiatksiazki-pl,ok,308.46 PLN
+71872,swiatksiazki-pl,ok,706.21 PLN
+72031,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+72034,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+72037,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+72038,swiatksiazki-pl,ok,170.47 PLN
+72039,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+72043,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+72046,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+72050,swiatksiazki-pl,ok,604.99 PLN
+72051,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+72150,swiatksiazki-pl,ok,243.52 PLN
+72151,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+72152,swiatksiazki-pl,ok,706.21 PLN
+72154,swiatksiazki-pl,ok,919.99 PLN
+72160,swiatksiazki-pl,ok,340.93 PLN
+72168,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+72423,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+72537,swiatksiazki-pl,ok,243.52 PLN
+75328,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75333,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75345,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75349,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75372,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75375,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75379,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75388,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75389,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75391,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75399,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75400,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75402,swiatksiazki-pl,ok,243.51 PLN
+75403,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75405,swiatksiazki-pl,ok,243.51 PLN
+75407,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75408,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75410,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75411,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75412,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75414,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75416,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75431,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75432,swiatksiazki-pl,ok,249.99 PLN
+75433,swiatksiazki-pl,ok,306.3 PLN
+75434,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75435,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75436,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75437,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75438,swiatksiazki-pl,ok,137.99 PLN
+75439,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75440,swiatksiazki-pl,ok,223.22 PLN
+75441,swiatksiazki-pl,ok,275.98 PLN
+75443,swiatksiazki-pl,ok,72.61 PLN
+75444,swiatksiazki-pl,ok,154.22 PLN
+75445,swiatksiazki-pl,ok,259.77 PLN
+75446,swiatksiazki-pl,ok,454.57 PLN
+75447,swiatksiazki-pl,ok,527.65 PLN
+75448,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75449,swiatksiazki-pl,ok,66.56 PLN
+75451,swiatksiazki-pl,ok,173.99 PLN
+75452,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75453,swiatksiazki-pl,ok,706.18 PLN
+75454,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75455,swiatksiazki-pl,ok,592.55 PLN
+75573,swiatksiazki-pl,ok,510.4 PLN
+75636,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75639,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75641,swiatksiazki-pl,ok,106.07 PLN
+75642,swiatksiazki-pl,ok,202.93 PLN
+75643,swiatksiazki-pl,ok,243.52 PLN
+75644,swiatksiazki-pl,ok,275.98 PLN
+75645,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75646,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+75684,swiatksiazki-pl,ok,340.94 PLN
+76213,swiatksiazki-pl,ok,163.3 PLN
+76263,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76284,swiatksiazki-pl,ok,184.6 PLN
+76303,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76304,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76307,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76308,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76309,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76312,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76316,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76319,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76320,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76322,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76324,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76325,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76326,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76327,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76330,swiatksiazki-pl,ok,278.99 PLN
+76332,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76334,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76335,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76336,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76337,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76339,swiatksiazki-pl,ok,243.52 PLN
+76341,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76344,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76345,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76346,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76347,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76348,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76349,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76350,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76352,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76354,swiatksiazki-pl,ok,1239.99 PLN
+76419,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76424,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76425,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76429,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76442,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76444,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76445,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76446,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76449,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76450,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76452,swiatksiazki-pl,ok,340.94 PLN
+76454,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76459,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76460,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76461,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76462,swiatksiazki-pl,ok,170.47 PLN
+76463,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76464,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76467,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76469,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76470,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76471,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76473,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76474,swiatksiazki-pl,ok,340.93 PLN
+76475,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76784,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76785,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76787,swiatksiazki-pl,ok,149.99 PLN
+76788,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76917,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76924,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76934,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76935,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76967,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76969,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76972,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+76976,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77001,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77002,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77006,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77037,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77051,swiatksiazki-pl,ok,144.99 PLN
+77052,swiatksiazki-pl,ok,313.99 PLN
+77054,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77055,swiatksiazki-pl,ok,137.99 PLN
+77056,swiatksiazki-pl,ok,275.97 PLN
+77057,swiatksiazki-pl,ok,308.46 PLN
+77058,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77059,swiatksiazki-pl,ok,202.93 PLN
+77071,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77073,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77075,swiatksiazki-pl,ok,89.2 PLN
+77076,swiatksiazki-pl,ok,202.94 PLN
+77077,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77078,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77079,swiatksiazki-pl,ok,54.89 PLN
+77080,swiatksiazki-pl,ok,138.0 PLN
+77081,swiatksiazki-pl,ok,340.93 PLN
+77082,swiatksiazki-pl,ok,706.24 PLN
+77117,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77118,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77119,swiatksiazki-pl,ok,106.07 PLN
+77237,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77238,swiatksiazki-pl,ok,170.47 PLN
+77239,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77240,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77242,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77243,swiatksiazki-pl,ok,107.7 PLN
+77244,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77245,swiatksiazki-pl,ok,99.99 PLN
+77246,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77248,swiatksiazki-pl,ok,99.99 PLN
+77249,swiatksiazki-pl,ok,97.58 PLN
+77250,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77251,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77253,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77254,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77255,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77256,swiatksiazki-pl,ok,97.58 PLN
+77257,swiatksiazki-pl,ok,107.7 PLN
+77258,swiatksiazki-pl,ok,97.58 PLN
+77259,swiatksiazki-pl,ok,97.58 PLN
+77260,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77261,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77262,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77263,swiatksiazki-pl,ok,97.58 PLN
+77264,swiatksiazki-pl,ok,190.76 PLN
+77977,swiatksiazki-pl,ok,89.1 PLN
+77978,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77982,swiatksiazki-pl,ok,243.52 PLN
+77983,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+77985,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
+80120,swiatksiazki-pl,no_price,price not found (product not listed in the shop's API)
 10280,taniaksiazka-pl,ok,212.49 PLN
 10281,taniaksiazka-pl,ok,193.56 PLN
-10311,taniaksiazka-pl,ok,200.55 PLN
 10313,taniaksiazka-pl,ok,228.11 PLN
-10315,taniaksiazka-pl,ok,373.93 PLN
 10328,taniaksiazka-pl,ok,224.99 PLN
 10329,taniaksiazka-pl,ok,182.59 PLN
-10330,taniaksiazka-pl,ok,295.58 PLN
-10347,taniaksiazka-pl,ok,116.2 PLN
 10348,taniaksiazka-pl,ok,213.42 PLN
-10349,taniaksiazka-pl,ok,71.51 PLN
+10349,taniaksiazka-pl,ok,71.48 PLN
 10353,taniaksiazka-pl,ok,295.58 PLN
-10358,taniaksiazka-pl,ok,695.07 PLN
 10359,taniaksiazka-pl,ok,365.14 PLN
-10362,taniaksiazka-pl,ok,259.52 PLN
-10367,taniaksiazka-pl,ok,410.96 PLN
 10368,taniaksiazka-pl,ok,111.06 PLN
-10369,taniaksiazka-pl,ok,111.06 PLN
 10374,taniaksiazka-pl,ok,226.26 PLN
 10412,taniaksiazka-pl,ok,71.08 PLN
 10421,taniaksiazka-pl,ok,153.87 PLN
 10423,taniaksiazka-pl,ok,278.92 PLN
-10440,taniaksiazka-pl,ok,66.47 PLN
-10441,taniaksiazka-pl,ok,110.62 PLN
 10442,taniaksiazka-pl,ok,36.91 PLN
-10443,taniaksiazka-pl,ok,104.85 PLN
-10444,taniaksiazka-pl,ok,73.49 PLN
-10445,taniaksiazka-pl,ok,175.64 PLN
-10447,taniaksiazka-pl,ok,71.51 PLN
 10448,taniaksiazka-pl,ok,117.29 PLN
 10450,taniaksiazka-pl,ok,160.05 PLN
-10451,taniaksiazka-pl,ok,331.42 PLN
-10455,taniaksiazka-pl,ok,215.83 PLN
-10456,taniaksiazka-pl,ok,104.74 PLN
-10458,taniaksiazka-pl,ok,111.86 PLN
 10459,taniaksiazka-pl,ok,273.98 PLN
-10460,taniaksiazka-pl,ok,48.76 PLN
 10462,taniaksiazka-pl,ok,72.13 PLN
 10463,taniaksiazka-pl,ok,74.06 PLN
-10464,taniaksiazka-pl,ok,181.3 PLN
-10465,taniaksiazka-pl,ok,254.93 PLN
-10468,taniaksiazka-pl,ok,72.13 PLN
 10469,taniaksiazka-pl,ok,147.79 PLN
-10470,taniaksiazka-pl,ok,297.64 PLN
-10471,taniaksiazka-pl,ok,37.41 PLN
 10472,taniaksiazka-pl,ok,179.26 PLN
 10473,taniaksiazka-pl,ok,107.88 PLN
-10474,taniaksiazka-pl,ok,70.78 PLN
 10475,taniaksiazka-pl,ok,91.56 PLN
-10476,taniaksiazka-pl,ok,322.12 PLN
 10477,taniaksiazka-pl,ok,35.57 PLN
-10478,taniaksiazka-pl,ok,238.14 PLN
 10479,taniaksiazka-pl,ok,71.51 PLN
 10480,taniaksiazka-pl,ok,290.25 PLN
-10788,taniaksiazka-pl,ok,293.54 PLN
 10913,taniaksiazka-pl,ok,106.24 PLN
-10914,taniaksiazka-pl,ok,178.02 PLN
 10941,taniaksiazka-pl,ok,136.6 PLN
-10954,taniaksiazka-pl,ok,71.08 PLN
-11023,taniaksiazka-pl,ok,32.66 PLN
 11024,taniaksiazka-pl,ok,50.98 PLN
-11026,taniaksiazka-pl,ok,32.49 PLN
-11036,taniaksiazka-pl,ok,199.21 PLN
-11039,taniaksiazka-pl,ok,37.84 PLN
-11041,taniaksiazka-pl,ok,126.42 PLN
 11045,taniaksiazka-pl,ok,179.26 PLN
-11198,taniaksiazka-pl,ok,68.8 PLN
-11200,taniaksiazka-pl,ok,204.3 PLN
-11201,taniaksiazka-pl,ok,70.9 PLN
-11202,taniaksiazka-pl,ok,124.64 PLN
-11203,taniaksiazka-pl,ok,260.81 PLN
-11205,taniaksiazka-pl,ok,193.56 PLN
-11206,taniaksiazka-pl,ok,36.6 PLN
-11207,taniaksiazka-pl,ok,125.03 PLN
-11208,taniaksiazka-pl,ok,196.55 PLN
 11209,taniaksiazka-pl,ok,68.71 PLN
 11211,taniaksiazka-pl,ok,182.56 PLN
 11212,taniaksiazka-pl,ok,54.99 PLN
@@ -4744,84 +5425,49 @@ set_num,shop,status,detail
 11216,taniaksiazka-pl,ok,54.05 PLN
 11217,taniaksiazka-pl,ok,260.81 PLN
 11221,taniaksiazka-pl,ok,92.37 PLN
-11372,taniaksiazka-pl,ok,418.82 PLN
 11373,taniaksiazka-pl,ok,278.22 PLN
 11375,taniaksiazka-pl,ok,330.36 PLN
 11376,taniaksiazka-pl,ok,499.02 PLN
-11379,taniaksiazka-pl,ok,560.0 PLN
-11380,taniaksiazka-pl,ok,519.99 PLN
-11381,taniaksiazka-pl,ok,534.67 PLN
 11382,taniaksiazka-pl,ok,499.02 PLN
 11383,taniaksiazka-pl,ok,418.82 PLN
-11384,taniaksiazka-pl,ok,520.48 PLN
-11386,taniaksiazka-pl,ok,900.0 PLN
 11501,taniaksiazka-pl,ok,213.42 PLN
 11502,taniaksiazka-pl,ok,224.02 PLN
 11504,taniaksiazka-pl,ok,224.0 PLN
 11505,taniaksiazka-pl,ok,304.65 PLN
-11506,taniaksiazka-pl,ok,74.99 PLN
 11507,taniaksiazka-pl,ok,162.2 PLN
 11508,taniaksiazka-pl,ok,50.99 PLN
 11509,taniaksiazka-pl,ok,102.79 PLN
 11510,taniaksiazka-pl,ok,179.26 PLN
 11511,taniaksiazka-pl,ok,145.12 PLN
 11514,taniaksiazka-pl,ok,54.06 PLN
-21060,taniaksiazka-pl,ok,593.2 PLN
 21061,taniaksiazka-pl,ok,943.92 PLN
-21063,taniaksiazka-pl,ok,1024.79 PLN
-21064,taniaksiazka-pl,ok,332.28 PLN
 21066,taniaksiazka-pl,ok,599.99 PLN
-21067,taniaksiazka-pl,ok,1158.46 PLN
-21266,taniaksiazka-pl,ok,38.1 PLN
-21267,taniaksiazka-pl,ok,55.08 PLN
-21268,taniaksiazka-pl,ok,77.07 PLN
-21269,taniaksiazka-pl,ok,104.89 PLN
-21270,taniaksiazka-pl,ok,205.47 PLN
-21274,taniaksiazka-pl,ok,65.54 PLN
-21275,taniaksiazka-pl,ok,105.21 PLN
-21276,taniaksiazka-pl,ok,163.43 PLN
-21277,taniaksiazka-pl,ok,224.15 PLN
+21067,taniaksiazka-pl,ok,1248.47 PLN
 21278,taniaksiazka-pl,ok,326.89 PLN
-21279,taniaksiazka-pl,ok,365.64 PLN
-21345,taniaksiazka-pl,ok,303.38 PLN
-21362,taniaksiazka-pl,ok,217.34 PLN
-21366,taniaksiazka-pl,ok,418.82 PLN
 21367,taniaksiazka-pl,ok,689.99 PLN
-21368,taniaksiazka-pl,ok,294.35 PLN
 21370,taniaksiazka-pl,ok,499.02 PLN
 21372,taniaksiazka-pl,ok,463.38 PLN
 21582,taniaksiazka-pl,ok,104.74 PLN
 21583,taniaksiazka-pl,ok,38.42 PLN
-21584,taniaksiazka-pl,ok,54.51 PLN
 21585,taniaksiazka-pl,ok,72.14 PLN
 21586,taniaksiazka-pl,ok,72.13 PLN
 21587,taniaksiazka-pl,ok,111.03 PLN
 21588,taniaksiazka-pl,ok,165.17 PLN
 21589,taniaksiazka-pl,ok,234.32 PLN
-21590,taniaksiazka-pl,ok,251.15 PLN
 21592,taniaksiazka-pl,ok,87.98 PLN
 21593,taniaksiazka-pl,ok,108.89 PLN
 21594,taniaksiazka-pl,ok,165.17 PLN
 21595,taniaksiazka-pl,ok,217.34 PLN
 21596,taniaksiazka-pl,ok,330.36 PLN
-21597,taniaksiazka-pl,ok,418.4 PLN
-30503,taniaksiazka-pl,ok,10.95 PLN
-30592,taniaksiazka-pl,ok,16.99 PLN
 30635,taniaksiazka-pl,ok,11.99 PLN
 30660,taniaksiazka-pl,ok,11.99 PLN
-30665,taniaksiazka-pl,ok,13.99 PLN
-30675,taniaksiazka-pl,ok,17.52 PLN
 30687,taniaksiazka-pl,ok,19.89 PLN
 30692,taniaksiazka-pl,ok,16.99 PLN
-30696,taniaksiazka-pl,ok,14.99 PLN
-30697,taniaksiazka-pl,ok,13.99 PLN
 30700,taniaksiazka-pl,ok,17.78 PLN
 30701,taniaksiazka-pl,ok,14.99 PLN
 30703,taniaksiazka-pl,ok,12.65 PLN
 30712,taniaksiazka-pl,ok,17.77 PLN
-30714,taniaksiazka-pl,ok,14.99 PLN
 30715,taniaksiazka-pl,ok,17.78 PLN
-30716,taniaksiazka-pl,ok,16.99 PLN
 30717,taniaksiazka-pl,ok,16.49 PLN
 30718,taniaksiazka-pl,ok,16.51 PLN
 30719,taniaksiazka-pl,ok,16.99 PLN
@@ -4830,45 +5476,27 @@ set_num,shop,status,detail
 30722,taniaksiazka-pl,ok,17.78 PLN
 30723,taniaksiazka-pl,ok,16.99 PLN
 30724,taniaksiazka-pl,ok,17.99 PLN
-30725,taniaksiazka-pl,ok,14.99 PLN
-30726,taniaksiazka-pl,ok,14.99 PLN
 30727,taniaksiazka-pl,ok,16.99 PLN
 30728,taniaksiazka-pl,ok,16.51 PLN
 30729,taniaksiazka-pl,ok,16.94 PLN
 30730,taniaksiazka-pl,ok,14.99 PLN
-30731,taniaksiazka-pl,ok,14.99 PLN
 30732,taniaksiazka-pl,ok,15.99 PLN
 30733,taniaksiazka-pl,ok,14.99 PLN
 30734,taniaksiazka-pl,ok,15.99 PLN
-30735,taniaksiazka-pl,ok,14.99 PLN
 30736,taniaksiazka-pl,ok,16.99 PLN
-31134,taniaksiazka-pl,ok,35.19 PLN
-31136,taniaksiazka-pl,ok,91.56 PLN
-31140,taniaksiazka-pl,ok,37.23 PLN
 31146,taniaksiazka-pl,ok,71.51 PLN
 31147,taniaksiazka-pl,ok,71.48 PLN
-31148,taniaksiazka-pl,ok,102.93 PLN
 31149,taniaksiazka-pl,ok,128.69 PLN
-31150,taniaksiazka-pl,ok,231.51 PLN
 31159,taniaksiazka-pl,ok,47.97 PLN
-31161,taniaksiazka-pl,ok,249.03 PLN
 31163,taniaksiazka-pl,ok,90.69 PLN
 31165,taniaksiazka-pl,ok,153.87 PLN
 31166,taniaksiazka-pl,ok,198.77 PLN
-31167,taniaksiazka-pl,ok,326.59 PLN
-31168,taniaksiazka-pl,ok,438.84 PLN
 31169,taniaksiazka-pl,ok,108.96 PLN
 31170,taniaksiazka-pl,ok,91.55 PLN
 31173,taniaksiazka-pl,ok,53.56 PLN
 31174,taniaksiazka-pl,ok,113.63 PLN
-31212,taniaksiazka-pl,ok,755.37 PLN
-31215,taniaksiazka-pl,ok,739.36 PLN
-31216,taniaksiazka-pl,ok,461.5 PLN
-31217,taniaksiazka-pl,ok,230.85 PLN
-31218,taniaksiazka-pl,ok,451.48 PLN
 31220,taniaksiazka-pl,ok,775.27 PLN
 31376,taniaksiazka-pl,ok,37.86 PLN
-31377,taniaksiazka-pl,ok,36.04 PLN
 31379,taniaksiazka-pl,ok,93.78 PLN
 31380,taniaksiazka-pl,ok,70.77 PLN
 31381,taniaksiazka-pl,ok,125.15 PLN
@@ -4877,134 +5505,57 @@ set_num,shop,status,detail
 31384,taniaksiazka-pl,ok,107.21 PLN
 31385,taniaksiazka-pl,ok,177.1 PLN
 31386,taniaksiazka-pl,ok,234.76 PLN
-31387,taniaksiazka-pl,ok,356.03 PLN
-31389,taniaksiazka-pl,ok,324.4 PLN
 31390,taniaksiazka-pl,ok,107.88 PLN
 31391,taniaksiazka-pl,ok,102.79 PLN
 31392,taniaksiazka-pl,ok,145.12 PLN
 40460,taniaksiazka-pl,ok,50.98 PLN
-40499,taniaksiazka-pl,ok,148.72 PLN
 40524,taniaksiazka-pl,ok,50.98 PLN
-40573,taniaksiazka-pl,ok,201.84 PLN
-40638,taniaksiazka-pl,ok,48.63 PLN
-40640,taniaksiazka-pl,ok,58.11 PLN
 40647,taniaksiazka-pl,ok,54.05 PLN
 40709,taniaksiazka-pl,ok,48.52 PLN
 40721,taniaksiazka-pl,ok,56.75 PLN
 40725,taniaksiazka-pl,ok,54.05 PLN
 40743,taniaksiazka-pl,ok,153.87 PLN
-40746,taniaksiazka-pl,ok,70.86 PLN
 40747,taniaksiazka-pl,ok,59.2 PLN
-40806,taniaksiazka-pl,ok,217.34 PLN
 40807,taniaksiazka-pl,ok,81.99 PLN
 40808,taniaksiazka-pl,ok,48.7 PLN
-40809,taniaksiazka-pl,ok,152.34 PLN
 40811,taniaksiazka-pl,ok,50.98 PLN
-40812,taniaksiazka-pl,ok,47.84 PLN
-40813,taniaksiazka-pl,ok,115.13 PLN
 40814,taniaksiazka-pl,ok,124.99 PLN
 40815,taniaksiazka-pl,ok,61.99 PLN
 40816,taniaksiazka-pl,ok,75.26 PLN
-40820,taniaksiazka-pl,ok,213.42 PLN
 40822,taniaksiazka-pl,ok,53.51 PLN
 40824,taniaksiazka-pl,ok,132.83 PLN
 40825,taniaksiazka-pl,ok,145.12 PLN
 40871,taniaksiazka-pl,ok,81.99 PLN
 41717,taniaksiazka-pl,ok,213.58 PLN
-42154,taniaksiazka-pl,ok,564.36 PLN
-42170,taniaksiazka-pl,ok,286.97 PLN
-42171,taniaksiazka-pl,ok,1050.5 PLN
-42172,taniaksiazka-pl,ok,1723.59 PLN
-42173,taniaksiazka-pl,ok,189.93 PLN
-42175,taniaksiazka-pl,ok,730.73 PLN
-42176,taniaksiazka-pl,ok,629.74 PLN
-42179,taniaksiazka-pl,ok,296.17 PLN
-42197,taniaksiazka-pl,ok,37.17 PLN
-42198,taniaksiazka-pl,ok,97.05 PLN
-42199,taniaksiazka-pl,ok,102.24 PLN
-42200,taniaksiazka-pl,ok,95.83 PLN
-42201,taniaksiazka-pl,ok,146.76 PLN
-42202,taniaksiazka-pl,ok,776.33 PLN
-42206,taniaksiazka-pl,ok,759.91 PLN
 42208,taniaksiazka-pl,ok,247.28 PLN
-42209,taniaksiazka-pl,ok,365.64 PLN
 42210,taniaksiazka-pl,ok,530.33 PLN
-42211,taniaksiazka-pl,ok,365.64 PLN
-42212,taniaksiazka-pl,ok,215.85 PLN
-42213,taniaksiazka-pl,ok,215.85 PLN
-42214,taniaksiazka-pl,ok,689.44 PLN
-42215,taniaksiazka-pl,ok,1514.92 PLN
-42218,taniaksiazka-pl,ok,38.44 PLN
-42219,taniaksiazka-pl,ok,97.44 PLN
 42220,taniaksiazka-pl,ok,104.74 PLN
-42221,taniaksiazka-pl,ok,220.95 PLN
 42222,taniaksiazka-pl,ok,227.96 PLN
-42223,taniaksiazka-pl,ok,278.2 PLN
-42224,taniaksiazka-pl,ok,534.67 PLN
-42225,taniaksiazka-pl,ok,38.44 PLN
+42223,taniaksiazka-pl,ok,278.22 PLN
 42226,taniaksiazka-pl,ok,239.1 PLN
 42227,taniaksiazka-pl,ok,239.07 PLN
 42228,taniaksiazka-pl,ok,891.12 PLN
 42229,taniaksiazka-pl,ok,275.0 PLN
 42231,taniaksiazka-pl,ok,649.99 PLN
-42232,taniaksiazka-pl,ok,1767.0 PLN
 42233,taniaksiazka-pl,ok,18.99 PLN
 42234,taniaksiazka-pl,ok,239.07 PLN
 42235,taniaksiazka-pl,ok,239.07 PLN
 42236,taniaksiazka-pl,ok,330.36 PLN
-42238,taniaksiazka-pl,ok,191.62 PLN
 42239,taniaksiazka-pl,ok,730.72 PLN
-42240,taniaksiazka-pl,ok,891.12 PLN
-42622,taniaksiazka-pl,ok,43.0 PLN
-42626,taniaksiazka-pl,ok,250.45 PLN
 42644,taniaksiazka-pl,ok,67.45 PLN
-42648,taniaksiazka-pl,ok,115.1 PLN
 42649,taniaksiazka-pl,ok,108.96 PLN
-42650,taniaksiazka-pl,ok,144.11 PLN
-42652,taniaksiazka-pl,ok,254.3 PLN
-42653,taniaksiazka-pl,ok,199.36 PLN
-42658,taniaksiazka-pl,ok,36.1 PLN
-42659,taniaksiazka-pl,ok,74.51 PLN
-42661,taniaksiazka-pl,ok,141.71 PLN
-42663,taniaksiazka-pl,ok,212.81 PLN
 42664,taniaksiazka-pl,ok,302.05 PLN
 42665,taniaksiazka-pl,ok,37.86 PLN
-42666,taniaksiazka-pl,ok,99.51 PLN
-42668,taniaksiazka-pl,ok,106.28 PLN
-42669,taniaksiazka-pl,ok,373.31 PLN
-42671,taniaksiazka-pl,ok,324.85 PLN
-42673,taniaksiazka-pl,ok,490.91 PLN
-42675,taniaksiazka-pl,ok,37.54 PLN
-42676,taniaksiazka-pl,ok,112.99 PLN
 42677,taniaksiazka-pl,ok,102.79 PLN
 42678,taniaksiazka-pl,ok,71.51 PLN
 42679,taniaksiazka-pl,ok,90.64 PLN
-42680,taniaksiazka-pl,ok,73.11 PLN
-42681,taniaksiazka-pl,ok,37.84 PLN
-42682,taniaksiazka-pl,ok,95.99 PLN
-42684,taniaksiazka-pl,ok,155.18 PLN
-42685,taniaksiazka-pl,ok,177.1 PLN
 42686,taniaksiazka-pl,ok,230.1 PLN
-42687,taniaksiazka-pl,ok,255.37 PLN
-42688,taniaksiazka-pl,ok,297.64 PLN
-42689,taniaksiazka-pl,ok,324.85 PLN
 42690,taniaksiazka-pl,ok,60.99 PLN
-42692,taniaksiazka-pl,ok,37.14 PLN
 42693,taniaksiazka-pl,ok,113.99 PLN
 42694,taniaksiazka-pl,ok,89.99 PLN
-42695,taniaksiazka-pl,ok,100.6 PLN
-42696,taniaksiazka-pl,ok,107.87 PLN
-42697,taniaksiazka-pl,ok,182.66 PLN
-42698,taniaksiazka-pl,ok,110.99 PLN
-42699,taniaksiazka-pl,ok,179.52 PLN
+42696,taniaksiazka-pl,ok,106.56 PLN
 42700,taniaksiazka-pl,ok,249.99 PLN
 42702,taniaksiazka-pl,ok,169.99 PLN
-42703,taniaksiazka-pl,ok,391.0 PLN
-42704,taniaksiazka-pl,ok,649.99 PLN
-42705,taniaksiazka-pl,ok,372.0 PLN
-43011,taniaksiazka-pl,ok,109.95 PLN
-43012,taniaksiazka-pl,ok,104.17 PLN
-43013,taniaksiazka-pl,ok,109.95 PLN
 43014,taniaksiazka-pl,ok,366.0 PLN
 43015,taniaksiazka-pl,ok,323.0 PLN
 43016,taniaksiazka-pl,ok,293.54 PLN
@@ -5017,81 +5568,40 @@ set_num,shop,status,detail
 43024,taniaksiazka-pl,ok,330.36 PLN
 43027,taniaksiazka-pl,ok,104.74 PLN
 43028,taniaksiazka-pl,ok,104.74 PLN
-43029,taniaksiazka-pl,ok,191.61 PLN
 43030,taniaksiazka-pl,ok,295.58 PLN
 43031,taniaksiazka-pl,ok,459.63 PLN
-43217,taniaksiazka-pl,ok,229.68 PLN
-43224,taniaksiazka-pl,ok,351.9 PLN
 43249,taniaksiazka-pl,ok,259.41 PLN
 43257,taniaksiazka-pl,ok,239.07 PLN
-43258,taniaksiazka-pl,ok,365.14 PLN
-43264,taniaksiazka-pl,ok,164.59 PLN
-43265,taniaksiazka-pl,ok,104.65 PLN
-43267,taniaksiazka-pl,ok,451.48 PLN
-43269,taniaksiazka-pl,ok,544.02 PLN
 43271,taniaksiazka-pl,ok,98.44 PLN
 43273,taniaksiazka-pl,ok,99.99 PLN
-43276,taniaksiazka-pl,ok,161.48 PLN
-43279,taniaksiazka-pl,ok,259.01 PLN
 43280,taniaksiazka-pl,ok,72.99 PLN
-43281,taniaksiazka-pl,ok,181.3 PLN
 43282,taniaksiazka-pl,ok,81.99 PLN
-43283,taniaksiazka-pl,ok,114.99 PLN
 43284,taniaksiazka-pl,ok,38.12 PLN
-43285,taniaksiazka-pl,ok,68.8 PLN
 43286,taniaksiazka-pl,ok,147.79 PLN
 43287,taniaksiazka-pl,ok,182.59 PLN
 43288,taniaksiazka-pl,ok,198.87 PLN
-43289,taniaksiazka-pl,ok,169.99 PLN
+43289,taniaksiazka-pl,ok,161.99 PLN
 43290,taniaksiazka-pl,ok,217.34 PLN
-43291,taniaksiazka-pl,ok,138.79 PLN
 43292,taniaksiazka-pl,ok,299.99 PLN
 43293,taniaksiazka-pl,ok,161.99 PLN
 43294,taniaksiazka-pl,ok,81.98 PLN
 43295,taniaksiazka-pl,ok,210.0 PLN
 43296,taniaksiazka-pl,ok,299.99 PLN
 43297,taniaksiazka-pl,ok,419.99 PLN
-43298,taniaksiazka-pl,ok,117.99 PLN
 43299,taniaksiazka-pl,ok,286.0 PLN
 43300,taniaksiazka-pl,ok,579.22 PLN
 43301,taniaksiazka-pl,ok,579.22 PLN
 43303,taniaksiazka-pl,ok,38.1 PLN
 43304,taniaksiazka-pl,ok,189.83 PLN
-60304,taniaksiazka-pl,ok,70.86 PLN
-60312,taniaksiazka-pl,ok,35.19 PLN
-60316,taniaksiazka-pl,ok,229.28 PLN
 60337,taniaksiazka-pl,ok,639.84 PLN
 60338,taniaksiazka-pl,ok,232.15 PLN
 60339,taniaksiazka-pl,ok,669.45 PLN
-60367,taniaksiazka-pl,ok,358.55 PLN
-60373,taniaksiazka-pl,ok,66.93 PLN
-60400,taniaksiazka-pl,ok,37.79 PLN
-60402,taniaksiazka-pl,ok,50.19 PLN
-60404,taniaksiazka-pl,ok,76.72 PLN
-60407,taniaksiazka-pl,ok,102.93 PLN
-60411,taniaksiazka-pl,ok,35.56 PLN
-60414,taniaksiazka-pl,ok,305.99 PLN
 60415,taniaksiazka-pl,ok,67.45 PLN
-60419,taniaksiazka-pl,ok,359.05 PLN
 60423,taniaksiazka-pl,ok,343.91 PLN
-60430,taniaksiazka-pl,ok,71.48 PLN
-60442,taniaksiazka-pl,ok,44.72 PLN
-60443,taniaksiazka-pl,ok,102.05 PLN
 60445,taniaksiazka-pl,ok,380.12 PLN
-60447,taniaksiazka-pl,ok,67.68 PLN
 60451,taniaksiazka-pl,ok,71.48 PLN
-60454,taniaksiazka-pl,ok,108.97 PLN
 60455,taniaksiazka-pl,ok,37.4 PLN
-60456,taniaksiazka-pl,ok,101.19 PLN
-60458,taniaksiazka-pl,ok,34.04 PLN
 60459,taniaksiazka-pl,ok,35.59 PLN
-60463,taniaksiazka-pl,ok,66.93 PLN
-60464,taniaksiazka-pl,ok,67.42 PLN
-60465,taniaksiazka-pl,ok,179.52 PLN
-60466,taniaksiazka-pl,ok,213.42 PLN
-60469,taniaksiazka-pl,ok,324.85 PLN
-60470,taniaksiazka-pl,ok,761.62 PLN
-60471,taniaksiazka-pl,ok,409.75 PLN
 60478,taniaksiazka-pl,ok,152.29 PLN
 60479,taniaksiazka-pl,ok,70.77 PLN
 60480,taniaksiazka-pl,ok,112.99 PLN
@@ -5104,112 +5614,50 @@ set_num,shop,status,detail
 60487,taniaksiazka-pl,ok,50.99 PLN
 60488,taniaksiazka-pl,ok,73.36 PLN
 60489,taniaksiazka-pl,ok,107.87 PLN
-60490,taniaksiazka-pl,ok,85.87 PLN
-60491,taniaksiazka-pl,ok,66.93 PLN
 60492,taniaksiazka-pl,ok,112.99 PLN
 60493,taniaksiazka-pl,ok,168.65 PLN
 60494,taniaksiazka-pl,ok,519.99 PLN
 60496,taniaksiazka-pl,ok,209.99 PLN
-60497,taniaksiazka-pl,ok,220.0 PLN
 60498,taniaksiazka-pl,ok,71.04 PLN
 60499,taniaksiazka-pl,ok,266.27 PLN
 60500,taniaksiazka-pl,ok,107.87 PLN
 60502,taniaksiazka-pl,ok,350.17 PLN
 60503,taniaksiazka-pl,ok,230.1 PLN
-60504,taniaksiazka-pl,ok,411.45 PLN
 60505,taniaksiazka-pl,ok,256.09 PLN
 60506,taniaksiazka-pl,ok,299.96 PLN
-60508,taniaksiazka-pl,ok,761.62 PLN
-60510,taniaksiazka-pl,ok,94.99 PLN
 60511,taniaksiazka-pl,ok,379.99 PLN
-71050,taniaksiazka-pl,ok,16.99 PLN
 71051,taniaksiazka-pl,ok,16.49 PLN
-71052,taniaksiazka-pl,ok,14.99 PLN
 71053,taniaksiazka-pl,ok,16.99 PLN
-71421,taniaksiazka-pl,ok,97.97 PLN
-71422,taniaksiazka-pl,ok,149.15 PLN
 71441,taniaksiazka-pl,ok,205.59 PLN
-71481,taniaksiazka-pl,ok,138.79 PLN
-71483,taniaksiazka-pl,ok,189.27 PLN
-71485,taniaksiazka-pl,ok,470.11 PLN
-71491,taniaksiazka-pl,ok,188.34 PLN
-71492,taniaksiazka-pl,ok,179.26 PLN
-71495,taniaksiazka-pl,ok,102.79 PLN
-71497,taniaksiazka-pl,ok,359.26 PLN
-71499,taniaksiazka-pl,ok,358.55 PLN
-71500,taniaksiazka-pl,ok,520.48 PLN
-71508,taniaksiazka-pl,ok,273.69 PLN
-71512,taniaksiazka-pl,ok,241.49 PLN
-71513,taniaksiazka-pl,ok,179.26 PLN
-71514,taniaksiazka-pl,ok,358.55 PLN
-71515,taniaksiazka-pl,ok,525.98 PLN
-71780,taniaksiazka-pl,ok,35.56 PLN
-71808,taniaksiazka-pl,ok,105.65 PLN
-71826,taniaksiazka-pl,ok,76.34 PLN
-71827,taniaksiazka-pl,ok,35.82 PLN
 71828,taniaksiazka-pl,ok,86.34 PLN
-71829,taniaksiazka-pl,ok,66.93 PLN
-71830,taniaksiazka-pl,ok,178.02 PLN
-71831,taniaksiazka-pl,ok,145.33 PLN
-71836,taniaksiazka-pl,ok,359.05 PLN
-71838,taniaksiazka-pl,ok,35.19 PLN
-71839,taniaksiazka-pl,ok,81.68 PLN
-71847,taniaksiazka-pl,ok,569.8 PLN
 71849,taniaksiazka-pl,ok,36.99 PLN
 71850,taniaksiazka-pl,ok,36.99 PLN
 71851,taniaksiazka-pl,ok,37.86 PLN
 71853,taniaksiazka-pl,ok,71.48 PLN
-71854,taniaksiazka-pl,ok,107.87 PLN
-71856,taniaksiazka-pl,ok,166.73 PLN
-71857,taniaksiazka-pl,ok,288.19 PLN
 71858,taniaksiazka-pl,ok,358.55 PLN
-71859,taniaksiazka-pl,ok,358.55 PLN
-71860,taniaksiazka-pl,ok,490.23 PLN
 71862,taniaksiazka-pl,ok,37.99 PLN
-71863,taniaksiazka-pl,ok,74.99 PLN
 71864,taniaksiazka-pl,ok,124.99 PLN
 71866,taniaksiazka-pl,ok,145.12 PLN
 71867,taniaksiazka-pl,ok,339.99 PLN
 71868,taniaksiazka-pl,ok,379.99 PLN
-71869,taniaksiazka-pl,ok,559.99 PLN
 71870,taniaksiazka-pl,ok,599.99 PLN
 71871,taniaksiazka-pl,ok,379.99 PLN
 71872,taniaksiazka-pl,ok,869.99 PLN
-72037,taniaksiazka-pl,ok,650.52 PLN
 72038,taniaksiazka-pl,ok,182.56 PLN
-72039,taniaksiazka-pl,ok,365.14 PLN
-72040,taniaksiazka-pl,ok,51.66 PLN
-72043,taniaksiazka-pl,ok,182.82 PLN
-72046,taniaksiazka-pl,ok,230.85 PLN
 72050,taniaksiazka-pl,ok,779.99 PLN
-72051,taniaksiazka-pl,ok,647.88 PLN
 72150,taniaksiazka-pl,ok,260.81 PLN
-72151,taniaksiazka-pl,ok,214.07 PLN
+72152,taniaksiazka-pl,ok,775.27 PLN
 72154,taniaksiazka-pl,ok,1129.99 PLN
 72160,taniaksiazka-pl,ok,365.14 PLN
-72423,taniaksiazka-pl,ok,459.63 PLN
 72537,taniaksiazka-pl,ok,260.81 PLN
-75328,taniaksiazka-pl,ok,261.16 PLN
-75358,taniaksiazka-pl,ok,155.12 PLN
-75372,taniaksiazka-pl,ok,104.01 PLN
-75375,taniaksiazka-pl,ok,313.41 PLN
-75379,taniaksiazka-pl,ok,365.14 PLN
-75389,taniaksiazka-pl,ok,691.31 PLN
-75398,taniaksiazka-pl,ok,535.39 PLN
-75399,taniaksiazka-pl,ok,256.84 PLN
-75400,taniaksiazka-pl,ok,57.61 PLN
+75379,taniaksiazka-pl,ok,362.62 PLN
 75407,taniaksiazka-pl,ok,275.24 PLN
 75408,taniaksiazka-pl,ok,321.1 PLN
 75411,taniaksiazka-pl,ok,54.19 PLN
-75412,taniaksiazka-pl,ok,79.57 PLN
 75414,taniaksiazka-pl,ok,200.9 PLN
 75416,taniaksiazka-pl,ok,461.86 PLN
-75417,taniaksiazka-pl,ok,775.27 PLN
-75431,taniaksiazka-pl,ok,146.76 PLN
 75432,taniaksiazka-pl,ok,264.81 PLN
 75433,taniaksiazka-pl,ok,273.96 PLN
-75434,taniaksiazka-pl,ok,330.27 PLN
-75435,taniaksiazka-pl,ok,580.01 PLN
 75436,taniaksiazka-pl,ok,38.42 PLN
 75437,taniaksiazka-pl,ok,108.58 PLN
 75438,taniaksiazka-pl,ok,169.99 PLN
@@ -5224,116 +5672,45 @@ set_num,shop,status,detail
 75448,taniaksiazka-pl,ok,51.97 PLN
 75449,taniaksiazka-pl,ok,68.71 PLN
 75451,taniaksiazka-pl,ok,182.56 PLN
-75452,taniaksiazka-pl,ok,328.06 PLN
 75453,taniaksiazka-pl,ok,775.27 PLN
-75454,taniaksiazka-pl,ok,599.08 PLN
 75455,taniaksiazka-pl,ok,650.52 PLN
-75456,taniaksiazka-pl,ok,117.99 PLN
 75573,taniaksiazka-pl,ok,456.48 PLN
-75636,taniaksiazka-pl,ok,99.3 PLN
-75637,taniaksiazka-pl,ok,216.3 PLN
-75638,taniaksiazka-pl,ok,298.07 PLN
-75639,taniaksiazka-pl,ok,494.97 PLN
 75641,taniaksiazka-pl,ok,104.01 PLN
 75642,taniaksiazka-pl,ok,217.34 PLN
 75643,taniaksiazka-pl,ok,271.2 PLN
 75644,taniaksiazka-pl,ok,295.58 PLN
-75645,taniaksiazka-pl,ok,365.14 PLN
-75646,taniaksiazka-pl,ok,650.52 PLN
-75685,taniaksiazka-pl,ok,568.62 PLN
-75687,taniaksiazka-pl,ok,88.54 PLN
-75688,taniaksiazka-pl,ok,149.03 PLN
-75689,taniaksiazka-pl,ok,400.13 PLN
 76213,taniaksiazka-pl,ok,146.07 PLN
-76257,taniaksiazka-pl,ok,140.88 PLN
 76284,taniaksiazka-pl,ok,165.12 PLN
-76304,taniaksiazka-pl,ok,365.14 PLN
-76315,taniaksiazka-pl,ok,204.58 PLN
-76316,taniaksiazka-pl,ok,247.28 PLN
 76319,taniaksiazka-pl,ok,132.58 PLN
-76320,taniaksiazka-pl,ok,68.24 PLN
-76322,taniaksiazka-pl,ok,182.82 PLN
-76323,taniaksiazka-pl,ok,365.64 PLN
-76324,taniaksiazka-pl,ok,499.7 PLN
-76325,taniaksiazka-pl,ok,464.0 PLN
-76326,taniaksiazka-pl,ok,217.64 PLN
-76327,taniaksiazka-pl,ok,220.43 PLN
 76330,taniaksiazka-pl,ok,277.6 PLN
-76331,taniaksiazka-pl,ok,104.74 PLN
-76332,taniaksiazka-pl,ok,109.94 PLN
-76334,taniaksiazka-pl,ok,91.64 PLN
 76335,taniaksiazka-pl,ok,38.44 PLN
-76336,taniaksiazka-pl,ok,74.76 PLN
-76337,taniaksiazka-pl,ok,54.73 PLN
-76338,taniaksiazka-pl,ok,133.38 PLN
 76339,taniaksiazka-pl,ok,217.34 PLN
 76340,taniaksiazka-pl,ok,117.99 PLN
-76341,taniaksiazka-pl,ok,217.64 PLN
-76342,taniaksiazka-pl,ok,419.39 PLN
-76343,taniaksiazka-pl,ok,182.82 PLN
-76344,taniaksiazka-pl,ok,499.7 PLN
-76345,taniaksiazka-pl,ok,182.56 PLN
 76346,taniaksiazka-pl,ok,404.0 PLN
-76347,taniaksiazka-pl,ok,249.99 PLN
-76348,taniaksiazka-pl,ok,419.99 PLN
-76349,taniaksiazka-pl,ok,209.99 PLN
-76350,taniaksiazka-pl,ok,379.99 PLN
-76352,taniaksiazka-pl,ok,469.99 PLN
 76354,taniaksiazka-pl,ok,1599.99 PLN
 76419,taniaksiazka-pl,ok,650.52 PLN
-76424,taniaksiazka-pl,ok,51.05 PLN
-76433,taniaksiazka-pl,ok,304.81 PLN
 76445,taniaksiazka-pl,ok,193.56 PLN
-76450,taniaksiazka-pl,ok,365.14 PLN
-76451,taniaksiazka-pl,ok,376.92 PLN
 76452,taniaksiazka-pl,ok,410.95 PLN
-76454,taniaksiazka-pl,ok,961.11 PLN
 76459,taniaksiazka-pl,ok,72.13 PLN
-76460,taniaksiazka-pl,ok,51.58 PLN
 76461,taniaksiazka-pl,ok,108.89 PLN
 76462,taniaksiazka-pl,ok,210.0 PLN
-76463,taniaksiazka-pl,ok,351.09 PLN
-76464,taniaksiazka-pl,ok,228.15 PLN
-76466,taniaksiazka-pl,ok,599.08 PLN
-76467,taniaksiazka-pl,ok,351.09 PLN
 76469,taniaksiazka-pl,ok,126.99 PLN
-76470,taniaksiazka-pl,ok,295.58 PLN
-76471,taniaksiazka-pl,ok,419.99 PLN
-76473,taniaksiazka-pl,ok,978.0 PLN
-76474,taniaksiazka-pl,ok,419.99 PLN
 76475,taniaksiazka-pl,ok,110.99 PLN
-76784,taniaksiazka-pl,ok,90.17 PLN
-76785,taniaksiazka-pl,ok,295.58 PLN
 76787,taniaksiazka-pl,ok,169.99 PLN
-76788,taniaksiazka-pl,ok,299.99 PLN
-76924,taniaksiazka-pl,ok,181.62 PLN
-76972,taniaksiazka-pl,ok,121.68 PLN
-76975,taniaksiazka-pl,ok,182.82 PLN
-76976,taniaksiazka-pl,ok,576.08 PLN
-77005,taniaksiazka-pl,ok,149.03 PLN
-77006,taniaksiazka-pl,ok,258.99 PLN
-77047,taniaksiazka-pl,ok,77.99 PLN
-77050,taniaksiazka-pl,ok,306.35 PLN
 77051,taniaksiazka-pl,ok,151.9 PLN
+77052,taniaksiazka-pl,ok,330.22 PLN
 77056,taniaksiazka-pl,ok,295.58 PLN
 77057,taniaksiazka-pl,ok,330.36 PLN
 77058,taniaksiazka-pl,ok,79.55 PLN
 77075,taniaksiazka-pl,ok,79.8 PLN
 77076,taniaksiazka-pl,ok,247.28 PLN
-77077,taniaksiazka-pl,ok,334.81 PLN
-77078,taniaksiazka-pl,ok,886.29 PLN
 77079,taniaksiazka-pl,ok,61.99 PLN
 77080,taniaksiazka-pl,ok,155.99 PLN
 77081,taniaksiazka-pl,ok,419.99 PLN
-77082,taniaksiazka-pl,ok,869.99 PLN
-77117,taniaksiazka-pl,ok,36.39 PLN
-77118,taniaksiazka-pl,ok,158.91 PLN
 77119,taniaksiazka-pl,ok,96.36 PLN
-77237,taniaksiazka-pl,ok,95.68 PLN
 77238,taniaksiazka-pl,ok,182.56 PLN
 77239,taniaksiazka-pl,ok,96.37 PLN
-77240,taniaksiazka-pl,ok,102.19 PLN
-77253,taniaksiazka-pl,ok,101.14 PLN
+77253,taniaksiazka-pl,ok,96.37 PLN
 77254,taniaksiazka-pl,ok,101.14 PLN
 77255,taniaksiazka-pl,ok,101.14 PLN
 77256,taniaksiazka-pl,ok,96.36 PLN
@@ -5344,7 +5721,6 @@ set_num,shop,status,detail
 77261,taniaksiazka-pl,ok,169.99 PLN
 77264,taniaksiazka-pl,ok,204.3 PLN
 77977,taniaksiazka-pl,ok,87.98 PLN
-77978,taniaksiazka-pl,ok,109.95 PLN
 77982,taniaksiazka-pl,ok,260.81 PLN
-77983,taniaksiazka-pl,ok,392.62 PLN
 77985,taniaksiazka-pl,ok,419.99 PLN
+80118,taniaksiazka-pl,ok,416.12 PLN
