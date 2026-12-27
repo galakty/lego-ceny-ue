@@ -615,6 +615,11 @@ def shop_rel(o: dict) -> str:
     return f'{"sponsored " if o.get("sponsored") else ""}nofollow noopener'
 
 
+def shop_href(o: dict) -> str:
+    """href and data-aff of a link to an offer: the plain shop URL, and the affiliate link the click script uses."""
+    return f'href="{e(o["url"])}"' + (f' data-aff="{e(o["aff"])}"' if o.get("aff") else "")
+
+
 def best_offer_box(s: dict, cost: float | None) -> str:
     """The cheapest price and a button to that shop right under the title, so a phone shows them without scrolling."""
     if cost is None:
@@ -625,7 +630,7 @@ def best_offer_box(s: dict, cost: float | None) -> str:
                if others else "")
     return (f'<div class="best-offer"><p><span class="meta">Najtaniej dziś</span> <strong>{pln(cost)}</strong> '
             f'w sklepie {e(o["shop"])}.{compare}</p>'
-            f'<a class="shop-btn go" href="{e(o["url"])}" rel="{shop_rel(o)}" target="_blank">Zobacz w sklepie {e(o["shop"])}</a></div>')
+            f'<a class="shop-btn go" {shop_href(o)} rel="{shop_rel(o)}" target="_blank">Zobacz w sklepie {e(o["shop"])}</a></div>')
 
 
 def set_page(s: dict, related: list[dict], site_url: str, affiliates: dict | None = None) -> str:
@@ -646,7 +651,7 @@ def set_page(s: dict, related: list[dict], site_url: str, affiliates: dict | Non
     if s["offers"]:
         delivery = has_delivery(s["offers"])
         rows = "".join(
-            f'<tr{" class=best" if i == 0 else ""}><td><a href="{e(o["url"])}" rel="{shop_rel(o)}" target="_blank">{e(o["shop"])}</a></td>'
+            f'<tr{" class=best" if i == 0 else ""}><td><a {shop_href(o)} rel="{shop_rel(o)}" target="_blank">{e(o["shop"])}</a></td>'
             f'<td>{e(o["country"])}</td><td class="num">{pln(o["pln"])}</td>'
             + (f'<td class="num">{pln(o["shipping"]) if o["shipping"] is not None else ("nie wysyła do PL" if o["ships_to_pl"] is False else "?")}</td>'
                f'<td class="num">{pln(o["total"]) if o["total"] is not None else "–"}</td>' if delivery else "")

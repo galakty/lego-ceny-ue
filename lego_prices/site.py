@@ -55,6 +55,15 @@ def is_sponsored(url: str, shop: dict) -> bool:
     return shop_link(url, shop) != url
 
 
+def affiliate_fields(url: str, shop: dict) -> dict:
+    """Offer link fields. url is always the plain product URL; a shop with an affiliate deeplink adds it as aff.
+    Pages put url in href and aff in data-aff, and a script swaps them only when a person clicks (see
+    analytics.js), so crawlers that open every link on a page land on the shop without counting as affiliate
+    clicks: a pile of clicks with no sales looks like fraud to the network."""
+    aff = shop_link(url, shop)
+    return {"url": url, "aff": aff, "sponsored": True} if aff != url else {"url": url, "sponsored": False}
+
+
 MAX_OFFER_AGE_DAYS = 3  # a page that failed for longer (removed product, blocked shop) no longer proves the price
 
 
@@ -85,8 +94,7 @@ def latest_offers(prices: list[dict], shops: dict[str, dict]) -> dict[str, list[
             "shipping": _num(row["shipping_pln"]),
             "total": _num(row["total_pln"]),
             "in_stock": None if row["in_stock"] == "" else row["in_stock"] == "1",
-            "url": shop_link(row["url"], shop),
-            "sponsored": is_sponsored(row["url"], shop),
+            **affiliate_fields(row["url"], shop),
             "date": row["date"],
         })
     for lst in offers.values():

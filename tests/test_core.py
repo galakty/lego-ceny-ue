@@ -194,6 +194,14 @@ class ShopLinkTest(unittest.TestCase):
         self.assertEqual(site.shop_link("https://www.taniaksiazka.pl/lego.html", shop), "https://www.taniaksiazka.pl/lego.html")
         self.assertFalse(site.is_sponsored("https://www.taniaksiazka.pl/lego.html", shop))
 
+    def test_affiliate_fields_keep_plain_url(self):
+        shop = {"affiliate_link": "https://webep1.com/1/x?r={url_b64}"}
+        url = "https://planetaklockow.pl/lego-10458-duplo"
+        self.assertEqual(site.affiliate_fields(url, shop),
+                         {"url": url, "aff": "https://webep1.com/1/x?r=aHR0cHM6Ly9wbGFuZXRha2xvY2tvdy5wbC9sZWdvLTEwNDU4LWR1cGxv",
+                          "sponsored": True})
+        self.assertEqual(site.affiliate_fields(url, {}), {"url": url, "sponsored": False})
+
 
 if __name__ == "__main__":
     unittest.main()

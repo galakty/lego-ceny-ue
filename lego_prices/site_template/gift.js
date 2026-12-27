@@ -90,7 +90,7 @@ function card({ s, o }) {
       el("div", { class: "price" }, pln.format(price)),
       s.pieces ? el("div", { class: "meta" }, `${pln.format(price / s.pieces)} za klocek`) : null,
       low,
-      el("a", { class: "shop-btn", href: o.url, target: "_blank", rel: `${o.sponsored ? "sponsored " : ""}nofollow noopener` },
+      el("a", { class: "shop-btn", href: o.url, "data-aff": o.aff, target: "_blank", rel: `${o.sponsored ? "sponsored " : ""}nofollow noopener` },
         `Kup w ${o.shop} →`)));
 }
 
