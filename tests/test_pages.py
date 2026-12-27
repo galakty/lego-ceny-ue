@@ -383,3 +383,11 @@ class PhoneTest(unittest.TestCase):
         self.assertLess(html.index('class="best-offer"'), html.index('id="ceny"'))
         self.assertIn("Zobacz w sklepie MediaMarkt.pl", html)
         self.assertNotIn("Dostawa do PL", html)
+
+    def test_affiliate_link_only_in_data_aff(self):
+        # crawlers follow href; the click script puts the affiliate link there only for a person's click
+        aff = {**OFFER, "url": "https://planetaklockow.pl/lego-10270", "aff": "https://webep1.com/c/1/x?r=abc&s=1",
+               "sponsored": True}
+        html = pages.set_page(make_set("10270", 2504, offers=[aff]), [], "https://klockownik.pl")
+        self.assertIn('href="https://planetaklockow.pl/lego-10270" data-aff="https://webep1.com/c/1/x?r=abc&amp;s=1"', html)
+        self.assertNotIn('href="https://webep1.com', html)
