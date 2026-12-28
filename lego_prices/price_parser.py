@@ -205,11 +205,18 @@ def named_set(name: str, set_num: str) -> str | None:
     return found.pop()
 
 
+# Neonet leaves "availability" out of its JSON-LD offer when a product is discontinued ("Produkt wycofany"),
+# but its page state still says so: the main product is the only one listed with its producerCode.
+_NEONET_STATUS = re.compile(r'"availabilityStatus":"(\w+)","producerCode"')
+
+
 def extract_offer(html: str) -> Offer | None:
     c = _Collector()
     c.feed(html)
     offer = _offer_from_jsonld(c.jsonld) or _amazon_offer(html)
     if offer:
+        if offer.in_stock is None and (m := _NEONET_STATUS.search(html)):
+            offer.in_stock = m.group(1) == "Available"
         return offer
     for prefix in ("product:price", "og:price"):
         price = _parse_price(c.meta.get(f"{prefix}:amount"))
