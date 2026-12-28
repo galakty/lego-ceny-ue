@@ -172,6 +172,18 @@ class MicrodataTest(unittest.TestCase):
         self.assertEqual(extract_offer(html), Offer(1299.0, "PLN", None))
 
 
+class NeonetAvailabilityTest(unittest.TestCase):
+    OFFER = '<script type="application/ld+json">{"@type":"Product","offers":{"@type":"Offer","priceCurrency":"PLN","price":172.9}}</script>'
+
+    def test_discontinued_is_out_of_stock(self):
+        html = self.OFFER + '<script>{"availabilityStatus":"Unavailable","producerCode":"42173"}</script>'
+        self.assertEqual(extract_offer(html), Offer(172.9, "PLN", False))
+
+    def test_available_is_in_stock(self):
+        html = self.OFFER + '<script>{"availabilityStatus":"Available","producerCode":"42173"}</script>'
+        self.assertEqual(extract_offer(html), Offer(172.9, "PLN", True))
+
+
 class ShopLinkTest(unittest.TestCase):
     def test_plain_and_affiliate_links(self):
         url = "https://www.neonet.pl/zabawki/lego-60510.html?x=1"
