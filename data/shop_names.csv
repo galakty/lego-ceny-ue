@@ -28,6 +28,7 @@ set_num,shop,name
 10291,mediamarkt-pl,Klocki LEGO ICONSQueer Eye – The Fab 5 Loft Wielobarwny
 10291,morele-pl,Lego Icons Expert Queer Eye – Mieszkanie Fab Five (10291)
 10291,planetaklockow-pl,LEGO 10291 Icons Queer Eye - Mieszkanie Fab Five
+10292,morele-pl,Lego Creator Expert Mieszkania z serialu Przyjaciel (10292)
 10295,mediamarkt-pl,Klocki LEGO Creator Expert 10295 Porsche 911 Wielobarwny
 10295,morele-pl,Lego Icons Porsche 911 (10295)
 10295,neonet-pl,LEGO Creator 10295 Porsche 911
@@ -112,6 +113,7 @@ set_num,shop,name
 10347,morele-pl,Lego Icons Mały bukiet żółtych kwiatów (10347)
 10347,neonet-pl,LEGO Botanicals 10347 Mały bukiet żółtych kwiatów
 10347,planetaklockow-pl,LEGO 10347 Botanicals Mały bukiet żółtych kwiatów
+10347,taniaksiazka-pl,LEGO Botanicals Mały słoneczny bukiet 10347
 10348,morele-pl,Lego Botanicals Klon palmowy bonsai (10348)
 10348,neonet-pl,LEGO Botanicals 10348 Klon palmowy bonsai
 10348,planetaklockow-pl,LEGO 10348 Botanicals Klon palmowy bonsai
@@ -135,7 +137,8 @@ set_num,shop,name
 10358,morele-pl,Lego Icons Transformers: Soundwave (10358)
 10358,neonet-pl,LEGO Icons 10358 Transformers: Soundwave
 10358,planetaklockow-pl,LEGO 10358 Icons Transformers: Soundwave
-10359,mediamarkt-pl,Klocki LEGO Icons Fontanna w ogrodzie 10359 Wielokolorowy
+10358,taniaksiazka-pl,LEGO Icons Transformers: Soundwave 10358
+10359,mediamarkt-pl,Klocki LEGO ICONSFountain Garden Wielobarwny
 10359,morele-pl,Lego Icons Fontanna w ogrodzie (10359)
 10359,neonet-pl,LEGO Icons 10359 Fontanna w ogrodzie
 10359,planetaklockow-pl,LEGO 10359 Icons Fontanna w ogrodzie
@@ -163,6 +166,7 @@ set_num,shop,name
 10369,morele-pl,Lego Icons Kwiat śliwy (10369)
 10369,neonet-pl,LEGO Icons 10369 Kwiat śliwy
 10369,planetaklockow-pl,LEGO 10369 Icons Kwiat śliwy
+10369,taniaksiazka-pl,LEGO Icons Kwiat śliwy 10369
 10370,mediamarkt-pl,Klocki LEGO BotanicalsPoinsettia Wielobarwny
 10370,morele-pl,Lego Icons Gwiazda Betlejemska (10370)
 10372,morele-pl,Lego Botanicals Hibiskus (10372)
@@ -234,6 +238,7 @@ set_num,shop,name
 10440,neonet-pl,LEGO DUPLO 10440 Moje pierwsze balansujące drzewko
 10440,planetaklockow-pl,LEGO 10440 Duplo Balansujące drzewko
 10441,planetaklockow-pl,LEGO 10441 Duplo Sorter kształtów: dom szczeniaczków
+10441,taniaksiazka-pl,LEGO DUPLO Sorter kształtów: dom szczeniaczków 10441
 10442,mediamarkt-pl,Klocki LEGO Duplo 10442 - Rodziny dzikich zwierząt: pingwiny i lwy Wielobarwny
 10442,morele-pl,Lego Duplo Rodziny dzikich zwierząt: pingwiny i lwy (10442)
 10442,neonet-pl,LEGO DUPLO 10442 Rodziny dzikich zwierząt pingwiny i lwy
@@ -241,6 +246,7 @@ set_num,shop,name
 10442,taniaksiazka-pl,LEGO DUPLO Town Rodziny dzikich zwierząt: pingwiny i lwy 10442
 10443,neonet-pl,LEGO DUPLO 10443 Pierwszy raz na lotnisku
 10443,planetaklockow-pl,LEGO 10443 Duplo Pierwszy raz na lotnisku
+10443,taniaksiazka-pl,LEGO DUPLO Pierwszy raz na lotnisku 10443
 10444,mediamarkt-pl,Klocki LEGO Duplo 10444 - Kreatywny ogród i kwiaty Wielobarwny
 10444,morele-pl,Lego Duplo Kreatywny ogród i kwiaty (10444)
 10444,neonet-pl,LEGO DUPLO 10444 Kreatywny ogród i kwiaty
@@ -255,6 +261,7 @@ set_num,shop,name
 10447,morele-pl,Lego Duplo Karetka z kierowcą (10447)
 10447,neonet-pl,LEGO DUPLO 10447 Karetka z kierowcą
 10447,planetaklockow-pl,LEGO 10447 Duplo Karetka z kierowcą
+10447,taniaksiazka-pl,LEGO DUPLO Town Karetka z kierowcą 10447
 10448,neonet-pl,LEGO DUPLO 10448 3w1 zwierzątka na kółkach
 10448,planetaklockow-pl,LEGO 10448 DUPLO 3 w 1 Zwierzątka na kółkach
 10448,taniaksiazka-pl,LEGO DUPLO Zwierzątka na kółkach 3 w 1 10448
@@ -282,6 +289,7 @@ set_num,shop,name
 10458,morele-pl,Lego Duplo Wyprawa po lody z Blue (10458)
 10458,neonet-pl,LEGO DUPLO 10458 Wyprawa po lody z Blue
 10458,planetaklockow-pl,LEGO 10458 DUPLO Wyprawa po lody z Blue
+10458,taniaksiazka-pl,LEGO DUPLO Wyprawa po lody z Blue 10458
 10459,mediamarkt-pl,Klocki LEGO Bluey 10459 - Dom rodzinny Blue z grą pamięciową Wielobarwny
 10459,morele-pl,Lego Duplo Dom rodzinny Blue z grą pamięciową (10459)
 10459,neonet-pl,LEGO DUPLO 10459 Dom rodzinny Blue z grą pamięciową
@@ -291,6 +299,7 @@ set_num,shop,name
 10460,morele-pl,Lego Duplo Zielona płytka konstrukcyjna (10460)
 10460,neonet-pl,LEGO DUPLO 10460 Zielona płytka konstrukcyjna
 10460,planetaklockow-pl,LEGO 10460 Duplo Zielona płytka konstrukcyjna
+10460,taniaksiazka-pl,LEGO DUPLO Classic Zielona płytka konstrukcyjna 10460
 10462,morele-pl,Lego Duplo Kraina Lodu Kreatywne pudełko z Elzą i Olafem (10462)
 10462,neonet-pl,LEGO® DUPLO DISNEY 10462 Kraina Lodu Kreatywne pudełko z Elzą i Ol
 10462,planetaklockow-pl,LEGO 10462 DUPLO Kraina lodu: Kreatywne pudełko z Elzą i Olafem
@@ -300,15 +309,18 @@ set_num,shop,name
 10463,taniaksiazka-pl,LEGO DUPLO Dinozaur Spidey-Rex i Zielony Goblin 10463
 10464,neonet-pl,LEGO® DUPLO DISNEY 10464 Kryjówka Pajęczej drużyny
 10464,planetaklockow-pl,LEGO 10464 DUPLO Kryjówka Pajęczej Drużyny
+10464,taniaksiazka-pl,LEGO DUPLO Disney TM Kryjówka Pajęczej Drużyny 10464
 10465,neonet-pl,LEGO DUPLO 10465 Klub Myszki Miki z Minnie i Pluto
 10465,planetaklockow-pl,LEGO 10465 DUPLO Klub Myszki Miki z Minnie i Pluto
 10467,mediamarkt-pl,Klocki LEGO Duplo 10467 - Dom rodzinny
 10467,morele-pl,Lego Duplo Świnka Peppa Dom rodzinny (10467)
 10467,neonet-pl,LEGO DUPLO 10467 Peppa Dom rodzinny
 10467,planetaklockow-pl,LEGO 10467 DUPLO Dom rodzinny
+10467,taniaksiazka-pl,LEGO DUPLO Dom rodzinny 10467
 10468,mediamarkt-pl,Klocki LEGO Duplo 10468 - Ciągnik i rynek
 10468,neonet-pl,LEGO DUPLO 10468 Peppa Ciągnik i rynek
 10468,planetaklockow-pl,LEGO 10468 DUPLO Ciągnik i rynek
+10468,taniaksiazka-pl,LEGO DUPLO Peppa Pig Ciągnik i rynek 10468
 10469,mediamarkt-pl,Klocki LEGO Duplo 10469 - Pizzerki z Muffinką i Blue
 10469,morele-pl,Lego Duplo Pizzerki z muffinką i Blue (10469)
 10469,neonet-pl,LEGO® DUPLO BLUEY 10469 Pizzerki z Muffinką i Blue
@@ -318,10 +330,12 @@ set_num,shop,name
 10470,morele-pl,Lego DUPLO Nowoczesny dom rodzinny 3 w 1 z figurkami (10470)
 10470,neonet-pl,LEGO DUPLO 10470 Nowoczesny dom rodzinny 3 w 1 z figurkami
 10470,planetaklockow-pl,LEGO 10470 DUPLO Nowoczesny dom rodzinny 3 w 1 z figurkami
+10470,taniaksiazka-pl,LEGO DUPLO Nowoczesny dom rodzinny 3 w 1 z figurkami 10470
 10471,mediamarkt-pl,Klocki LEGO Duplo Niebieski motocykl policyjny 10471
 10471,morele-pl,Lego Duplo Niebieski motocykl policyjny (10471)
 10471,neonet-pl,LEGO DUPLO 10471 Niebieski motocykl policyjny
 10471,planetaklockow-pl,LEGO 10471 DUPLO Niebieski motocykl policyjny
+10471,taniaksiazka-pl,LEGO DUPLO Niebieski motocykl policyjny 10471
 10472,mediamarkt-pl,Klocki LEGO Duplo 10472 - Gra w Budowanie Zwierzątek
 10472,morele-pl,Lego Duplo Gra w budowanie zwierzątek (10472)
 10472,neonet-pl,LEGO® DUPLO 10472 Gra w budowanie zwierzątek
@@ -335,6 +349,7 @@ set_num,shop,name
 10474,morele-pl,Lego Duplo Kreatywne pojazdy (10474)
 10474,neonet-pl,LEGO DUPLO 10474 Kreatywne pojazdy
 10474,planetaklockow-pl,LEGO 10474 DUPLO Kreatywne pojazdy
+10474,taniaksiazka-pl,LEGO DUPLO Kreatywne pojazdy 10474
 10475,mediamarkt-pl,Klocki LEGO 10475 DUPLO® Moje Miasto Pojazdy Budowlane 3w1 Zestaw Konstrukcyjny dla Małych Dzieci Wielokolorowy
 10475,morele-pl,Lego Duplo Maszyny budowlane 3w1 (10475)
 10475,neonet-pl,LEGO DUPLO 10475 Maszyny budowlane 3 w 1
@@ -342,6 +357,7 @@ set_num,shop,name
 10475,taniaksiazka-pl,LEGO DUPLO Maszyny budowlane 3 w 1 10475
 10476,neonet-pl,LEGO DUPLO 10476 Plac budowy z pojazdami 3 w 1
 10476,planetaklockow-pl,LEGO 10476 DUPLO Plac budowy z pojazdami 3 w 1
+10476,taniaksiazka-pl,LEGO DUPLO Plac budowy z pojazdami 3 w 1 10476
 10477,mediamarkt-pl,Klocki LEGO Duplo Kreatywne zwierzaki 3 w 1 10477
 10477,morele-pl,Lego Duplo Kreatywne zwierzaki 3w1 (10477)
 10477,neonet-pl,LEGO DUPLO 10477 Kreatywne zwierzaki 3 w 1
@@ -349,6 +365,7 @@ set_num,shop,name
 10477,taniaksiazka-pl,LEGO DUPLO Kreatywne zwierzaki 3 w 1 10477
 10478,neonet-pl,LEGO® DUPLO 10478 Kreatywne rampy 3w1 z pojazdami
 10478,planetaklockow-pl,LEGO 10478 DUPLO Kreatywne rampy 3 w 1 z pojazdami
+10478,taniaksiazka-pl,LEGO DUPLO Town Kreatywne rampy 3 w 1 z pojazdami 10478
 10479,morele-pl,Lego Duplo Kreatywne pudełko pełne kolorów (10479)
 10479,neonet-pl,LEGO® DUPLO 10479 Kreatywne pudełko pełne kolorów
 10479,planetaklockow-pl,LEGO 10479 DUPLO Kreatywne pudełko pełne kolorów
@@ -375,6 +392,7 @@ set_num,shop,name
 10788,morele-pl,Lego Gabby's Dollhouse Koci domek Gabi (10788)
 10788,neonet-pl,LEGO Koci domek Gabi 10788 Koci domek Gabi
 10788,planetaklockow-pl,LEGO 10788 Koci domek Gabi Koci domek Gabi
+10788,taniaksiazka-pl,LEGO Koci domek Gabi Koci domek Gabi 10788
 10789,mediamarkt-pl,Klocki LEGO Spidey - Samochód Spider-Mana i Doc Ock 10789
 10789,morele-pl,Lego Marvel Spider-Man Samochód Spider-Mana i Doc Ock (10789)
 10790,mediamarkt-pl,Klocki LEGO Marvel - Drużyna Spider-Mana w latarni Zielonego Goblina 10790
@@ -426,6 +444,7 @@ set_num,shop,name
 10954,morele-pl,Lego Duplo Pociąg z cyferkami - nauka liczenia (10954)
 10954,neonet-pl,LEGO DUPLO 10954 Pociąg z cyferkami – nauka liczenia
 10954,planetaklockow-pl,LEGO DUPLO 10954 Pociąg z cyferkami - nauka liczenia
+10954,taniaksiazka-pl,LEGO DUPLO Pociąg z cyferkami - nauka liczenia 10954
 10955,mediamarkt-pl,Klocki LEGO Duplo - Pociąg ze zwierzątkami 10955
 10956,mediamarkt-pl,Klocki LEGO 10956 DUPLO TOWN PARK ROZRYWKI Wielokolorowy
 10956,morele-pl,Lego Duplo Park rozrywki (10956)
@@ -489,6 +508,7 @@ set_num,shop,name
 11009,morele-pl,Lego Classic Klocki i światła (11009)
 11010,mediamarkt-pl,Klocki LEGO ClassicClassic Baseplate White Biały
 11010,morele-pl,Lego Classic Biała płytka konstrukcyjna (11010)
+11011,morele-pl,Lego Classic Klocki i zwierzątka (11011)
 11013,mediamarkt-pl,Klocki LEGO Kreatywne przezroczyste klocki 11013
 11013,morele-pl,Lego Classic Kreatywne przezroczyste klocki (11013)
 11014,mediamarkt-pl,Klocki LEGO Classic - Klocki na kołach (11014)
@@ -527,12 +547,14 @@ set_num,shop,name
 11039,morele-pl,Lego Classic Kreatywne smakołyki (11039)
 11039,neonet-pl,LEGO Classic 11039 Kreatywne smakołyki
 11039,planetaklockow-pl,LEGO 11039 Classic Kreatywne smakołyki
+11039,taniaksiazka-pl,LEGO Classic Kreatywne smakołyki 11039
 11040,neonet-pl,LEGO Classic 11040 Magiczny zestaw z przezroczystymi klockami
 11040,planetaklockow-pl,LEGO 11040 Classic Magiczny zestaw z przezroczystymi klockami
 11041,mediamarkt-pl,Klocki LEGO Classic 11041 - Kreatywne dinozaury
 11041,morele-pl,Lego Classic Kreatywne dinozaury (11041)
 11041,neonet-pl,LEGO Classic 11041 Kreatywne dinozaury
 11041,planetaklockow-pl,LEGO 11041 Classic Kreatywne dinozaury
+11041,taniaksiazka-pl,LEGO Classic Kreatywne dinozaury 11041
 11043,mediamarkt-pl,Klocki LEGO ClassicCool Creative Box Wielobarwny
 11043,morele-pl,Lego Classic Fajny zestaw kreatywny (11043)
 11045,mediamarkt-pl,Klocki LEGO Classic 11045 - Kreatywne Kolorowe Klocki
@@ -548,6 +570,7 @@ set_num,shop,name
 11200,morele-pl,Lego Marvel Bitwa Spidey’ego i Gobby’ego przy domku na drzewie (11200)
 11200,neonet-pl,LEGO Marvel Spidey 11200 Bitwa Spidey’ego i Gobby’ego
 11200,planetaklockow-pl,LEGO 11200 Spidey Bitwa Spidey’ego i Gobby’ego przy domku na drzewie
+11200,taniaksiazka-pl,LEGO Marvel Bitwa Spidey’ego i Gobby’ego przy domku na drzewie 11200
 11201,neonet-pl,LEGO DUPLO Bluey 11201 Blue i Łatko na placu zabaw
 11201,planetaklockow-pl,LEGO 11201 Bluey Blue i Łatko na placu zabaw
 11202,morele-pl,Lego Bluey Blue i rodzinna wycieczka samochodem (11202)
@@ -562,12 +585,15 @@ set_num,shop,name
 11206,morele-pl,Lego Marvel Spidey na motocyklu kontra Rhino (11206)
 11206,neonet-pl,LEGO SPIDEY 11206 Spidey na motocyklu kontra rhino
 11206,planetaklockow-pl,LEGO 11206 Spidey Spidey na motocyklu kontra Rhino
+11206,taniaksiazka-pl,LEGO Marvel Spidey na motocyklu kontra Rhino 11206
 11207,mediamarkt-pl,Klocki LEGO Marvel Super Heroes 11207 - Spidey: podwodne pojazdy Wielokolorowy
 11207,morele-pl,Lego Marvel Spidey: podwodne pojazdy (11207)
 11207,neonet-pl,LEGO SPIDEY 11207 Spidey: podwodne pojazdy
 11207,planetaklockow-pl,LEGO 11207 Spidey Spidey: podwodne pojazdy
+11207,taniaksiazka-pl,LEGO Marvel Spidey: podwodne pojazdy 11207
 11208,neonet-pl,LEGO SPIDEY 11208 Statek piracki drużyny Spidey’ego
 11208,planetaklockow-pl,LEGO 11208 Spidey Statek piracki drużyny Spidey’ego
+11208,taniaksiazka-pl,LEGO Marvel Statek piracki drużyny Spidey'ego 11208
 11209,morele-pl,Lego Marvel Ultron kontra Iron Man (11209)
 11209,neonet-pl,LEGO® DISNEY 11209 Ultron kontra Iron Man
 11209,planetaklockow-pl,LEGO 11209 Disney Junior Ultron kontra Iron Man
@@ -609,6 +635,7 @@ set_num,shop,name
 11372,morele-pl,Lego Icons Jesienny ogród z chatką (11372)
 11372,neonet-pl,LEGO ICONS 11372 Jesienny ogród z chatką
 11372,planetaklockow-pl,LEGO 11372 Icons Jesienny ogród z chatką
+11372,taniaksiazka-pl,LEGO Icons Jesienny ogród z chatką 11372
 11373,mediamarkt-pl,Klocki LEGO ICONS 11373 - Władca pierścieni: Hełm Saurona
 11373,morele-pl,Lego Icons Władca pierścieni: Hełm Saurona (11373)
 11373,neonet-pl,LEGO ICONS 11373 Władca pierścieni: Hełm Saurona
@@ -637,12 +664,15 @@ set_num,shop,name
 11379,morele-pl,Lego Icons Book nook: Księgarnia (11379)
 11379,neonet-pl,LEGO® 11379 ICONS Book nook: Księgarnia
 11379,planetaklockow-pl,LEGO 11379 Icons Book nook: Księgarnia
+11379,taniaksiazka-pl,LEGO Icons Book nook: Księgarnia 11379
 11380,morele-pl,Lego Icons Rower szosowy (11380)
 11380,neonet-pl,LEGO® ICONS 11380 Rower szosowy
 11380,planetaklockow-pl,LEGO 11380 Icons Rower szosowy
+11380,taniaksiazka-pl,LEGO Icons Rower szosowy 11380
 11381,mediamarkt-pl,Klocki LEGO Icons 11381 Jaguar E-Type 11381 Zielony
 11381,neonet-pl,LEGO® ICONS 11381 Jaguar E-Type
 11381,planetaklockow-pl,LEGO 11381 Icons Jaguar E-Type
+11381,taniaksiazka-pl,LEGO Icons Jaguar E-Type 11381
 11382,mediamarkt-pl,Klocki LEGO 11382 Icons X
 11382,morele-pl,Lego Icons Kosmiczny Teleskop Hubble’a (11382)
 11382,neonet-pl,LEGO® ICONS 11382 Kosmiczny Teleskop Hubble’a
@@ -657,10 +687,12 @@ set_num,shop,name
 11384,mediamarkt-pl,Klocki LEGO 11384 Icons Szczeniak Golden Retrievera rdzawy brąz
 11384,neonet-pl,LEGO® ICONS 11384 Szczeniak golden retriever
 11384,planetaklockow-pl,LEGO 11384 Icons Szczeniak golden retriever
+11384,taniaksiazka-pl,LEGO Icons Szczeniak golden retriever 11384
 11385,planetaklockow-pl,LEGO 11385 Icons Star Trek: Mostek U.S.S. Enterprise NCC-1701
 11386,morele-pl,Lego Icons SpongeBob Kanciastoporty: Bikini Dolne (11386)
 11386,neonet-pl,LEGO® 11386 ICONS SpongeBob Kanciastoporty: Bikini Dolne
 11386,planetaklockow-pl,LEGO 11386 Icons SpongeBob Kanciastoporty: Bikini Dolne
+11386,taniaksiazka-pl,LEGO Icons SpongeBob Kanciastoporty: Bikini Dolne 11386
 11387,planetaklockow-pl,LEGO 11387 Icons Świąteczny domek
 11501,mediamarkt-pl,Klocki LEGO Botanicals Bukiet tulipanów 11501
 11501,morele-pl,"Lego Botanicals Bukiet tulipanów, zestaw dla dorosłych (11501)"
@@ -691,6 +723,7 @@ set_num,shop,name
 11506,morele-pl,Lego Botanicals Bujające się roślinki (11506)
 11506,neonet-pl,LEGO® BOTANICALS 11506 Bujające się roślinki
 11506,planetaklockow-pl,LEGO 11506 Botanicals Bujające się roślinki
+11506,taniaksiazka-pl,LEGO Botanicals Bujające się roślinki 11506
 11507,mediamarkt-pl,Klocki LEGO 11507 Botanicals - Bukiet kwiatów Olivii Rodrigo
 11507,morele-pl,Lego Editions Bukiet kwiatów Olivii Rodrigo (11507)
 11507,neonet-pl,LEGO® BOTANICALS 11507 Bukiet kwiatów Olivii Rodrigo
@@ -727,7 +760,7 @@ set_num,shop,name
 11514,taniaksiazka-pl,LEGO Botanicals Kosmosy 11514
 11717,morele-pl,"Lego Classic Klocki, klocki, płytki (11717)"
 21054,mediamarkt-pl,Klocki LEGO ArchitectureArchitecture The White House Building Set Wielobarwny
-21057,mediamarkt-pl,Klocki LEGO 21057 ARCHITECTURE SINGAPUR Wielokolorowe
+21057,mediamarkt-pl,Klocki LEGO Architecture: Singapur 21057
 21057,morele-pl,Lego Architecture Singapur (21057)
 21058,morele-pl,Lego Architecture Piramida Cheopsa (21058)
 21060,morele-pl,Lego Architecture Zamek Himeji (21060)
@@ -749,6 +782,7 @@ set_num,shop,name
 21063,planetaklockow-pl,LEGO 21063 Architecture Zamek Neuschwanstein
 21064,neonet-pl,LEGO ARCHITECTURE 21064 Paryż — miasto miłości
 21064,planetaklockow-pl,LEGO 21064 Architecture Paryż - miasto miłości
+21064,taniaksiazka-pl,LEGO Architecture Paryż — miasto miłości 21064
 21065,planetaklockow-pl,LEGO 21065 Architecture Sagrada Família
 21066,mediamarkt-pl,Klocki LEGO Architecture 21066 - Nowy Jork - Wielkie Jabłko
 21066,morele-pl,Lego Architecture Nowy Jork — Wielkie Jabłko (21066)
@@ -829,10 +863,12 @@ set_num,shop,name
 21266,morele-pl,Lego Minecraft Bitwa na moście Netheru (21266)
 21266,neonet-pl,LEGO Minecraft 21266 Bitwa na moście Netheru
 21266,planetaklockow-pl,LEGO 21266 Minecraft Bitwa na moście Netheru
+21266,taniaksiazka-pl,LEGO Minecraft Bitwa na moście Netheru 21266
 21267,mediamarkt-pl,Klocki LEGO Minecraft 21267 - Pustynny patrol złosadników Wielobarwny
 21267,morele-pl,Lego Minecraft Pustynny patrol złosadników (21267)
 21267,neonet-pl,LEGO Minecraft 21267 Pustynny patrol złosadników
 21267,planetaklockow-pl,LEGO 21267 Minecraft Pustynny patrol złosadników
+21267,taniaksiazka-pl,LEGO Minecraft Pustynny patrol złosadników 21267
 21268,mediamarkt-pl,Klocki LEGO Minecraft 21268 - Dom prosiaczka Wielobarwny
 21268,morele-pl,Lego Minecraft Dom prosiaczka (21268)
 21268,neonet-pl,LEGO Minecraft 21268 Dom prosiaczka
@@ -862,9 +898,11 @@ set_num,shop,name
 21276,morele-pl,Lego Minecraft Creeper™ (21276)
 21276,neonet-pl,LEGO Minecraft 21276 Creeper™
 21276,planetaklockow-pl,LEGO 21276 Minecraft Creeper
+21276,taniaksiazka-pl,LEGO Minecraft Creeper 21276
 21277,morele-pl,Lego Minecraft Kilofowa kopalnia (21277)
 21277,neonet-pl,LEGO Minecraft 21277 Kilofowa kopalnia
 21277,planetaklockow-pl,LEGO 21277 Minecraft Kilofowa kopalnia
+21277,taniaksiazka-pl,LEGO Minecraft Kilofowa kopalnia 21277
 21278,morele-pl,Lego Minecraft Kryjówka rozbójników i dewastatorów (21278)
 21278,neonet-pl,LEGO Minecraft 21278 Kryjówka rozbójników i dewastatorów
 21278,planetaklockow-pl,LEGO 21278 Minecraft Kryjówka rozbójników i dewastatorów
@@ -916,10 +954,12 @@ set_num,shop,name
 21362,morele-pl,Lego Ideas Kolekcja minerałów (21362)
 21362,neonet-pl,LEGO Ideas 21362 Kolekcja minerałów
 21362,planetaklockow-pl,LEGO 21362 Ideas Kolekcja minerałów
+21362,taniaksiazka-pl,LEGO Ideas Kolekcja minerałów 21362
 21366,mediamarkt-pl,Klocki LEGO Ideas 21366 - Pływające wydry
 21366,morele-pl,Lego Ideas Pływające wydry (21366)
 21366,neonet-pl,LEGO IDEAS 21366 Pływające wydry
 21366,planetaklockow-pl,LEGO 21366 LEGO IDEAS Pływające wydry
+21366,taniaksiazka-pl,LEGO Ideas Pływające wydry 21366
 21367,mediamarkt-pl,Klocki LEGO Ideas 21367 - Tintin® i rakieta na Księżyc
 21367,morele-pl,Lego Ideas Tintin® i rakieta na Księżyc (21367)
 21367,neonet-pl,LEGO® IDEAS 21367 Tintin® i rakieta na księżyc
@@ -929,6 +969,7 @@ set_num,shop,name
 21368,morele-pl,Lego Ideas Fistaszki: Buda Snoopy’ego (21368)
 21368,neonet-pl,LEGO® IDEAS 21368 Fistaszki: Buda Snoopy’Ego
 21368,planetaklockow-pl,LEGO 21368 Ideas Fistaszki: Buda Snoopy’ego
+21368,taniaksiazka-pl,LEGO Ideas Fistaszki: Buda Snoopy`ego 21368
 21370,mediamarkt-pl,Klocki LEGO Ideas 21370 E.T. the Extra-Terrestrial 21370 X
 21370,morele-pl,Lego Ideas E.T. the Extra-Terrestrial (21370)
 21370,neonet-pl,LEGO® IDEAS 21370 E.T. the Extra-Terrestrial
@@ -956,6 +997,7 @@ set_num,shop,name
 21584,morele-pl,Lego Minecraft Podróż przez portal Netheru i Kresu (21584)
 21584,neonet-pl,LEGO MINECRAFT 21584 Podróż przez portal netheru i kresu
 21584,planetaklockow-pl,LEGO 21584 Minecraft Podróż przez portal Netheru
+21584,taniaksiazka-pl,LEGO Minecraft Podróż przez portal Netheru i Kresu 21584
 21585,mediamarkt-pl,Klocki LEGO Minecraft 21585 - Farma kurczaków
 21585,morele-pl,Lego Minecraft Farma kurczaków (21585)
 21585,neonet-pl,LEGO MINECRAFT 21585 Farma kurczaków
@@ -987,6 +1029,7 @@ set_num,shop,name
 21590,morele-pl,Lego Minecraft Walka z witherem (21590)
 21590,neonet-pl,LEGO MINECRAFT 21590 Walka z Witherem
 21590,planetaklockow-pl,LEGO 21590 Minecraft Walka z Witherem
+21590,taniaksiazka-pl,LEGO Minecraft Walka z Witherem 21590
 21592,morele-pl,Lego Minecraft Atak kurzego jeźdźca na pustyni (21592)
 21592,neonet-pl,LEGO® MINECRAFT 21592 Atak kurzego jeźdźca na pustyni
 21592,planetaklockow-pl,LEGO 21592 Minecraft Atak Kurzego Jeźdźca na pustyni
@@ -1017,6 +1060,7 @@ set_num,shop,name
 21597,morele-pl,Lego Minecraft Stacja Ghasta (21597)
 21597,neonet-pl,LEGO® MINECRAFT 21597 Stacja Ghasta
 21597,planetaklockow-pl,LEGO 21597 Minecraft Stacja Ghasta
+21597,taniaksiazka-pl,LEGO Minecraft Stacja Ghasta 21597
 30331,morele-pl,Lego Minecraft Pojedynek w Netherze (30331)
 30333,mediamarkt-pl,Klocki LEGO DUPLOMy First Elephant 30333 Wielobarwny
 30342,morele-pl,Lego LEGO 30342 Lamborghini Huracn Super Trofeo EVO Worek foliowy / zapieczętowany
@@ -1184,10 +1228,12 @@ set_num,shop,name
 30713,morele-pl,Lego Bluey Wytworna restauracja z Bingo (30713)
 30713,planetaklockow-pl,LEGO 30713 Bluey Wytworna restauracja z Bingo
 30713,swiatksiazki-pl,LEGO BLUEY WYTWORNA RESTAURACJA Z BINGO 30713
+30714,taniaksiazka-pl,LEGO Creator Rudy kot 30714
 30715,morele-pl,Lego Creator Przyjęcie urodzinowe z uroczymi zwierzątkami (30715)
 30715,planetaklockow-pl,LEGO 30715 Creator Przyjęcie urodzinowe z uroczymi zwierzątkami
 30715,swiatksiazki-pl,LEGO Creator. Przyjęcie urodzinowe z uroczymi zwierzątkami 30715
 30715,taniaksiazka-pl,LEGO Creator Przyjęcie urodzinowe z uroczymi zwierzątkami 30715
+30716,taniaksiazka-pl,LEGO Creator Uroczy zajączek wielkanocny 30716
 30717,morele-pl,Lego Creator Śmieszny halloweenowy szkielet (30717)
 30717,planetaklockow-pl,LEGO 30717 Creator Śmieszny halloweenowy szkielet
 30717,swiatksiazki-pl,LEGO Creator Śmieszny Halloweenowy Szkielet 30717
@@ -1217,7 +1263,9 @@ set_num,shop,name
 30724,morele-pl,Lego Harry Potter Gabinet Dumbledore’a z Harrym Potterem (30724)
 30724,taniaksiazka-pl,LEGO Harry Potter TM Gabinet Dumbledore`a z Harrym Potterem 30724
 30725,morele-pl,Lego Marvel Spider-Man vs. Anti-Venom - Napad (30725)
+30725,taniaksiazka-pl,LEGO Super Heroes Spider-Man vs. Anti-Venom - Napad 30725
 30726,mediamarkt-pl,"Klocki LEGO 30726 - Batman, Bruce Wayne i Batsuit, 35 el., 7 lat Czarny"
+30726,taniaksiazka-pl,LEGO Super Heroes Batman™: Bruce Wayne™ i kostium Batmana™ 30726
 30727,morele-pl,Lego Star Wars Minimodel TIE Advanced™ (30727)
 30727,planetaklockow-pl,LEGO 30727 Star Wars Minimodel TIE Advanced
 30727,swiatksiazki-pl,LEGO Star Wars Minimodel TIE Advanced 30727
@@ -1238,6 +1286,7 @@ set_num,shop,name
 30730,taniaksiazka-pl,LEGO Pokémon Wyposażenie Trenera 30730
 30731,mediamarkt-pl,"Klocki LEGO 30731 - Animal Crossing, Tom Nook i balon z prezentem, 33 elementy Czarny"
 30731,planetaklockow-pl,LEGO 30731 Animal Crossing Tom Nook i latający prezent
+30731,taniaksiazka-pl,LEGO Animal Crossing Tom Nook i latający prezent 30731
 30732,mediamarkt-pl,"Klocki LEGO 30732 - Minecraft, Starcie przy ognisku Alex, 31 el., 6 lat Czarny"
 30732,morele-pl,Lego Minecraft Potyczka Alex przy ognisku (30732)
 30732,taniaksiazka-pl,LEGO Minecraft Potyczka Alex przy ognisku 30732
@@ -1250,6 +1299,7 @@ set_num,shop,name
 30735,mediamarkt-pl,Klocki LEGO Technic Hot rod 30735 Wielokolorowy
 30735,morele-pl,Lego Technic Hot rod (30735)
 30735,planetaklockow-pl,LEGO 30735 Technic Hot Rod
+30735,taniaksiazka-pl,LEGO Technic Hot rod 30735
 30736,mediamarkt-pl,Klocki LEGO Technic Biały Wodnosamolot - 30736 Czarny
 30736,planetaklockow-pl,LEGO 30736 Technic Biały wodnosamolot
 30736,swiatksiazki-pl,LEGO Biały wodnosamolot V29 30736
@@ -1281,11 +1331,13 @@ set_num,shop,name
 31134,morele-pl,Lego Creator Prom kosmiczny (31134)
 31134,neonet-pl,LEGO Creator 31134 Prom kosmiczny
 31134,planetaklockow-pl,LEGO 31134 Creator Prom kosmiczny
+31134,taniaksiazka-pl,LEGO Creator Prom kosmiczny 31134
 31135,mediamarkt-pl,Klocki LEGO Creator 3 w 1 - Motocykl vintage 31135
 31136,mediamarkt-pl,Klocki LEGO 31136 CREATOR EGZOTYCZNA PAPUGA Wielokolorowe
 31136,morele-pl,Lego Creator Egzotyczny papuga (31136)
 31136,neonet-pl,LEGO Creator 31136 Egzotyczna papuga
 31136,planetaklockow-pl,LEGO 31136 Creator Egzotyczna papuga
+31136,taniaksiazka-pl,LEGO Creator Egzotyczna papuga 31136
 31137,mediamarkt-pl,Klocki LEGO Creator 3 w 1 - Urocze psiaki 31137
 31137,morele-pl,Lego Creator Urocze psiaki (31137)
 31139,mediamarkt-pl,Klocki LEGO Creator 3 w 1 - Przytulny dom 31139
@@ -1293,6 +1345,7 @@ set_num,shop,name
 31140,morele-pl,Lego Creator Magiczny jednorożec (31140)
 31140,neonet-pl,LEGO Creator 31140 Magiczny jednorożec
 31140,planetaklockow-pl,LEGO 31140 Creator Magiczny jednorożec
+31140,taniaksiazka-pl,LEGO Creator Magiczny jednorożec 31140
 31141,mediamarkt-pl,Klocki LEGO Main Street Wielobarwny
 31141,morele-pl,Lego Creator 3 w 1 Główna ulica (31141)
 31141,neonet-pl,LEGO Creator 31141 Główna ulica
@@ -1336,6 +1389,7 @@ set_num,shop,name
 31161,morele-pl,Lego Creator Średniowieczny smok (31161)
 31161,neonet-pl,LEGO Creator 31161 Średniowieczny smok
 31161,planetaklockow-pl,LEGO 31161 Creator Średniowieczny smok
+31161,taniaksiazka-pl,LEGO Creator 3 w 1 Średniowieczny smok 31161
 31162,morele-pl,Lego Creator Uroczy króliczek (31162)
 31162,neonet-pl,LEGO Creator 31162 Uroczy króliczek
 31162,planetaklockow-pl,LEGO 31162 Creator Uroczy króliczek
@@ -1359,6 +1413,7 @@ set_num,shop,name
 31167,morele-pl,Lego Creator Nawiedzona rezydencja (31167)
 31167,neonet-pl,LEGO Creator 31167 Nawiedzona rezydencja
 31167,planetaklockow-pl,LEGO 31167 Creator Nawiedzona rezydencja
+31167,taniaksiazka-pl,LEGO Creator Nawiedzona rezydencja 31167
 31168,mediamarkt-pl,Klocki LEGO Creator 3w1 31168 - Średniowieczny zamek rycerzy konnych Wielobarwny
 31168,morele-pl,Lego Creator Średniowieczny zamek rycerzy konnych (31168)
 31168,neonet-pl,LEGO Creator 31168 Średniowieczny zamek rycerzy konnych
@@ -1414,9 +1469,11 @@ set_num,shop,name
 31217,mediamarkt-pl,Klocki LEGO Art 31217 - Kolekcja zwierząt — tygrys Wielobarwny
 31217,neonet-pl,LEGO Art 31217 Kolekcja zwierząt — tygrys
 31217,planetaklockow-pl,LEGO 31217 Art Kolekcja zwierząt - tygrys
+31217,taniaksiazka-pl,LEGO Art Kolekcja zwierząt - tygrys 31217
 31218,morele-pl,Lego ART Japoński krajobraz z kwitnącą wiśnią (31218)
 31218,neonet-pl,LEGO ART 31218 Japoński krajobraz z kwitnącą wiśnią
 31218,planetaklockow-pl,LEGO 31218 ART Japoński krajobraz z kwitnącą wiśnią
+31218,taniaksiazka-pl,LEGO ART Japoński krajobraz z kwitnącą wiśnią 31218
 31220,mediamarkt-pl,Klocki LEGO 31220 Art Claude Monet: Mostek nad Stawem Nenufarów - Model 3D Obrazu Wielokolorowy
 31220,morele-pl,Lego ART Claude Monet — Most nad stawem z liliami wodnymi (31220)
 31220,neonet-pl,LEGO® ART 31220 Claude Monet — Most nad stawem z liliami wodnymi
@@ -1433,6 +1490,7 @@ set_num,shop,name
 31377,morele-pl,Lego Creator Żółw i kwiat lilii wodnej (31377)
 31377,neonet-pl,LEGO CREATOR 31377 Żółw i kwiat lilii wodnej
 31377,planetaklockow-pl,LEGO 31377 Creator Żółw i kwiat lilii wodnej
+31377,taniaksiazka-pl,LEGO Creator Żółw i kwiat lilii wodnej 31377
 31379,mediamarkt-pl,Klocki LEGO Creator 3w1 31379 - Groźny dinozaur Wielokolorowy
 31379,morele-pl,Lego Creator Groźny dinozaur (31379)
 31379,neonet-pl,LEGO CREATOR 31379 Groźny dinozaur
@@ -1479,9 +1537,11 @@ set_num,shop,name
 31387,mediamarkt-pl,Klocki LEGO Creator 3w1 31387 - Legendarny Statek Piracki
 31387,morele-pl,Lego Creator Legendarny statek piracki (31387)
 31387,planetaklockow-pl,LEGO 31387 Creator Legendarny statek piracki
+31387,taniaksiazka-pl,LEGO Creator Legendarny statek piracki 31387
 31388,planetaklockow-pl,LEGO 31388 Creator Dzikie zwierzęta: Rodzina koali
 31389,neonet-pl,LEGO® CREATOR 31389 Kultowy diabelski młyn
 31389,planetaklockow-pl,LEGO 31389 Creator Kultowy diabelski młyn
+31389,taniaksiazka-pl,LEGO Creator Kultowy diabelski młyn 31389
 31390,mediamarkt-pl,Klocki LEGO Creator 3 W 1 31390 Dekoracyjny obraz z kwiatam Czarny
 31390,morele-pl,Lego Creator Dekoracyjny obraz z kwiatami (31390)
 31390,neonet-pl,LEGO® CREATOR 31390 Dekoracyjny obraz z kwiatami
@@ -1508,6 +1568,7 @@ set_num,shop,name
 40377,morele-pl,Lego BrickHeadz Kaczor Donald (40377)
 40378,mediamarkt-pl,Klocki LEGO 40378 BrickHeadz - Goofy i Pluto Wielokolorowy
 40378,morele-pl,Lego BrickHeadz Goofy i Pluto (40378)
+40379,morele-pl,Lego LEGO BrickHeadz 40379 Walentynkowy miś
 40382,morele-pl,Lego Okolicznościowe Zestaw urodzinowy (40382)
 40391,mediamarkt-pl,Klocki LEGO Star WarsBrick Sketches First Order Stormtrooper 40391 Wielobarwny
 40393,morele-pl,Lego LEGOLAND Szkoła pożarnicza w parku LEGOLAND (40393)
@@ -1516,14 +1577,20 @@ set_num,shop,name
 40411,mediamarkt-pl,"Klocki LEGO 40411 - Creative Fun 12 w 1, 240 szt., 7 lat"
 40411,morele-pl,Lego LEGO 40411 Letnia zabawa 12 w 1 2020 (240 elementów)
 40421,mediamarkt-pl,"Klocki LEGO 40421 BrickHeadz - Belle Bottom, Kevin i Bob Wielokolorowy"
+40421,morele-pl,"Lego BrickHeadz Belle Bottom, Kevin i Bob (40421)"
 40443,mediamarkt-pl,Klocki LEGO IconicBudgie Wielobarwny
 40448,mediamarkt-pl,Klocki LEGO IconicVintage Car 40448 Wielobarwny
-40460,mediamarkt-pl,Klocki LEGO 40460 RÓŻE Czerwony
+40456,morele-pl,Lego Brick Sketches Myszka Miki (40456)
+40457,morele-pl,Lego Brick Sketches Myszka Minnie (40457)
+40460,mediamarkt-pl,Klocki LEGO 40460 Roses
 40460,morele-pl,Lego Róże (120 elementów) Zestaw konstrukcyjny (40460)
 40460,neonet-pl,LEGO 40460 Róże
 40460,planetaklockow-pl,LEGO 40460 Róże
 40460,taniaksiazka-pl,LEGO Botanicals Róże 40460
+40461,morele-pl,Lego Exclusive Tulipany (40461)
+40462,morele-pl,Lego Exclusive Walentynkowy niedźwiedź brunatny (40462)
 40466,mediamarkt-pl,Klocki LEGO IconicChinese New Year Pandas 40466 Wielobarwny
+40469,morele-pl,Lego Creator Autoriksza (40469)
 40476,mediamarkt-pl,Klocki LEGO 40476 Disney - Daisy Duck Wielokolorowy
 40483,morele-pl,Lego Star Wars Miecz świetlny Luke’a Skywalkera™ (40483)
 40486,mediamarkt-pl,"Klocki LEGO 40486 ICONS, Mini But adidas Originals Superstar, 92 szt., 18 lat"
@@ -1535,8 +1602,9 @@ set_num,shop,name
 40497,morele-pl,Lego Holiday & Event Halloweenowa sowa (40497)
 40499,morele-pl,Lego Holiday & Event Sanie Świętego Mikołaja (40499)
 40499,planetaklockow-pl,LEGO 40499 Sanie Świętego Mikołaja
+40516,morele-pl,Lego Exclusive Każdy jest wspaniały (40516)
 40521,mediamarkt-pl,Klocki LEGO DisneyMini Disney The Haunted Mansion Wielobarwny
-40524,mediamarkt-pl,Klocki LEGO 40524 SŁONECZNIKI Żółty
+40524,mediamarkt-pl,Klocki LEGO Botanicals Słoneczniki 40524 Wielokolorowy
 40524,morele-pl,Lego Słoneczniki Zestaw konstrukcyjny (40524)
 40524,neonet-pl,LEGO 40524 Słoneczniki
 40524,planetaklockow-pl,LEGO 40524 Słoneczniki
@@ -1571,6 +1639,7 @@ set_num,shop,name
 40638,morele-pl,Lego Exclusive Ozdoba w kształcie serca (40638)
 40638,neonet-pl,LEGO 40638 Ozdoba w kształcie serca
 40638,planetaklockow-pl,LEGO 40638 Ozdoba w kształcie serca - LEGO Walentynki
+40638,taniaksiazka-pl,LEGO Iconic Ozdoba w kształcie serca 40638
 40639,morele-pl,Lego Ideas Ptasie gniazdo (40639)
 40640,mediamarkt-pl,Klocki LEGO Iconic Nutcracker Wielobarwny
 40643,mediamarkt-pl,Klocki LEGO Iconic40643 Wielobarwny
@@ -1617,6 +1686,7 @@ set_num,shop,name
 40744,planetaklockow-pl,LEGO 40744 Kolekcja ozdób świątecznych
 40746,morele-pl,Lego Exclusive Ciężarówka Świętego Mikołaja (40746)
 40746,planetaklockow-pl,LEGO 40746 Ciężarówka Świętego Mikołaja
+40746,taniaksiazka-pl,LEGO Iconic Ciężarówka Świętego Mikołaja 40746
 40747,mediamarkt-pl,Klocki LEGO 40747 ŻONKILE Żółty
 40747,morele-pl,Lego Icons Żonkile (40747)
 40747,neonet-pl,LEGO 40747 Żonkile
@@ -1644,6 +1714,7 @@ set_num,shop,name
 40806,morele-pl,Lego Star Wars Piernikowa maszyna krocząca AT-AT (40806)
 40806,neonet-pl,LEGO® Star Wars 40806 Piernikowa maszyna krocząca AT-AT™
 40806,planetaklockow-pl,LEGO 40806 Star Wars Piernikowa maszyna krocząca AT-AT
+40806,taniaksiazka-pl,LEGO Star Wars Piernikowa maszyna krocząca AT-AT™ 40806
 40807,morele-pl,Lego Exclusive Urodzinowe cyferki (40807)
 40807,neonet-pl,LEGO® ICONIC 40807 Urodzinowe cyferki
 40807,planetaklockow-pl,LEGO 40807 Iconic Urodzinowe cyferki
@@ -1658,6 +1729,7 @@ set_num,shop,name
 40809,morele-pl,Lego Exclusive Świąteczna chatka z piernika (40809)
 40809,neonet-pl,LEGO® 40809 Świąteczna chatka z piernika
 40809,planetaklockow-pl,LEGO 40809 Iconic Świąteczna chatka z piernika
+40809,taniaksiazka-pl,LEGO Iconic Świąteczna chatka z piernika 40809
 40811,mediamarkt-pl,"Klocki LEGO 40811, Ołtarz Zmarłych, 231 el., od 9 lat"
 40811,morele-pl,Lego Exclusive Ołtarz dla zmarłych (40811)
 40811,neonet-pl,LEGO® ICONIC 40811 Ołtarz dla zmarłych
@@ -1667,8 +1739,10 @@ set_num,shop,name
 40812,morele-pl,Lego Exclusive Ozdoby z bałwankami (40812)
 40812,neonet-pl,LEGO® 40812 Ozdoby z bałwankami
 40812,planetaklockow-pl,LEGO 40812 Iconic Ozdoby z bałwankami
+40812,taniaksiazka-pl,LEGO Iconic Ozdoby z bałwankami 40812
 40813,neonet-pl,LEGO ICONIC 40813 Japoński kot szczęścia
 40813,planetaklockow-pl,LEGO 40813 Icons Japoński kot szczęścia
+40813,taniaksiazka-pl,LEGO Iconic Japoński kot szczęścia 40813
 40814,morele-pl,Lego Exclusive Słoniątko na niebie (40814)
 40814,neonet-pl,LEGO® ICONIC 40814 Słoniątko na niebie
 40814,planetaklockow-pl,LEGO 40814 Iconic Słoniątko na niebie
@@ -1690,6 +1764,7 @@ set_num,shop,name
 40820,morele-pl,Lego Exclusive Powiększona minifigurka Świętego Mikołaja (40820)
 40820,neonet-pl,LEGO® 40820 Powiększona minifigurka Świętego Mikołaja
 40820,planetaklockow-pl,LEGO 40820 Iconic Powiększona minifigurka Świętego Mikołaja
+40820,taniaksiazka-pl,LEGO Iconic Powiększona minifigurka Świętego Mikołaja 40820
 40822,mediamarkt-pl,"Klocki LEGO 40822, Halloweenowy furgonetka, 177 el., 8 lat"
 40822,morele-pl,Lego Exclusive Dyniowy pickup (40822)
 40822,neonet-pl,LEGO® ICONIC 40822 Dyniowy pickup
@@ -1763,6 +1838,7 @@ set_num,shop,name
 41433,mediamarkt-pl,Klocki LEGO FriendsFriends Party Boat Toy Play Set Wielobarwny
 41439,mediamarkt-pl,Klocki LEGO Friends Samochód do pielęgnacji kotów 41439
 41439,morele-pl,Lego Friends Samochód do pielęgnacji kotów (41439)
+41442,morele-pl,Lego Friends Weterynaryjny łazik ratunkowy (41442)
 41443,mediamarkt-pl,Klocki LEGO Friends - Samochód elektryczny Olivii 41443
 41444,morele-pl,Lego Friends Ekologiczna kawiarnia w Heartlake City (41444)
 41445,morele-pl,Lego Friends Karetka weterynaryjna (41445)
@@ -1892,7 +1968,7 @@ set_num,shop,name
 41752,planetaklockow-pl,LEGO 41752 Friends Hydroplan ratowniczy
 41753,mediamarkt-pl,Klocki LEGO Friends Naleśnikarnia (41753)
 41753,neonet-pl,LEGO Friends 41753 Naleśnikarnia
-41754,mediamarkt-pl,Klocki LEGO 41754 FRIENDS POKÓJ LEO Wielokolorowe
+41754,mediamarkt-pl,Klocki LEGO Friends - Pokój Leo 41754
 41754,morele-pl,Lego Friends Pokój Leo (41754)
 41754,neonet-pl,LEGO Friends 41754 Pokój Leo
 41754,planetaklockow-pl,LEGO 41754 Friends Pokój Leo
@@ -2097,10 +2173,12 @@ set_num,shop,name
 42198,morele-pl,Lego Technic Samolot transportowy (42198)
 42198,neonet-pl,LEGO Technic 42198 Samolot transportowy
 42198,planetaklockow-pl,LEGO 42198 Technic Samolot transportowy
+42198,taniaksiazka-pl,LEGO Technic Samolot transportowy 42198
 42199,mediamarkt-pl,Klocki LEGO Technic Monster Jam DIGatron (42199) Wielokolorowy
 42199,morele-pl,Lego Technic Monster Jam™ DIGatron™ (42199)
 42199,neonet-pl,LEGO Technic 42199 Monster Jam DIGatron
 42199,planetaklockow-pl,LEGO 42199 Technic Monster Jam Digatron
+42199,taniaksiazka-pl,LEGO Technic Monster Jam™ DIGatron™ 42199
 42200,morele-pl,Lego Technic Monster Jam™ ThunderROARus™ (42200)
 42200,neonet-pl,LEGO Technic 42200 Monster Jam ThunderROARus
 42200,planetaklockow-pl,LEGO 42200 Technic Monster jam thunderroarus z napędem typu pull-back
@@ -2150,14 +2228,17 @@ set_num,shop,name
 42212,morele-pl,Lego Technic Ferrari FXX K (42212)
 42212,neonet-pl,LEGO Technic 42212 Ferrari FXX K
 42212,planetaklockow-pl,LEGO 42212 Technic Ferrari FXX K
+42212,taniaksiazka-pl,LEGO Technic Ferrari FXX K 42212
 42213,mediamarkt-pl,Klocki LEGO Technic 42213 - SUV Ford Bronco® Wielobarwny
 42213,morele-pl,Lego Technic SUV Ford Bronco® (42213)
 42213,neonet-pl,LEGO Technic 42213 SUV Ford Bronco®
 42213,planetaklockow-pl,LEGO 42213 Technic SUV Ford Bronco
+42213,taniaksiazka-pl,LEGO Technic SUV Ford Bronco 42213
 42214,mediamarkt-pl,Klocki LEGO Technic 42214 - Supersamochód Lamborghini Revuelto Wielobarwny
 42214,morele-pl,Lego Technic Supersamochód Lamborghini Revuelto (42214)
 42214,neonet-pl,LEGO Technic 42214 Supersamochód Lamborghini Revuelto
 42214,planetaklockow-pl,LEGO 42214 Technic Supersamochód Lamborghini Revuelto
+42214,taniaksiazka-pl,LEGO Technic Supersamochód Lamborghini Revuelto 42214
 42215,mediamarkt-pl,Klocki LEGO Technic 42215 - Koparka Volvo EC500 Hybrid Wielobarwny
 42215,morele-pl,Lego Technic Koparka Volvo EC500 Hybrid (42215)
 42215,neonet-pl,LEGO Technic 42215 Koparka Volvo ec500 hybrid
@@ -2167,11 +2248,13 @@ set_num,shop,name
 42218,morele-pl,Lego Technic Harwester kołowy John Deere 1470H (42218)
 42218,neonet-pl,LEGO TECHNIC 42218 Harwester kołowy john deere 1470h
 42218,planetaklockow-pl,LEGO 42218 Technic Harwester kołowy John Deere 1470H
+42218,taniaksiazka-pl,LEGO Technic Harwester kołowy John Deere 1470H 42218
 42219,mediamarkt-pl,Klocki LEGO Technic 42219 - Monster Jam™ Grave Digger™ Ogień i lód
 42219,morele-pl,Lego Technic Monster Jam Grave Digger Ogień i lód (42219)
 42219,neonet-pl,LEGO TECHNIC 42219 Monster jam™ grave digger™ ogień i lód
 42219,planetaklockow-pl,LEGO 42219 Technic Monster Jam Grave Digger Ogień i lód
 42219,swiatksiazki-pl,LEGO Technic Monster Jam Grave Digger Ogień i Lód 42219
+42219,taniaksiazka-pl,LEGO Technic Monster Jam™ Grave Digger™ Ogień i lód 42219
 42220,mediamarkt-pl,Klocki LEGO Technic 42220 - Monster Jam™ Sparkle Smash™ z napędem typu pull-back
 42220,morele-pl,Lego Technic Monster Jam Sparkle Smash z napędem pull-back (42220)
 42220,neonet-pl,LEGO TECHNIC 42220 Monster jam™ sparkle smash™ z napędem typu pul
@@ -2180,6 +2263,7 @@ set_num,shop,name
 42220,taniaksiazka-pl,LEGO Technic Monster Jam™ Sparkle Smash™ z napędem typu pull-back 42220
 42221,neonet-pl,LEGO TECHNIC 42221 Rakieta sls NASA artemis
 42221,planetaklockow-pl,LEGO 42221 Technic Rakieta SLS NASA Artemis
+42221,taniaksiazka-pl,LEGO Technic Rakieta SLS NASA Artemis 42221
 42222,mediamarkt-pl,Klocki LEGO Technic 42222 - Hipersamochód Bugatti Chiron Pur Sport
 42222,morele-pl,Lego Technic Hipersamochód Bugatti Chiron Pur Sport (42222)
 42222,planetaklockow-pl,LEGO 42222 Technic Hipersamochód Bugatti Chiron
@@ -2194,9 +2278,11 @@ set_num,shop,name
 42224,morele-pl,Lego Technic Samochód Porsche 911 GT3 R REXY AO Racing (42224)
 42224,neonet-pl,LEGO TECHNIC 42224 Samochód porsche 911 gt3 r rexy ao racing
 42224,planetaklockow-pl,LEGO 42224 Technic Samochód Porsche 911 GT3 R R
+42224,taniaksiazka-pl,LEGO Technic Samochód Porsche 911 GT3 R REXY AO Racing 42224
 42225,morele-pl,Lego Technic Żółty motocykl (42225)
 42225,neonet-pl,LEGO TECHNIC 42225 Żółty motocykl
 42225,planetaklockow-pl,LEGO 42225 Technic Żółty motocykl
+42225,taniaksiazka-pl,LEGO Technic Żółty motocykl 42225
 42226,mediamarkt-pl,Klocki LEGO Technic 42226 - Samochód wyścigowy BMW M4 GT3 EVO
 42226,morele-pl,Lego Technic Samochód wyścigowy BMW M4 GT3 EVO (42226)
 42226,neonet-pl,LEGO TECHNIC 42226 Samochód wyścigowy BMW M4 GT3 EVO
@@ -2208,7 +2294,7 @@ set_num,shop,name
 42227,planetaklockow-pl,LEGO 42227 Technic Suv Jeep Wrangler Rubicon
 42227,swiatksiazki-pl,LEGO Technic SUV Jeep Wrangler Rubicon V29 42227
 42227,taniaksiazka-pl,LEGO Technic SUV Jeep® Wrangler Rubicon 42227
-42228,morele-pl,Lego Technic Bolid McLaren MCL39 F1® (42228)
+42228,morele-pl,Lego Klocki Technic 42228 Bolid F1 McLaren MCL39
 42228,neonet-pl,LEGO® TECHNIC 42228 Bolid McLaren MCL39 F1®
 42228,planetaklockow-pl,LEGO 42228 Technic Bolid McLaren MCL39 F1
 42228,swiatksiazki-pl,LEGO Technic Bolid McLaren MCL39 F1 42228
@@ -2227,6 +2313,7 @@ set_num,shop,name
 42232,morele-pl,Lego Technic Koenigsegg Sadair's Spear Megacar (42232)
 42232,neonet-pl,LEGO® Technic 42232 Koenigsegg Sadair's Spear Megacar
 42232,planetaklockow-pl,LEGO 42232 Technic Koenigsegg Sadair's Spear Megacar
+42232,taniaksiazka-pl,LEGO Technic Koenigsegg Sadair's Spear Megacar 42232
 42233,mediamarkt-pl,"Klocki LEGO 42233 - Technic, Potężne maszyny, 44 el., 7 lat"
 42233,morele-pl,Lego Technic Potężne maszyny (42233)
 42233,planetaklockow-pl,LEGO 42233 Technic Potężne maszyny
@@ -2250,6 +2337,7 @@ set_num,shop,name
 42236,swiatksiazki-pl,LEGO Technic Warsztat tuningowy samochód Ford Mustang GT 42236
 42236,taniaksiazka-pl,LEGO Technic Warsztat tuningowy: samochód Ford Mustang GT 42236
 42238,planetaklockow-pl,LEGO 42238 Technic Motocykl Ducati Desmo450 MX Factory
+42238,taniaksiazka-pl,LEGO Technic Motocykl Ducati Desmo450 MX Factory 42238
 42239,mediamarkt-pl,"Klocki LEGO 42239 - Batman, Batmobile Tumbler, 719 szt., 12 lat Wielokolorowy"
 42239,morele-pl,Lego Batman Batmobile™ Tumbler (42239)
 42239,neonet-pl,LEGO® TECHNIC 42239 Batmobile™ Tumbler
@@ -2261,6 +2349,7 @@ set_num,shop,name
 42240,neonet-pl,LEGO® TECHNIC 42240 Bolid F1® Aston Martin Aramco AMR25
 42240,planetaklockow-pl,LEGO 42240 Technic Bolid F1 Aston Martin Aramco AMR25
 42240,swiatksiazki-pl,LEGO Technic Bolid F1 Aston Martin Aramco AMR25 42240
+42240,taniaksiazka-pl,LEGO Technic Bolid F1® Aston Martin Aramco AMR25 42240
 42603,neonet-pl,LEGO Friends 42603 Kamper z mobilnym obserwatorium gwiazd
 42603,planetaklockow-pl,LEGO 42603 Friends Kamper z mobilnym obserwatorium
 42605,neonet-pl,LEGO Friends 42605 Stacja kosmiczna i rakieta
@@ -2360,6 +2449,7 @@ set_num,shop,name
 42668,morele-pl,Lego Friends Kalendarz adwentowy na 2025 rok (42668)
 42668,neonet-pl,LEGO LEGO Friends 42668 Kalendarz adwentowy na 2025 rok
 42668,planetaklockow-pl,LEGO 42668 Friends Kalendarz adwentowy 2025
+42668,taniaksiazka-pl,LEGO Friends Kalendarz adwentowy na 2025 rok 42668
 42669,planetaklockow-pl,LEGO 42669 Friends Dom pszczelarzy i kwiatowy ogród
 42671,neonet-pl,LEGO Friends 42671 Zielona kawiarnia i kwiaciarnia
 42671,planetaklockow-pl,LEGO 42671 Friends Zielona kawiarnia i kwiaciarnia
@@ -2369,10 +2459,12 @@ set_num,shop,name
 42675,morele-pl,Lego Friends Jednorożcowa dostawa tortu (42675)
 42675,neonet-pl,LEGO FRIENDS 42675 Jednorożcowa dostawa tortu
 42675,planetaklockow-pl,LEGO 42675 Friends Jednorożcowa dostawa tortu
+42675,taniaksiazka-pl,LEGO Friends Jednorożcowa dostawa tortu 42675
 42676,mediamarkt-pl,"Klocki LEGO 42676 Wesoły dzień w park wodnym - 278 elementów, tworzywo sztuczne Czarny"
 42676,morele-pl,Lego Friends Frajda w parku wodnym (42676)
 42676,neonet-pl,LEGO® FRIENDS 42676 Frajda w parku wodnym
 42676,planetaklockow-pl,LEGO 42676 Friends Frajda w parku wodnym
+42676,taniaksiazka-pl,LEGO Friends Frajda w parku wodnym 42676
 42677,mediamarkt-pl,Klocki LEGO LEGO Friends 42677 - Piekarnia dla Psów z 2 Minilaleczkami i 4 Psami
 42677,morele-pl,Lego Friends Piekarnia z psimi przysmakami (42677)
 42677,neonet-pl,LEGO FRIENDS 42677 Piekarnia z psimi przysmakami
@@ -2389,37 +2481,47 @@ set_num,shop,name
 42679,taniaksiazka-pl,LEGO Friends Hotel dla królików w mieście Heartlake 42679
 42680,neonet-pl,LEGO FRIENDS 42680 Sklep spożywczy w mieście Heartlake
 42680,planetaklockow-pl,LEGO 42680 Friends Sklep spożywczy w mieście Heartlake
+42680,taniaksiazka-pl,LEGO Friends Sklep spożywczy w mieście Heartlake 42680
 42681,mediamarkt-pl,"Klocki LEGO 42681 - Friends, Przygodowa łódź aksolotla, 95 el., od 5 lat Czarny"
 42681,morele-pl,Lego Friends Przygoda na aksolotlowej łodzi (42681)
 42681,neonet-pl,LEGO FRIENDS 42681 Przygoda na aksolotlowej łodzi
 42681,planetaklockow-pl,LEGO 42681 Friends Przygoda na aksolotlowej łodzi
+42681,taniaksiazka-pl,LEGO Friends Przygoda na aksolotlowej łodzi 42681
 42682,mediamarkt-pl,"Klocki LEGO Glampingowy domek na łonie natury 42682 - Gra fabularna, Liczba elementów: 295 Wielokolorowy"
 42682,neonet-pl,LEGO® FRIENDS 42682 Domek na luksusowym kempingu
 42682,planetaklockow-pl,LEGO 42682 Friends Domek na luksusowym kempingu
+42682,taniaksiazka-pl,LEGO Friends Domek na luksusowym kempingu 42682
 42684,neonet-pl,LEGO FRIENDS 42684 Jednorożcowa kawiarnia
 42684,planetaklockow-pl,LEGO 42684 Friends Jednorożcowa kawiarnia
+42684,taniaksiazka-pl,LEGO Friends Jednorożcowa kawiarnia 42684
 42685,mediamarkt-pl,Klocki LEGO Friends 42685 - Pokaz mody w mieście Heartlake Wielokolorowy
 42685,planetaklockow-pl,LEGO 42685 Friends Pokaz mody w mieście Heartlake
+42685,taniaksiazka-pl,LEGO Friends Pokaz mody w mieście Heartlake 42685
 42686,mediamarkt-pl,Klocki LEGO Friends 42686 - Niezwykła sala zabaw Wielokolorowy
 42686,morele-pl,Lego Friends Niezwykła sala zabaw (42686)
 42686,neonet-pl,LEGO FRIENDS 42686 Niezwykła sala zabaw
 42686,planetaklockow-pl,LEGO 42686 Friends Niezwykła sala zabaw
 42686,taniaksiazka-pl,LEGO Friends Niezwykła sala zabaw 42686
+42687,mediamarkt-pl,Klocki LEGO 42687 Friends Rodzinny Dom Liann Domek dla lalek z 4 minifigurkami Wielokolorowy
 42687,planetaklockow-pl,LEGO 42687 Friends Dom rodzinny Liann
+42687,taniaksiazka-pl,LEGO Friends Dom rodzinny Liann 42687
 42688,morele-pl,Lego Friends Stadnina i szkółka jeździecka (42688)
 42688,neonet-pl,LEGO FRIENDS 42688 Stadnina i szkółka jeździecka
 42688,planetaklockow-pl,LEGO 42688 Friends Stadnina i szkółka jeździecka
+42688,taniaksiazka-pl,LEGO Friends Stadnina i szkółka jeździecka 42688
 42689,neonet-pl,LEGO FRIENDS 42689 Domek klubu przyjaciół z heartlake
 42689,planetaklockow-pl,LEGO 42689 Friends Domek klubu przyjaciół
+42689,taniaksiazka-pl,LEGO Friends Domek klubu przyjaciół z Heartlake 42689
 42690,morele-pl,Lego Friends Podwieczorek w lesie (42690)
 42690,neonet-pl,LEGO® FRIENDS 42690 Podwieczorek w lesie
 42690,planetaklockow-pl,LEGO 42690 Friends Podwieczorek w lesie
 42690,taniaksiazka-pl,LEGO Friends Podwieczorek w lesie 42690
 42691,planetaklockow-pl,LEGO 42691 Friends Restauracja z ogrodem
-42692,mediamarkt-pl,"Klocki LEGO 42692 - Friends, Wózek z lodami i balonami, 107 el., od 6 lat Czarny"
+42692,mediamarkt-pl,Klocki LEGO Friends Stoisko z lodami i balonami 42692
 42692,morele-pl,Lego Friends Stoisko z lodami i balonami (42692)
 42692,neonet-pl,LEGO FRIENDS 42692 Stoisko z lodami i balonami
 42692,planetaklockow-pl,LEGO 42692 Friends Stoisko z lodami i balonami
+42692,taniaksiazka-pl,LEGO Friends Stoisko z lodami i balonami 42692
 42693,mediamarkt-pl,Klocki LEGO Friends 42693 - Kreatywna Kwiaciarnia Czarny
 42693,neonet-pl,LEGO® FRIENDS 42693 Kreatywna kwiaciarnia
 42693,planetaklockow-pl,LEGO 42693 Friends Kreatywna kwiaciarnia
@@ -2431,6 +2533,7 @@ set_num,shop,name
 42695,morele-pl,Lego Friends Przyczepa z koniem i źrebaczkiem (42695)
 42695,neonet-pl,LEGO FRIENDS 42695 Przyczepa z koniem i źrebaczkiem
 42695,planetaklockow-pl,LEGO 42695 Friends Przyczepa z koniem i źrebaczkiem
+42695,taniaksiazka-pl,LEGO Friends Przyczepa z koniem i źrebaczkiem 42695
 42696,mediamarkt-pl,Klocki LEGO Friends 42696 - Lecznica dla zwierząt Wielokolorowy
 42696,morele-pl,Lego Friends Lecznica dla zwierząt (42696)
 42696,neonet-pl,LEGO FRIENDS 42696 Lecznica dla zwierząt
@@ -2440,12 +2543,15 @@ set_num,shop,name
 42697,morele-pl,Lego Friends Kreatywna walizka z domkiem dla lalek (42697)
 42697,neonet-pl,LEGO® FRIENDS 42697 Kreatywna walizka z domkiem dla lalek
 42697,planetaklockow-pl,LEGO 42697 Friends Kreatywna walizka z domkiem dla lalek
+42697,taniaksiazka-pl,LEGO Friends Kreatywna walizka z domkiem dla lalek 42697
 42698,mediamarkt-pl,Klocki LEGO Friends 42698 Kalendarz adwentowy na 2026 rok Wielokolorowy
 42698,morele-pl,Lego Friends Kalendarz adwentowy na 2026 rok (42698)
 42698,neonet-pl,LEGO® 42698 FRIENDS Kalendarz adwentowy 2026
 42698,planetaklockow-pl,LEGO 42698 Friends Kalendarz adwentowy na 2026 rok
+42698,taniaksiazka-pl,LEGO Friends Kalendarz adwentowy na 2026 rok 42698
 42699,neonet-pl,LEGO FRIENDS 42699 Domek na plaży z fokami
 42699,planetaklockow-pl,LEGO 42699 Friends Domek na plaży z fokami
+42699,taniaksiazka-pl,LEGO Friends Domek na plaży z fokami 42699
 42700,mediamarkt-pl,Klocki LEGO Friends 42700 - Cukierkowo-Babeczkowy Diabelski Młyn
 42700,morele-pl,Lego Friends Cukierkowo-babeczkowy diabelski młyn (42700)
 42700,neonet-pl,LEGO® FRIENDS 42700 Cukierkowo-babeczkowy diabelski młyn
@@ -2459,20 +2565,38 @@ set_num,shop,name
 42702,swiatksiazki-pl,LEGO Friends Wróżkowa Karuzela z kwiatami 42702
 42702,taniaksiazka-pl,LEGO Friends Wróżkowa karuzela z kwiatami 42702
 42703,planetaklockow-pl,LEGO 42703 Friends Syrenkowa kolejka górska
+42703,taniaksiazka-pl,LEGO Friends Syrenkowa kolejka górska 42703
 42704,neonet-pl,LEGO® FRIENDS 42704 Grand Hotel w mieście Heartlake
 42704,planetaklockow-pl,LEGO 42704 Friends Grand Hotel w Mieście Heartlake
+42704,taniaksiazka-pl,LEGO Friends Grand Hotel w mieście Heartlake 42704
 42705,mediamarkt-pl,Klocki LEGO Friends 42705 - Jesienna Leśna Chatka
 42705,neonet-pl,LEGO® FRIENDS 42705 Jesienna leśna chatka
 42705,planetaklockow-pl,LEGO 42705 Friends Jesienna leśna chatka
+42705,taniaksiazka-pl,LEGO Friends Jesienna leśna chatka 42705
+42706,morele-pl,Lego Friends Plac zabaw dla małych pand (42706)
+42708,morele-pl,Lego Friends Króliczkowy piknik wiosenny (42708)
+42709,morele-pl,Lego Friends Centrum zabawy i pielęgnacji dla zwierząt (42709)
+42711,morele-pl,Lego Friends Sklep z torebkami i dodatkami (42711)
+42712,morele-pl,Lego Friends Pokaz psiej mody (42712)
+42713,morele-pl,Lego Friends Pączkowy food truck (42713)
+42714,morele-pl,Lego Friends Urodzinowa babeczka (42714)
+42715,morele-pl,Lego City Sklep z cukierkami i czekoladą w Heartlake (42715)
+42718,morele-pl,Lego Friends Imprezowy autobus przyjaciół (42718)
+42719,morele-pl,Lego Friends Galeria handlowa Heartlake City (42719)
+42726,morele-pl,Lego Friends Urodzinowa nocowanka (42726)
+42728,morele-pl,Lego Friends Szkoła sztuki i projektowania w Heartlake (42728)
 43011,neonet-pl,LEGO® EDITIONS 43011 Lionel Messi — piłkarskie momenty
 43011,planetaklockow-pl,LEGO 43011 Editions Lionel Messi - piłkarskie momenty
+43011,taniaksiazka-pl,LEGO Editions Lionel Messi — piłkarskie momenty 43011
 43012,mediamarkt-pl,Klocki LEGO Editions 43012 - Cristiano Ronaldo - piłkarskie momenty Wielokolorowy
 43012,morele-pl,Lego Editions Cristiano Ronaldo — piłkarskie momenty (43012)
 43012,neonet-pl,LEGO® EDITIONS 43012 Cristiano Ronaldo — piłkarskie momenty
 43012,planetaklockow-pl,LEGO 43012 Editions Cristiano Ronaldo - piłkarskie momenty
+43012,taniaksiazka-pl,LEGO Editions Cristiano Ronaldo — piłkarskie momenty 43012
 43013,mediamarkt-pl,Klocki LEGO Editions Kylian Mbappé - piłkarskie momenty 43013 Wielokolorowy
 43013,neonet-pl,LEGO® EDITIONS 43013 Kylian Mbappé — piłkarskie momenty
 43013,planetaklockow-pl,LEGO 43013 Editions Kylian Mbappé - piłkarskie momenty
+43013,taniaksiazka-pl,LEGO Editions Kylian Mbappé — piłkarskie momenty 43013
 43014,mediamarkt-pl,Klocki LEGO Editions Scuderia Ferrari HP: Kask Charlesa Leclerca - Kask F1 43014 czerwono-biały
 43014,morele-pl,Lego Editions Kask Charles Leclerc Scuderia Ferrari HP (43014)
 43014,neonet-pl,LEGO® EDITIONS 43014 Kask Charles Leclerc Scuderia Ferrari HP
@@ -2540,6 +2664,7 @@ set_num,shop,name
 43028,taniaksiazka-pl,LEGO Editions Płyta winylowa Olivii Rodrigo 43028
 43029,neonet-pl,LEGO® EDITIONS 43029 Księżyc z koncertu Olivii Rodrigo
 43029,planetaklockow-pl,LEGO 43029 Editions Księżyc z koncertu Olivii Rodrigo
+43029,taniaksiazka-pl,LEGO Editions Księżyc z koncertu Olivii Rodrigo 43029
 43030,mediamarkt-pl,Klocki LEGO 43030A Editions Music
 43030,morele-pl,Lego Editions Skrytka Olivii Rodrigo (43030)
 43030,neonet-pl,LEGO® EDITIONS 43030 Skrytka Olivii Rodrigo
@@ -2630,6 +2755,7 @@ set_num,shop,name
 43217,morele-pl,Lego Disney Dom z bajki „Odlot” (43217)
 43217,neonet-pl,LEGO Disney i Pixar 43217 Dom z bajki „Odlot”
 43217,planetaklockow-pl,LEGO 43217 Disney Dom z filmu „Odlot”
+43217,taniaksiazka-pl,"LEGO Disney Dom z bajki ""Odlot"" 43217"
 43218,morele-pl,Lego Disney Magiczna karuzela Anny i Elzy (43218)
 43219,mediamarkt-pl,Klocki LEGO Disney Kreatywne zamki księżniczek Disneya (43219)
 43219,planetaklockow-pl,LEGO 43219 Disney Kreatywne zamki księżniczek Disneya
@@ -2701,6 +2827,7 @@ set_num,shop,name
 43264,morele-pl,Lego Disney Toy Story — Okolicznościowy pociąg i Pan Sterowany (43264)
 43264,neonet-pl,LEGO Disney 43264 Toy Story — okolicznościowy pociąg i pan sterow
 43264,planetaklockow-pl,LEGO 43264 Disney Toy Story - Okolicznościowy pociąg i Pan Sterowany
+43264,taniaksiazka-pl,LEGO Disney Toy Story - Okolicznościowy pociąg i Pan Sterowany 43264
 43265,morele-pl,Lego Disney Kraina lodu — Zamek w Arendelle (43265)
 43265,neonet-pl,LEGO Disney Princess 43265 Kraina lodu – Zamek w Arendelle
 43265,planetaklockow-pl,LEGO 43265 Disney Princess Kraina lodu - zamek w Arendelle
@@ -2738,6 +2865,7 @@ set_num,shop,name
 43279,morele-pl,Lego Disney WALL-E i EWA (43279)
 43279,neonet-pl,LEGO Disney 43279 WALL-E i Ewa
 43279,planetaklockow-pl,LEGO 43279 Disney WALL-E i EWA
+43279,taniaksiazka-pl,LEGO Disney WALL-E i EWA 43279
 43280,mediamarkt-pl,Klocki LEGO Disney 43280 - Zabawa Na Plaży z Lilo i Stitchem Wielokolorowy
 43280,morele-pl,Lego Disney Zabawa na plaży z Lilo i Stitchem (43280)
 43280,neonet-pl,LEGO® DISNEY 43280 Zabawa na plaży z Lilo i Stitchem
@@ -2745,6 +2873,7 @@ set_num,shop,name
 43280,taniaksiazka-pl,LEGO Disney Classic Zabawa na plaży z Lilo i Stitchem 43280
 43281,neonet-pl,LEGO DISNEY 43281 Lodowy zamek Elzy i śnieżna przejażdżka
 43281,planetaklockow-pl,LEGO 43281 Disney Princess Lodowy zamek Elzy i śnieżna przejażdżka
+43281,taniaksiazka-pl,LEGO Disney Princess Lodowy zamek Elzy i śnieżna przejażdżka 43281
 43282,morele-pl,Lego Disney Vaiana 2 Wiejska chatka i łódź (43282)
 43282,neonet-pl,LEGO® DISNEY 43282 Wiejska chatka i łódź
 43282,planetaklockow-pl,LEGO 43282 Disney Animation Wiejska chatka i łódź
@@ -2753,6 +2882,7 @@ set_num,shop,name
 43283,mediamarkt-pl,Klocki LEGO Disney 43283 - Zamek Kopciuszka i Jej Zwierzęcych Przyjaciół Czarny
 43283,neonet-pl,LEGO® DISNEY 43283 Zamek Kopciuszka i jej zwierzęcych przyjaciół
 43283,planetaklockow-pl,LEGO 43283 Disney Animation Zamek Kopciuszka i jej zwierzęcych przyjaciół
+43283,taniaksiazka-pl,LEGO Disney Princess Zamek Kopciuszka i jej zwierzęcych przyjaciół 43283
 43284,mediamarkt-pl,"Klocki LEGO 43284 - Księżniczki Disney, Mini Anna i Elsa, 65 el., 5 lat Czarny"
 43284,morele-pl,Lego Disney Mała Anna i Elza (43284)
 43284,neonet-pl,LEGO DISNEY 43284 Mała Anna i Elza
@@ -2795,6 +2925,7 @@ set_num,shop,name
 43291,morele-pl,Lego Disney Mała Bella i Tiana z zamkiem (43291)
 43291,neonet-pl,LEGO DISNEY 43291 Mała Bella i Tiana z zamkiem
 43291,planetaklockow-pl,LEGO 43291 Disney Princess Mała Bella i Tiana z zamkiem
+43291,taniaksiazka-pl,LEGO Disney Princess Mała Bella i Tiana z zamkiem 43291
 43292,mediamarkt-pl,Klocki LEGO Disney 43292 - Pua
 43292,morele-pl,Lego Disney Pua (43292)
 43292,neonet-pl,LEGO® DISNEY 43292 Pua
@@ -2832,6 +2963,7 @@ set_num,shop,name
 43298,morele-pl,Lego Disney Kalendarz adwentowy na 2026 rok (43298)
 43298,neonet-pl,LEGO® 43298 DISNEY PRINCESS Kalendarz adwentowy 2026
 43298,planetaklockow-pl,LEGO 43298 Disney Animation Kalendarz adwentowy na 2026 rok
+43298,taniaksiazka-pl,LEGO Disney Princess Kalendarz adwentowy na 2026 rok 43298
 43299,mediamarkt-pl,Klocki LEGO Disney 43299 - Królewska Łódź Weselna Arielki
 43299,neonet-pl,LEGO® DISNEY 43299 Królewska łódź weselna Arielki
 43299,planetaklockow-pl,LEGO 43299 Disney Animation Królewska łódź weselna Arielki
@@ -2888,6 +3020,7 @@ set_num,shop,name
 60265,mediamarkt-pl,Klocki LEGO City - Baza badaczy oceanu 60265
 60266,morele-pl,Lego City Statek badaczy oceanu (60266)
 60268,morele-pl,Lego City Kalendarz adwentowy (60268)
+60270,morele-pl,Lego City Policyjny zestaw klocków (60270)
 60271,mediamarkt-pl,Klocki LEGO CityCity TownMain Square Wielobarwny
 60275,mediamarkt-pl,Klocki LEGO City Helikopter policyjny 60275
 60275,morele-pl,Lego City Helikopter policyjny (60275)
@@ -3052,6 +3185,7 @@ set_num,shop,name
 60411,morele-pl,Lego City Strażacki helikopter ratunkowy (60411)
 60411,neonet-pl,LEGO City 60411 Strażacki helikopter ratunkowy
 60411,planetaklockow-pl,LEGO 60411 City Strażacki helikopter ratunkowy
+60411,taniaksiazka-pl,LEGO City Strażacki helikopter ratunkowy 60411
 60413,mediamarkt-pl,Klocki LEGO City Strażacki samolot ratunkowy (60413)
 60413,planetaklockow-pl,LEGO 60413 City Strażacki samolot ratunkowy
 60414,mediamarkt-pl,Klocki LEGO REMIZA STRA¯ACKA Z WOZEM STRA¯ACKIM Wielokolorowe
@@ -3079,6 +3213,7 @@ set_num,shop,name
 60430,morele-pl,Lego City Statek międzygwiezdny (60430)
 60430,neonet-pl,LEGO City 60430 Statek międzygwiezdny
 60430,planetaklockow-pl,LEGO 60430 City Statek międzygwiezdny
+60430,taniaksiazka-pl,LEGO City Statek międzygwiezdny 60430
 60431,morele-pl,Lego City Kosmiczny łazik i badanie życia w kosmosie (60431)
 60433,morele-pl,Lego City Modułowa stacja kosmiczna (60433)
 60433,neonet-pl,LEGO City 60433 Modułowa stacja kosmiczna
@@ -3094,10 +3229,12 @@ set_num,shop,name
 60442,morele-pl,Lego City Formuła 1 F1® Kierowca i bolid McLaren (60442)
 60442,neonet-pl,LEGO City 60442 Samochód wyścigowy McLaren
 60442,planetaklockow-pl,LEGO 60442 City F1 Kierowca i bolid McLaren
+60442,taniaksiazka-pl,LEGO City F1® Kierowca i bolid McLaren 60442
 60443,mediamarkt-pl,Klocki LEGO City F1 Pit stop i mechanicy z bolidem Ferrari (60443) Wielokolorowy
 60443,morele-pl,Lego City Formula 1 F1® Pit stop i mechanicy z bolidem Ferrari (60443)
 60443,neonet-pl,LEGO City 60443 Pit-Stop z Ferrari
 60443,planetaklockow-pl,LEGO 60443 City F1 Pit stop i mechanicy z bolidem Ferrari
+60443,taniaksiazka-pl,LEGO City F1® Pit stop i mechanicy z bolidem Ferrari 60443
 60444,mediamarkt-pl,Klocki LEGO CityF1 Garage & Mercedes-AMG & Alpine Cars Wielobarwny
 60444,planetaklockow-pl,LEGO 60444 City F1 Garaż i bolidy Mercedes-AMG i Alpine
 60445,mediamarkt-pl,Klocki LEGO CityF1 Truck with RB20 & AMR24 F1 Cars Wielobarwny
@@ -3154,6 +3291,7 @@ set_num,shop,name
 60466,morele-pl,Lego City Żółty buldożer (60466)
 60466,neonet-pl,LEGO City 60466 Żółty buldożer z ładowarką
 60466,planetaklockow-pl,LEGO 60466 City Żółty buldożer
+60466,taniaksiazka-pl,LEGO City Żółty buldożer 60466
 60469,mediamarkt-pl,Klocki LEGO City 60469 - Centralny dworzec kolejowy Wielobarwny
 60469,morele-pl,Lego City Centralny dworzec kolejowy (60469)
 60469,neonet-pl,LEGO City 60469 Centralny dworzec kolejowy
@@ -3232,9 +3370,11 @@ set_num,shop,name
 60490,morele-pl,Lego City Pług śnieżny (60490)
 60490,neonet-pl,LEGO CITY 60490 Pług śnieżny
 60490,planetaklockow-pl,LEGO 60490 City Pług śnieżny
+60490,taniaksiazka-pl,LEGO City Pług śnieżny 60490
 60491,mediamarkt-pl,Klocki LEGO City 60491 - Laweta dla motocykli
 60491,morele-pl,Lego City Laweta dla motocykli (60491)
 60491,planetaklockow-pl,LEGO 60491 City Laweta dla motocykli
+60491,taniaksiazka-pl,LEGO City Laweta dla motocykli 60491
 60492,mediamarkt-pl,Klocki LEGO City 60492 - Samolot pasażerski Czarny
 60492,morele-pl,Lego City Samolot pasażerski (60492)
 60492,neonet-pl,LEGO® CITY 60492 Samolot pasażerski
@@ -3262,6 +3402,7 @@ set_num,shop,name
 60497,morele-pl,Lego City Automatyczna myjnia samochodowa (60497)
 60497,neonet-pl,LEGO® CITY 60497 Automatyczna myjnia samochodowa
 60497,planetaklockow-pl,LEGO 60497 City Automatyczna myjnia samochodowa
+60497,taniaksiazka-pl,LEGO City Automatyczna myjnia samochodowa 60497
 60498,mediamarkt-pl,Klocki LEGO City 60498 - Traktor
 60498,morele-pl,Lego City Traktor (60498)
 60498,neonet-pl,LEGO CITY 60498 Traktor
@@ -3290,6 +3431,7 @@ set_num,shop,name
 60504,morele-pl,Lego City Łódź ratunkowa i helikopter straży przybrzeżnej (60504)
 60504,neonet-pl,LEGO CITY 60504 Łódź ratunkowa i helikopter straży przybrzeżnej
 60504,planetaklockow-pl,LEGO 60504 City Łódź ratunkowa i helikopter
+60504,taniaksiazka-pl,LEGO City Łódź ratunkowa i helikopter straży przybrzeżnej 60504
 60505,mediamarkt-pl,"Klocki LEGO City 60505 - Zestaw z samolotem, ciężarówką serwisową i poduszkowcem Wielokolorowy"
 60505,morele-pl,"Lego City Zestaw z samolotem, ciężarówką serwisową i poduszkowcem (60505)"
 60505,neonet-pl,"LEGO CITY 60505 Zestaw z samolotem, ciężarówką serwisową i podusz"
@@ -3306,7 +3448,9 @@ set_num,shop,name
 60508,morele-pl,Lego City Napad na policyjny pociąg (60508)
 60508,neonet-pl,LEGO CITY 60508 Napad na policyjny pociąg
 60508,planetaklockow-pl,LEGO 60508 City Napad na policyjny pociąg
+60508,taniaksiazka-pl,LEGO City Napad na policyjny pociąg 60508
 60510,planetaklockow-pl,LEGO 60510 City Kalendarz adwentowy na 2026 rok
+60510,taniaksiazka-pl,LEGO City Kalendarz adwentowy na 2026 rok 60510
 60511,mediamarkt-pl,Klocki LEGO City 60511 - Retro Pociąg z Lokomotywą Parową
 60511,morele-pl,Lego City Retro pociąg z lokomotywą parową (60511)
 60511,neonet-pl,LEGO® CITY 60511 Retro pociąg z lokomotywą parową
@@ -3344,6 +3488,7 @@ set_num,shop,name
 71048,neonet-pl,LEGO 71048 Minifigures seria 27
 71049,mediamarkt-pl,Klocki LEGO MinifiguresF1 Collectible Race Cars Wielobarwny
 71050,morele-pl,Lego Minifigures Spider-Man: Poprzez multiwersum 36 szt. (71050)
+71050,taniaksiazka-pl,LEGO Minifigures Spider-Man: Poprzez multiwersum 71050
 71051,mediamarkt-pl,Torba LEGO LZGOBOX71051
 71051,morele-pl,Lego Minifigurki Seria 28 — Zwierzęta 12 szt. (71051)
 71051,neonet-pl,LEGO MINIFIGURES 71051 seria 28 — zwierzęta
@@ -3353,6 +3498,7 @@ set_num,shop,name
 71052,morele-pl,Lego Minifigurki Seria 29 12 szt. (71052)
 71052,neonet-pl,LEGO® MINIFIGURES 71052 Seria 29
 71052,planetaklockow-pl,LEGO 71052 Minifigures Seria 29 - Komplet 12 sztuk
+71052,taniaksiazka-pl,LEGO® Minifigures Seria 29 71052
 71053,mediamarkt-pl,Klocki LEGO Minifigurki 71053 Seria Shrek 1szt. Wielokolorowy
 71053,morele-pl,Lego Minifigurki Seria Shrek - Wróżka Chrzestna (71053)
 71053,neonet-pl,LEGO® 71053 Minifigures Seria Shrek 110
@@ -3495,6 +3641,7 @@ set_num,shop,name
 71491,morele-pl,Lego DREAMZzz Samochód wyścigowy Mateo i Z-Bloba (71491)
 71491,neonet-pl,LEGO DREAMZzz 71491 Samochód wyścigowy Mateo i Z-bloba
 71491,planetaklockow-pl,LEGO 71491 Dreamzzz Samochód wyścigowy Mateo i Z-Bloba
+71491,taniaksiazka-pl,LEGO DREAMZzz Samochód wyścigowy Mateo i Z-Bloba 71491
 71492,morele-pl,Lego DREAMZzz Ognisty kameleon Mateo (71492)
 71492,neonet-pl,LEGO Dreamzzz 71492 Ognisty kameleon Mateo
 71492,planetaklockow-pl,LEGO 71492 Dreamzzz Ognisty kameleon Mateo
@@ -3509,23 +3656,29 @@ set_num,shop,name
 71499,morele-pl,Lego DREAMZzz Sprayowa ciężarówka Mateo (71499)
 71499,neonet-pl,LEGO Dreamzzz 71499 Sprayowa ciężarówka Mateo
 71499,planetaklockow-pl,LEGO 71499 Dreamzzz Sprayowa ciężarówka Mateo
+71499,taniaksiazka-pl,LEGO DREAMZzz Sprayowa ciężarówka Mateo 71499
 71500,neonet-pl,LEGO Dreamzzz 71500 Koszmarny rekinokręt podwodny
 71500,planetaklockow-pl,LEGO 71500 DREAMZzz Koszmarny Rekinokręt podwodny
 71508,neonet-pl,LEGO DREAMZZZ 71508 Lisi mech-strażnik
 71508,planetaklockow-pl,LEGO 71508 DREAMZzz Lisi mech-strażnik
+71508,taniaksiazka-pl,LEGO DREAMZzz Lisi mech-strażnik 71508
 71512,mediamarkt-pl,Klocki LEGO DREAMZzz 71512 - Krokodylołódź podwodna Wielokolorowy
 71512,morele-pl,Lego DREAMZzz Krokodylołódź podwodna (71512)
 71512,neonet-pl,LEGO DREAMZZZ 71512 Krokodylołódź podwodna
 71512,planetaklockow-pl,LEGO 71512 DREAMZzz Krokodylołódź podwodna
+71512,taniaksiazka-pl,LEGO DREAMZzz Krokodylołódź podwodna 71512
 71513,mediamarkt-pl,Klocki LEGO DREAMZzz 71513 - Koszmarna skorpionowa koparka Wielokolorowy
 71513,morele-pl,Lego DREAMZzz Koszmarna skorpionowa koparka (71513)
 71513,planetaklockow-pl,LEGO 71513 DREAMZzz Koszmarna skorpionowa koparka
+71513,taniaksiazka-pl,LEGO DREAMZzz Koszmarna skorpionowa koparka 71513
 71514,mediamarkt-pl,Klocki LEGO DREAMZzz 71514 - Dinostatek kosmiczny Wielokolorowy
 71514,morele-pl,Lego DREAMZzz Dinostatek kosmiczny (71514)
 71514,neonet-pl,LEGO DREAMZZZ 71514 Dinostatek kosmiczny
 71514,planetaklockow-pl,LEGO 71514 DREAMZzz Dinostatek kosmiczny
 71514,swiatksiazki-pl,LEGO Dreamzzz Dinostatek kosmiczny 71514
+71514,taniaksiazka-pl,LEGO DREAMZzz Dinostatek kosmiczny 71514
 71515,planetaklockow-pl,LEGO 71515 DREAMZzz Rekinoczołg tygrysi
+71515,taniaksiazka-pl,LEGO DREAMZzz Rekinoczołg tygrysi 71515
 71700,mediamarkt-pl,Klocki LEGO Ninjago - Dżunglowy ścigacz LEGO-71700
 71702,morele-pl,Lego Ninjago Złota zbroja (71702)
 71706,morele-pl,Lego Ninjago Samochód Cole'a (71706)
@@ -3702,13 +3855,16 @@ set_num,shop,name
 71854,morele-pl,Lego Ninjago Mech specjalny Cole’a i Zane w smoczej zbroi (71854)
 71854,neonet-pl,LEGO NINJAGO 71854 Mech specjalny Cole’a i Zane w smoczej zbroi
 71854,planetaklockow-pl,LEGO 71854 Ninjago Mech specjalny Cole’a i Zane w smoczej zbroi
+71854,taniaksiazka-pl,LEGO Ninjago Mech specjalny Cole'a i Zane w smoczej zbroi 71854
 71856,mediamarkt-pl,Klocki LEGO Ninjago 71856 - Wielofunkcyjny samochód Jaya Wielokolorowy
 71856,morele-pl,Lego Ninjago Wielofunkcyjny samochód Jaya (71856)
 71856,neonet-pl,LEGO NINJAGO 71856 Wielofunkcyjny samochód Jaya
 71856,planetaklockow-pl,LEGO 71856 Ninjago Wielofunkcyjny samochód Jaya
+71856,taniaksiazka-pl,LEGO Ninjago Wielofunkcyjny samochód Jaya 71856
 71857,mediamarkt-pl,Klocki LEGO Ninjago 71857 - Bitwa ninja: domek na drzewie z pojazdami Wielokolorowy
 71857,neonet-pl,LEGO NINJAGO 71857 Bitwa ninja: domek na drzewie z pojazdami
 71857,planetaklockow-pl,LEGO 71857 Ninjago Bitwa ninja: domek na drzewie
+71857,taniaksiazka-pl,LEGO Ninjago Bitwa ninja: domek na drzewie z pojazdami 71857
 71858,mediamarkt-pl,Klocki LEGO 71858 NINJAGO® Kuźnia Czterech Broni: Zestaw konstrukcyjny na 15. Rocznicę Wielokolorowy
 71858,morele-pl,Lego Ninjago Kuźnia Cztery Bronie — 15-lecie (71858)
 71858,neonet-pl,LEGO NINJAGO 71858 Kuźnia cztery bronie — 15-lecie
@@ -3718,10 +3874,12 @@ set_num,shop,name
 71859,mediamarkt-pl,Klocki LEGO Ninjago 71859 - Smok życia Wielokolorowy
 71859,neonet-pl,LEGO NINJAGO 71859 Smok życia
 71859,planetaklockow-pl,LEGO 71859 Ninjago Smok życia
+71859,taniaksiazka-pl,LEGO Ninjago Smok życia 71859
 71860,mediamarkt-pl,Klocki LEGO 71860 NINJAGO® Tytaniczny Mech Lloyda: 15. Rocznica Ruchomy Mech Wielokolorowy
 71860,morele-pl,Lego Ninjago Tytanowy mech Lloyda — 15. rocznica (71860)
 71860,neonet-pl,LEGO NINJAGO 71860 Tytanowy mech Lloyda — 15. rocznica
 71860,planetaklockow-pl,LEGO 71860 Ninjago Tytanowy Mech Lloyda - 15. Rocznica
+71860,taniaksiazka-pl,LEGO Ninjago Tytanowy mech Lloyda - 15. rocznica 71860
 71861,planetaklockow-pl,LEGO 71861 Ninjago Stare miasto - 15-lecie
 71862,mediamarkt-pl,"Klocki LEGO 71862 - NINJAGO, Bitewny mech smoka Lloyda, 81 el. Wielokolorowy"
 71862,morele-pl,Lego Ninjago Smoczy mech Lloyda — zestaw bitewny (71862)
@@ -3730,6 +3888,7 @@ set_num,shop,name
 71862,taniaksiazka-pl,LEGO NINJAGO Smoczy mech Lloyda — zestaw bitewny 71862
 71863,neonet-pl,LEGO® NINJAGO 71863 Zilvar i smocza bestia Grimtak
 71863,planetaklockow-pl,LEGO 71863 Ninjago Zilvar i smocza bestia Grimtak
+71863,taniaksiazka-pl,LEGO NINJAGO Zilvar i smocza bestia Grimtak 71863
 71864,mediamarkt-pl,Klocki LEGO 71864 Ninjago Czarny
 71864,morele-pl,Lego Ninjago Wielofunkcyjne pojazdy Kaia i Cole’a (71864)
 71864,neonet-pl,LEGO® NINJAGO 71864 Wielofunkcyjne pojazdy Kaia i Cole’a
@@ -3756,6 +3915,7 @@ set_num,shop,name
 71868,taniaksiazka-pl,LEGO NINJAGO Transformujący smoczy mech Wyldfyre 71868
 71869,neonet-pl,LEGO® NINJAGO 71869 Perła Lądu
 71869,planetaklockow-pl,LEGO 71869 Ninjago Perła Lądu
+71869,taniaksiazka-pl,LEGO NINJAGO Perła Lądu 71869
 71870,mediamarkt-pl,Klocki LEGO Ninjago 71870 - Bliźniacze Tytanowe Mechy
 71870,morele-pl,Lego Ninjago Bliźniacze tytanowe mechy (71870)
 71870,neonet-pl,LEGO® NINJAGO 71870 Bliźniacze tytanowe mechy
@@ -3797,14 +3957,17 @@ set_num,shop,name
 72039,planetaklockow-pl,LEGO 72039 Super Mario Mario Kart - Bowser i jego zamek
 72040,neonet-pl,LEGO Super Mario 72040 Captain Toad i obóz
 72040,planetaklockow-pl,LEGO 72040 Super Mario Captain Toad i obóz
+72040,taniaksiazka-pl,LEGO Super Mario Captain Toad i obóz 72040
 72041,planetaklockow-pl,LEGO 72041 Super Mario Toad i domówka
 72042,morele-pl,Lego Super Mario Prince Florian i Castle Bowser (72042)
 72043,morele-pl,Lego Super Mario Mario Kart™ — Interaktywna figurka LEGO® Mario™ i Standard Kart (72043)
 72043,neonet-pl,LEGO Super Mario 72043 Mario Kart™ Interaktywna figurkaMario i Standard Kart
 72043,planetaklockow-pl,LEGO 72043 Super Mario Mario Kart - Interaktywna figurka LEGO Mario i Standard Kart
+72043,taniaksiazka-pl,LEGO Super Mario Mario Kart - Interaktywna figurka LEGO Mario i Standard Kart 72043
 72046,morele-pl,Lego Super Mario Game Boy (72046)
 72046,neonet-pl,LEGO Super Mario 72046 Game Boy
 72046,planetaklockow-pl,LEGO 72046 Super Mario Game Boy
+72046,taniaksiazka-pl,LEGO Super Mario Game Boy™ 72046
 72050,mediamarkt-pl,Klocki LEGO Super Mario 72050 - Mario Kart™ - Luigi i Mach 8
 72050,morele-pl,Lego Super Mario Mario Kart™ – Mario Kart™ — Luigi i Mach 8 (72050)
 72050,neonet-pl,LEGO® SUPER MARIO 72050 Mario Kart™ — Luigi i Mach 8
@@ -3814,6 +3977,7 @@ set_num,shop,name
 72051,morele-pl,Lego Super Mario Automat do gry Donkey Kong (72051)
 72051,neonet-pl,LEGO® SUPER MARIO 72051 Automat do gry Donkey Kong™
 72051,planetaklockow-pl,LEGO 72051 Super Mario Automat do gry Donkey Kong
+72051,taniaksiazka-pl,LEGO Super Mario Automat do gry Donkey Kong 72051
 72150,mediamarkt-pl,Klocki LEGO 72150 Pokémon - Munchlax
 72150,morele-pl,Lego Pokemon Munchlax (72150)
 72150,neonet-pl,LEGO® POKÉMON 72150 Munchlax
@@ -3868,6 +4032,7 @@ set_num,shop,name
 72423,mediamarkt-pl,"Klocki LEGO ICONS 72423 - Shrek, Osioł i Kot w butach"
 72423,morele-pl,"Lego Shrek, Osioł i Kot w butach (72423)"
 72423,neonet-pl,"LEGO® 72423 Shrek, Osioł i Kot w butach"
+72423,taniaksiazka-pl,"LEGO Shrek Shrek, Osioł i Kot w butach 72423"
 72537,mediamarkt-pl,Klocki LEGO 72537 KPop Demon Hunters
 72537,morele-pl,Lego KPop Demon Hunter Tygrys Derpy i Sroka Sussie (72537)
 72537,neonet-pl,LEGO® KPOP DEMON HUNTERS 72537 Tygrys Derpy i Sroka Sussie
@@ -4030,6 +4195,7 @@ set_num,shop,name
 75399,mediamarkt-pl,Klocki LEGO Star WarsRebel U-Wing Starfighter Wielobarwny
 75399,neonet-pl,LEGO Star Wars 75399 Myśliwiec U-Wing Rebelii
 75399,planetaklockow-pl,LEGO 75399 Star Wars Myśliwiec U-Wing Rebelii
+75399,taniaksiazka-pl,LEGO Star Wars Myśliwiec U-Wing Rebelii 75399
 75400,morele-pl,Lego Star Wars Mikromyśliwiec Jedi Plo Koona (75400)
 75400,neonet-pl,LEGO Star Wars 75400 Mikromyśliwiec jedi Plo Koona™
 75400,planetaklockow-pl,LEGO 75400 Star Wars Mikromyśliwiec Jedi Plo Koona
@@ -4088,6 +4254,7 @@ set_num,shop,name
 75417,morele-pl,Lego Star Wars Maszyna krocząca AT-ST™ (75417)
 75417,neonet-pl,LEGO® Star Wars 75417 Maszyna krocząca AT-ST™
 75417,planetaklockow-pl,LEGO 75417 Star Wars Maszyna krocząca AT-ST
+75417,taniaksiazka-pl,LEGO Star Wars Maszyna krocząca AT-ST™ 75417
 75418,morele-pl,Lego Star Wars™ Kalendarz adwentowy na 2025 rok (75418)
 75418,neonet-pl,LEGO Star Wars 75418 Kalendarz adwentowy na 2025 rok
 75418,planetaklockow-pl,LEGO 75418 Star Wars Kalendarz adwentowy 2025
@@ -4108,6 +4275,7 @@ set_num,shop,name
 75431,morele-pl,Lego Star Wars Zestaw bitewny — żołnierze-klony z 327. korpusu galaktycznego (75431)
 75431,neonet-pl,LEGO® Star Wars 75431 żołnierze-klony z 327. korpusu galaktycznego
 75431,planetaklockow-pl,LEGO 75431 Star Wars Zestaw bitewny - żołnierze-klony z 327. korpusu galaktycznego
+75431,taniaksiazka-pl,LEGO Star Wars Zestaw bitewny — żołnierze-klony z 327. korpusu galaktycznego 75431
 75432,mediamarkt-pl,Klocki LEGO Star Wars 75432 Myśliwiec V-19 Torrent Wielobarwny
 75432,morele-pl,Lego Star Wars Myśliwiec V-19 Torrent (75432)
 75432,neonet-pl,LEGO® Star Wars 75432 Myśliwiec v-19 torrent
@@ -4123,9 +4291,11 @@ set_num,shop,name
 75434,morele-pl,Lego Star Wars Droid strażniczy K-2SO™ (75434)
 75434,neonet-pl,LEGO Star Wars 75434 Droid strażniczy K-2SO™
 75434,planetaklockow-pl,LEGO 75434 Star Wars Droid strażniczy K-2SO
+75434,taniaksiazka-pl,LEGO Star Wars Droid strażniczy K-2SO 75434
 75435,mediamarkt-pl,Klocki LEGO Star Wars 75435 Transporter MTT Separatystów z bitwy o Felucję Wielobarwny
 75435,morele-pl,Lego Star Wars Transporter MTT™ Separatystów z bitwy o Felucję (75435)
 75435,neonet-pl,LEGO® Star Wars 75435 Transporter MTT z bitwy o Felucję
+75435,taniaksiazka-pl,LEGO Star Wars Transporter MTT™ Separatystów z bitwy o Felucję 75435
 75436,mediamarkt-pl,"Klocki LEGO 75436 - Star Wars, Ścigacz Mandalorianina i Grogu, 58 el., 6 lat Czarny"
 75436,morele-pl,Lego Star Wars Śmigacz Mandalorianina i Grogu (75436)
 75436,neonet-pl,LEGO STAR WARS 75436 Śmigacz Mandalorianina i Grogu
@@ -4209,6 +4379,7 @@ set_num,shop,name
 75452,morele-pl,Lego Star Wars Droid astromechaniczny BB-8 (75452)
 75452,neonet-pl,LEGO STAR WARS 75452 Droid astromechaniczny BB-8™
 75452,planetaklockow-pl,LEGO 75452 Star Wars Droid astromechaniczny BB-8
+75452,taniaksiazka-pl,LEGO Star Wars Droid astromechaniczny BB-8™ 75452
 75453,mediamarkt-pl,Klocki LEGO Star Wars 75453 Offworld Sandkrawler und Schlammhorn 75453 X
 75453,morele-pl,Lego Star Wars Piaskoczołg wędrownych Jawów i bagnorożec (75453)
 75453,neonet-pl,LEGO® STAR WARS 75453 Piaskoczołg wędrownych Jawów i bagnorożec
@@ -4217,6 +4388,7 @@ set_num,shop,name
 75453,taniaksiazka-pl,LEGO Star Wars Piaskoczołg wędrownych Jawów i bagnorożec 75453
 75454,neonet-pl,LEGO® STAR WARS 75454 AT-AT™ Resztek Imperium i INT-4
 75454,planetaklockow-pl,LEGO 75454 Star Wars AT-AT Resztek Imperium i INT-4
+75454,taniaksiazka-pl,LEGO Star Wars AT-AT™ Resztek Imperium i INT-4 75454
 75455,mediamarkt-pl,Klocki LEGO 75455 Star Wars - Boba Fett Czarny
 75455,morele-pl,Lego Star Wars Boba Fett™ (75455)
 75455,neonet-pl,LEGO® STAR WARS 75455 Boba Fett
@@ -4227,6 +4399,7 @@ set_num,shop,name
 75456,morele-pl,Lego Star Wars™ Kalendarz adwentowy na 2026 rok (75456)
 75456,neonet-pl,LEGO® 75456 STAR WARS Kalendarz adwentowy 2026
 75456,planetaklockow-pl,LEGO 75456 Star Wars Kalendarz adwentowy na 2026 rok
+75456,taniaksiazka-pl,LEGO Star Wars Kalendarz adwentowy na 2026 rok 75456
 75457,planetaklockow-pl,LEGO 75457 Star Wars Gwiezdny superniszczyciel typu Executor
 75461,morele-pl,Lego Star Wars Powiększona minifigurka Dartha Vadera™ (75461)
 75461,planetaklockow-pl,LEGO 75461 Star Wars Powiększona minifigurka Dartha Vadera
@@ -4249,12 +4422,15 @@ set_num,shop,name
 75636,morele-pl,Lego One Piece Chatka w wiosce Fuusha (75636)
 75636,neonet-pl,LEGO One Piece 75636 Chatka w wiosce Fuusha
 75636,planetaklockow-pl,LEGO 75636 One Piece Chatka w wiosce Fuusha
+75636,taniaksiazka-pl,LEGO One Piece Chatka w wiosce Fuusha 75636
 75637,morele-pl,Lego One Piece Namiot cyrkowy klauna Buggy’ego (75637)
 75637,neonet-pl,LEGO One Piece 75637 Namiot cyrkowy klauna Buggy’ego
 75637,planetaklockow-pl,LEGO 75637 One Piece Namiot cyrkowy klauna Buggy’ego
 75638,planetaklockow-pl,LEGO 75638 One Piece Bitwa w Arlong Park
+75638,taniaksiazka-pl,LEGO ONE PIECE Bitwa w Arlong Park 75638
 75639,neonet-pl,LEGO One Piece 75639 Statek piracki Going Merry
 75639,planetaklockow-pl,LEGO 75639 One Piece Statek piracki Going Merry
+75639,taniaksiazka-pl,LEGO ONE PIECE Statek piracki Going Merry 75639
 75640,morele-pl,Lego One Piece Pływająca restauracja Baratie (75640)
 75640,neonet-pl,LEGO One Piece 75640 Pływająca restauracja Baratie
 75640,planetaklockow-pl,LEGO 75640 One Piece Pływająca restauracja Baratie
@@ -4286,10 +4462,12 @@ set_num,shop,name
 75645,morele-pl,Lego One Piece Bitwa pod zamkiem Drum (75645)
 75645,neonet-pl,LEGO® ONE PIECE 75645 Bitwa pod Zamkiem Drum
 75645,planetaklockow-pl,LEGO 75645 One Piece Bitwa pod zamkiem Drum
+75645,taniaksiazka-pl,LEGO ONE PIECE Bitwa pod zamkiem Drum 75645
 75646,mediamarkt-pl,"Klocki LEGO 75646 - ONE PIECE, Okręt wojenny Garpa, 1705 el., 9 lat"
 75646,morele-pl,Lego One Piece Okręt Garpa (75646)
 75646,neonet-pl,LEGO® ONE PIECE 75646 Okręt Garpa
 75646,planetaklockow-pl,LEGO 75646 One Piece Okręt Garpa
+75646,taniaksiazka-pl,LEGO ONE PIECE Okręt Garpa 75646
 75647,planetaklockow-pl,LEGO 75647 One Piece Gum-gumowoc
 75681,mediamarkt-pl,"Klocki LEGO Glinda, Elphaba & Nessarose at Shiz University Wielobarwny"
 75681,morele-pl,"Lego Wicked Glinda, Elphaba i Nessarose na Shiz University (75681)"
@@ -4307,13 +4485,17 @@ set_num,shop,name
 75684,swiatksiazki-pl,Lego Wicked: Powitanie w Emerald City (75684)
 75685,neonet-pl,LEGO Wicked 75685 Obraz Emerald City
 75685,planetaklockow-pl,LEGO 75685 Wicked Obraz Emerald City
+75685,taniaksiazka-pl,LEGO Wicked Obraz Emerald City 75685
 75687,morele-pl,Lego Wicked Kryjówka Elphaby (75687)
 75687,neonet-pl,LEGO Wicked 75687 Kryjówka Elphaby
 75687,planetaklockow-pl,LEGO 75687 Wicked Kryjówka Elphaby
+75687,taniaksiazka-pl,LEGO Wicked Kryjówka Elphaby 75687
 75688,morele-pl,Lego Wicked Dzień ślubu Glindy (75688)
 75688,neonet-pl,LEGO Wicked 75688 Dzień ślubu Glindy
 75688,planetaklockow-pl,LEGO 75688 Wicked Dzień ślubu Glindy
+75688,taniaksiazka-pl,LEGO Wicked Dzień ślubu Glindy 75688
 75689,planetaklockow-pl,LEGO 75689 Wicked Emerald City i Kiamo Ko Castle
+75689,taniaksiazka-pl,LEGO Wicked Emerald City i Kiamo Ko Castle 75689
 75941,morele-pl,Lego Jurassic World Indominus Rex kontra ankylozaur (75941)
 75942,morele-pl,Lego Jurassic World Welociraptor: na ratunek dwupłatowcem (75942)
 75968,mediamarkt-pl,Klocki LEGO Harry Potter - Privet Drive 4 75968
@@ -4359,6 +4541,7 @@ set_num,shop,name
 76194,mediamarkt-pl,Klocki LEGO Marvel Super Heroes Sakaariański Iron Man Tony’ego Starka 76194
 76195,morele-pl,Lego Marvel Spider-Man Bojowy dron Spider-Mana (76195)
 76199,morele-pl,Lego Spiderman Carnage (76199)
+76201,morele-pl,Lego Marvel Kapitan Carter i Niszczyciel Hydry (76201)
 76202,mediamarkt-pl,Klocki LEGO Marvel - Mechaniczna zbroja Wolverine’a (76202)
 76203,morele-pl,Lego Marvel Mechaniczna zbroja Iron Mana (76203)
 76204,mediamarkt-pl,Klocki LEGO Marvel: Mechaniczna zbroja Czarnej Pantery 76204
@@ -4411,6 +4594,7 @@ set_num,shop,name
 76258,planetaklockow-pl,LEGO 76258 Super Heroes Figurka Kapitana Ameryki do zbudowania
 76260,mediamarkt-pl,Klocki LEGO Marvel Motocykle Czarnej Wdowy i Kapitana Ameryki (76260)
 76260,neonet-pl,LEGO Marvel 76260 Motocykle Czarnej Wdowy i Kapitana Ameryki
+76261,morele-pl,Lego Marvel Spider-Man Ostateczne starcie Spider-Mana (76261)
 76262,morele-pl,Lego Marvel Tarcza Kapitana Ameryki (76262)
 76262,planetaklockow-pl,LEGO 76262 Super Heroes Tarcza Kapitana Ameryki
 76263,mediamarkt-pl,Klocki LEGO 76263 SUPER HEROES HULKBUSTER IRON MANA VS. THANOS Wielokolorowe
@@ -4485,6 +4669,7 @@ set_num,shop,name
 76315,planetaklockow-pl,LEGO 76315 Super Heroes Laboratorium Iron Mana: Zbrojownia
 76316,neonet-pl,LEGO Marvel 76316 Figurka Fantastycznej Czwórki kontra Galactus
 76316,planetaklockow-pl,LEGO 76316 Marvel Figurka Fantastycznej Czwórki kontra Galactus
+76316,taniaksiazka-pl,LEGO Marvel Figurka Fantastycznej Czwórki kontra Galactus 76316
 76319,mediamarkt-pl,Klocki LEGO Marvel Super Heroes 76319 - Kapitan Ameryka kontra Thanos Wielobarwny
 76319,morele-pl,Lego Marvel Kapitan Ameryka przeciw Thanos (76319)
 76319,neonet-pl,LEGO Super Heroes 76319 Kapitan Ameryka kontra Thanos
@@ -4493,6 +4678,7 @@ set_num,shop,name
 76320,morele-pl,Lego Marvel Iron Man i War Machine kontra drony Hammera (76320)
 76320,neonet-pl,LEGO Super Heroes 76320 Iron Man i War Machine kontra drony Hammera
 76320,planetaklockow-pl,LEGO 76320 Super Heroes Iron Man i War Machine kontra drony Hammera
+76320,taniaksiazka-pl,LEGO Marvel Iron Man i War Machine kontra drony Hammera 76320
 76321,planetaklockow-pl,LEGO 76321 Super Heroes Spider-Man kontra Doc Ock - scena w metrze
 76322,neonet-pl,LEGO Super Heroes 76322 Avengers: Koniec gry Thor kontra Chitauri
 76322,planetaklockow-pl,LEGO 76322 Super Heroes Avengers Koniec gry Thor kontra Chitauri
@@ -4515,12 +4701,15 @@ set_num,shop,name
 76331,morele-pl,Lego Batman Batmobil™ z filmu Batman v Superman™ (76331)
 76331,neonet-pl,LEGO SUPER HEROES 76331 Batmobil™ z filmu Batman v Superman™
 76331,planetaklockow-pl,LEGO 76331 Super Heroes Batmobil z filmu Batman V Superman
+76331,taniaksiazka-pl,LEGO Super Heroes Batmobil z filmu Batman v Superman 76331
 76332,mediamarkt-pl,Klocki LEGO 76332 Super Heroes DC Batman™ Batmobil z filmu The Batman™ Wielokolorowy
 76332,neonet-pl,LEGO SUPER HEROES 76332 Batmobil z filmu Batman
 76332,planetaklockow-pl,LEGO 76332 Super Heroes Batmobil z filmu Batman
+76332,taniaksiazka-pl,LEGO Super Heroes Batmobil z filmu Batman 76332
 76334,morele-pl,Lego Marvel Epicka bitwa: Spider-Man kontra Sandman (76334)
 76334,neonet-pl,LEGO SUPER HEROES 76334 Epicka bitwa: Spider-Man kontra Sandman
 76334,planetaklockow-pl,LEGO 76334 Super Heroes Epicka bitwa: Spider-Man kontra Sandman
+76334,taniaksiazka-pl,LEGO Super Heroes Epicka bitwa: Spider-Man kontra Sandman 76334
 76335,mediamarkt-pl,Klocki LEGO Marvel Spider-Man kontra motocykl Ghost Ridera 76335
 76335,morele-pl,Lego Marvel Spider-Man kontra Ghost Rider na motocyklu (76335)
 76335,neonet-pl,LEGO SUPER HEROES 76335 Spider-Man kontra ghost rider na motocykl
@@ -4528,12 +4717,15 @@ set_num,shop,name
 76335,taniaksiazka-pl,LEGO Super Heroes Spider-Man kontra Ghost Rider na motocyklu 76335
 76336,morele-pl,Lego Marvel Spider-Man w samochodzie kontra zvenomowany Wolverine (76336)
 76336,planetaklockow-pl,LEGO 76336 Super Heroes Spider-Man w samochodzie kontra zvenomowany Wolverine
+76336,taniaksiazka-pl,LEGO Super Heroes Spider-Man w samochodzie kontra zvenomowany Wolverine 76336
 76337,mediamarkt-pl,"Klocki LEGO 76337 - Marvel, Mech Milesa Moralesa kontra Spider-Man 2099, 135 el. Czarny"
 76337,morele-pl,Lego Marvel Miles Morales kontra Spider-Man 2099 (76337)
 76337,planetaklockow-pl,LEGO 76337 Super Heroes Miles Morales kontra Spider-Man 2099
+76337,taniaksiazka-pl,LEGO Super Heroes Miles Morales kontra Spider-Man 2099 76337
 76338,mediamarkt-pl,Klocki LEGO Marvel Super Heroes 76338 - Bitwa mechów: Spider-Man kontra Doc Ock Wielokolorowy
 76338,neonet-pl,LEGO SUPER HEROES 76338 Bitwa mechów: Spider-Man kontra Doc Ock
 76338,planetaklockow-pl,LEGO 76338 Super Heroes Bitwa mechów: Spider-Man kontra Doc Ock
+76338,taniaksiazka-pl,LEGO Super Heroes Bitwa mechów: Spider-Man kontra Doc Ock 76338
 76339,mediamarkt-pl,"Klocki LEGO 76339 - Marvel Super Heroes, Fantastyczna Czwórka H.E.R.B.I.E., 747 el. Wielokolorowy"
 76339,morele-pl,Lego Marvel Fantastyczna Czwórka H.E.R.B.I.E. (76339)
 76339,neonet-pl,LEGO® SUPER HEROES 76339 Fantastyczna Czwórka H.E.R.B.I.E.
@@ -4545,31 +4737,41 @@ set_num,shop,name
 76341,morele-pl,Lego Marvel Groot w stroju Ravagera (76341)
 76341,neonet-pl,LEGO SUPER HEROES 76341 Groot w stroju Ravagera
 76341,planetaklockow-pl,LEGO 76341 Super Heroes Groot w stroju Ravagera
+76341,taniaksiazka-pl,LEGO Marvel Groot w stroju Ravagera 76341
 76342,mediamarkt-pl,Klocki LEGO Marvel Super Heroes 76342 - Spider-Man kontra Mysterio: Daily Bugle Wielokolorowy
 76342,neonet-pl,LEGO SUPER HEROES 76342 Spider-Man kontra Mysterio: daily bugle
 76342,planetaklockow-pl,LEGO 76342 Super Heroes Spider-Man kontra Mysterio: Daily Bugle
+76342,taniaksiazka-pl,LEGO Marvel Spider-Man kontra Mysterio: Daily Bugle 76342
 76343,neonet-pl,LEGO SUPER HEROES 76343 Epicka bitwa: Hulkbuster kontra Hulk
 76343,planetaklockow-pl,LEGO 76343 Super Heroes Epicka bitwa: Hulkbuster kontra Hulk
+76343,taniaksiazka-pl,LEGO Super Heroes Epicka bitwa: Hulkbuster kontra Hulk 76343
 76344,neonet-pl,LEGO SUPER HEROES 76344 Iron Man mark 3 — edycja kolekcjonerska
 76344,planetaklockow-pl,LEGO 76344 Super Heroes Iron Man Mark 3 - edycja kolekcjonerska
+76344,taniaksiazka-pl,LEGO Super Heroes Iron Man Mark 3 — edycja kolekcjonerska 76344
 76345,morele-pl,Lego Marvel Popiersie Doktora Dooma (76345)
 76345,neonet-pl,LEGO® Marvel 76345 Popiersie Doktora Dooma
 76345,planetaklockow-pl,LEGO 76345 Super Heroes Popiersie Doktora Dooma
+76345,taniaksiazka-pl,LEGO Super Heroes Popiersie Doktora Dooma 76345
 76346,mediamarkt-pl,Klocki LEGO Marvel Super Heroes 76346 - Figurka Spider-Mana
 76346,neonet-pl,LEGO® SUPER HEROES 76346 Figurka Spider-Mana
 76346,planetaklockow-pl,LEGO 76346 Super Heroes Figurka Spider-Mana
 76346,taniaksiazka-pl,LEGO Super Heroes Figurka Spider-Mana 76346
 76347,mediamarkt-pl,Klocki LEGO Marvel Avengers: Doomsday Quinjet 76347
 76347,neonet-pl,LEGO® 76347 MARVEL Avengers: Doomsday Quinjet
+76347,taniaksiazka-pl,LEGO Super Heroes Avengers: Doomsday Quinjet 76347
 76348,neonet-pl,LEGO® 76348 MARVEL Epicka bitwa: Avengers: Doomsday
 76348,planetaklockow-pl,LEGO 76348 Super Heroes Epicka bitwa: Avengers: Doomsday
+76348,taniaksiazka-pl,LEGO Marvel Epicka bitwa Avengers Doomsday 76348
 76349,mediamarkt-pl,Klocki LEGO Marvel Super Heroes 76349 - Pościg Spider-Mana za więźniarką
 76349,morele-pl,Lego Marvel Pościg Spider-Mana za więźniarką (76349)
 76349,neonet-pl,LEGO® SUPER HEROES 76349 Pościg Spider-Mana za więźniarką
 76349,planetaklockow-pl,LEGO 76349 Super Heroes Pościg Spider-Mana za więźniarką
+76349,taniaksiazka-pl,LEGO Super Heroes Pościg Spider-Mana za więźniarką 76349
 76350,neonet-pl,LEGO® SUPER HEROES 76350 Epickie starcie: Spider-Man kontra Hulk
+76350,taniaksiazka-pl,LEGO Super Heroes Epickie starcie: Spider-Man kontra Hulk 76350
 76352,neonet-pl,LEGO® 76352 MARVEL Avengers: Doomsday Nowa Wieża Avengersów
 76352,planetaklockow-pl,LEGO 76352 Super Heroes Avengers: Doomsday Nowa Wieża Avengersów
+76352,taniaksiazka-pl,LEGO Marvel Avengers Doomsday Nowa Wieża Avengersów 76352
 76354,mediamarkt-pl,Klocki LEGO Marvel Super Heroes 76354 - Lotniskowiec T.A.R.C.Z.Y.
 76354,morele-pl,Lego Marvel Lotniskowiec T.A.R.C.Z.Y. (76354)
 76354,neonet-pl,LEGO® SUPER HEROES 76354 Lotniskowiec t.a.r.c.z.y.
@@ -4587,6 +4789,7 @@ set_num,shop,name
 76389,mediamarkt-pl,Klocki LEGO Harry Potter - Komnata Tajemnic w Hogwarcie 76389
 76391,mediamarkt-pl,Klocki LEGO Harry Potter Hogwarts IconsCollectors' Edition Wielobarwny
 76391,morele-pl,Lego Harry Potter Ikony Hogwartu - edycja kolekcjonerska (76391)
+76392,morele-pl,Lego Harry Potter Szachy czarodziejów w Hogwarcie (76392)
 76395,mediamarkt-pl,Klocki LEGO Harry Potter - Hogwart: Pierwsza lekcja latania 76395
 76395,morele-pl,Lego Harry Potter Hogwart: Pierwsza lekcja latania (76395)
 76398,mediamarkt-pl,Klocki LEGO Harry Potter - Skrzydło szpitalne Hogwartu (76398)
@@ -4669,6 +4872,7 @@ set_num,shop,name
 76450,morele-pl,Lego Harry Potter Book nook: Ekspres do Hogwartu™ (76450)
 76450,neonet-pl,LEGO Harry Potter 76450 Book nook: ekspres do hogwartu™
 76450,planetaklockow-pl,LEGO 76450 Harry Potter Podpórka na książki: Ekspres do Hogwartu
+76450,taniaksiazka-pl,LEGO Harry Potter Book nook: Ekspres do Hogwartu 76450
 76451,neonet-pl,LEGO Harry Potter 76451 Privet drive: wizyta ciotki Marge
 76451,planetaklockow-pl,LEGO 76451 Harry Potter Privet Drive Wizyta ciotki Marge
 76452,morele-pl,Lego Harry Potter Markowy sprzęt do quidditcha™ i lodziarnia (76452)
@@ -4690,6 +4894,7 @@ set_num,shop,name
 76460,morele-pl,Lego Harry Potter Zamek Hogwart: Ceremonia przydziału (76460)
 76460,neonet-pl,LEGO HARRY POTTER 76460 Zamek hogwart™: ceremonia przydziału
 76460,planetaklockow-pl,LEGO 76460 Harry Potter Zamek Hogwart: Ceremonia przydziału
+76460,taniaksiazka-pl,LEGO Harry Potter Zamek Hogwart™: Ceremonia przydziału 76460
 76461,mediamarkt-pl,Klocki LEGO Harry Potter Chochlik kornwalijski 76461
 76461,morele-pl,Lego Harry Potter Chochlik kornwalijski (76461)
 76461,neonet-pl,LEGO HARRY POTTER 76461 Chochlik kornwalijski
@@ -4703,16 +4908,21 @@ set_num,shop,name
 76462,taniaksiazka-pl,LEGO Harry Potter TM Herb Hogwartu 76462
 76463,neonet-pl,LEGO HARRY POTTER 76463 Zamek hogwart™: skrzydło szpitalne
 76463,planetaklockow-pl,LEGO 76463 Harry Potter Zamek Hogwart: skrzydło szpitalne
+76463,taniaksiazka-pl,LEGO Harry Potter Zamek Hogwart™: skrzydło szpitalne 76463
 76464,mediamarkt-pl,Klocki LEGO Harry Potter 76464 - Kociołek: Sekretna sala zajęć z eliksirów
+76464,morele-pl,Lego Harry Potter Kociołek: sala zajęć z eliksirów (76464)
 76464,neonet-pl,LEGO HARRY POTTER 76464 Kociołek: sekretna sala zajęć z eliksirów
 76464,planetaklockow-pl,LEGO 76464 Harry Potter Kociołek: Sekretna sala zajęć z eliksirów
+76464,taniaksiazka-pl,LEGO Harry Potter Kociołek: Sekretna sala zajęć z eliksirów 76464
 76466,mediamarkt-pl,Klocki LEGO Harry Potter 76466 - Kamień filozoficzny - edycja kolekcjonerska Wielokolorowy
 76466,morele-pl,Lego Harry Potter Kamień filozoficzny — kolekcja (76466)
 76466,neonet-pl,LEGO HARRY POTTER 76466 Kamień filozoficzny — edycja kolekcjoners
 76466,planetaklockow-pl,LEGO 76466 Harry Potter Kamień filozoficzny - edycja kolekcjonerska
+76466,taniaksiazka-pl,LEGO Harry Potter Kamień filozoficzny — edycja kolekcjonerska 76466
 76467,mediamarkt-pl,Klocki LEGO Harry Potter 76467 - Dom Luny Lovegood Wielokolorowy
 76467,neonet-pl,LEGO HARRY POTTER 76467 Dom Luny Lovegood
 76467,planetaklockow-pl,LEGO 76467 Harry Potter Dom Luny Lovegood
+76467,taniaksiazka-pl,LEGO Harry Potter Dom Luny Lovegood 76467
 76469,mediamarkt-pl,Klocki LEGO Harry Potter 76469 - Wolny Skrzat Zgredek
 76469,neonet-pl,LEGO® HARRY POTTER 76469 Wolny skrzat Zgredek
 76469,planetaklockow-pl,LEGO 76469 Harry Potter Wolny skrzat Zgredek
@@ -4721,17 +4931,21 @@ set_num,shop,name
 76470,morele-pl,Lego Harry Potter Zaczarowany latający Ford Anglia (76470)
 76470,neonet-pl,LEGO HARRY POTTER 76470 Zaczarowany latający ford anglia™
 76470,planetaklockow-pl,LEGO 76470 Harry Potter Zaczarowany latający Ford
+76470,taniaksiazka-pl,LEGO Harry Potter Zaczarowany latający Ford Anglia™ 76470
 76471,mediamarkt-pl,Klocki LEGO Harry Potter 76471 - Magiczne Sklepy Na Ulicy Śmiertelnego Nokturnu
 76471,morele-pl,Lego Harry Potter Magiczne sklepy na ulicy Śmiertelnego Nokturnu (76471)
 76471,neonet-pl,LEGO® HARRY POTTER 76471 Magiczne sklepy na ulicy śmiertelnego nok
 76471,planetaklockow-pl,LEGO 76471 Harry Potter Magiczne sklepy na ulicy Śmiertelnego Nokturnu
+76471,taniaksiazka-pl,LEGO Harry Potter TM Magiczne sklepy na ulicy Śmiertelnego Nokturnu 76471
 76473,neonet-pl,LEGO® HARRY POTTER 76473 Zamek Hogwart™: wschodnie skrzydło
 76473,planetaklockow-pl,LEGO 76473 Harry Potter Zamek Hogwart: Wschodnie skrzydło
+76473,taniaksiazka-pl,LEGO Harry Potter TM Zamek Hogwart™: Wschodnie skrzydło 76473
 76474,mediamarkt-pl,Klocki LEGO Harry Potter 76474 - Rośliny z Lekcji Zielarstwa w Hogwarcie
 76474,morele-pl,Lego Harry Potter Rośliny z lekcji zielarstwa w Hogwarcie (76474)
 76474,neonet-pl,LEGO® HARRY POTTER 76474 Rośliny z lekcji zielarstwa w Hogwarcie
 76474,planetaklockow-pl,LEGO 76474 Harry Potter Rośliny z lekcji zielarstwa w Hogwarcie
 76474,swiatksiazki-pl,LEGO Harry Potter Rośliny z lekcji zielarstwa w Hogwarcie 76474
+76474,taniaksiazka-pl,LEGO Harry Potter TM Rośliny z lekcji zielarstwa w Hogwarcie 76474
 76475,mediamarkt-pl,"Klocki LEGO 76475 Zakazany Las Expecto Patronum - 244 elementy, tworzywo sztuczne, edukacyjny 7+ lat Czarny"
 76475,morele-pl,Lego Harry Potter Zakazany Las: Expecto Patronum (76475)
 76475,neonet-pl,LEGO® HARRY POTTER 76475 Zakazany las: expecto patronum
@@ -4746,6 +4960,7 @@ set_num,shop,name
 76784,planetaklockow-pl,LEGO 76784 Wednesday Kwiat czarnej dalii
 76785,neonet-pl,LEGO Wednesday 76785 Mieszkanie Rączki
 76785,planetaklockow-pl,LEGO 76785 Wednesday Mieszkanie Rączki
+76785,taniaksiazka-pl,LEGO Wednesday Mieszkanie Rączki 76785
 76787,mediamarkt-pl,Klocki LEGO Plecak Wednesday 76787
 76787,morele-pl,Lego Wednesday Plecak Wednesday (76787)
 76787,neonet-pl,LEGO® 76787 WEDNESDAY Plecak Wednesday
@@ -4756,6 +4971,7 @@ set_num,shop,name
 76788,morele-pl,Lego Wednesday Akademia Nevermore (76788)
 76788,neonet-pl,LEGO® 76788 WEDNESDAY Akademia Nevermore
 76788,planetaklockow-pl,LEGO 76788 Wednesday Akademia Nevermore
+76788,taniaksiazka-pl,LEGO Wednesday Akademia Nevermore 76788
 76830,mediamarkt-pl,Klocki LEGO Disney Lightyear - Pościg za Zyklopem (76830)
 76831,mediamarkt-pl,Klocki LEGO 76831 LIGHTYEAR STARCIE Z ZURGIEM Wielokolorowe
 76831,planetaklockow-pl,LEGO 76831 Disney Lightyear Starcie z Zurgiem
@@ -4960,6 +5176,7 @@ set_num,shop,name
 77073,morele-pl,Lego Fortnite Bus bojowy (77073)
 77073,neonet-pl,LEGO Fortnite 77073 Autobus bojowy
 77073,planetaklockow-pl,LEGO 77073 Fortnite Bus Bojowy
+77075,mediamarkt-pl,Klocki LEGO FortnitePeely & Sparkplug's Camp Wielobarwny
 77075,morele-pl,Lego Fortnite Skórek i Iskra oraz obóz (77075)
 77075,neonet-pl,LEGO Fortnite 77075 Skórek i Iskra oraz obóz
 77075,planetaklockow-pl,LEGO 77075 Fortnite Skórek i Iskra oraz obóz
@@ -4999,13 +5216,16 @@ set_num,shop,name
 77082,neonet-pl,LEGO® FORTNITE 77082 Jaskinia ubawu
 77082,planetaklockow-pl,LEGO 77082 Fortnite Jaskinia Ubawu
 77082,swiatksiazki-pl,LEGO Fortnite Jaskinia ubawu 77082
+77082,taniaksiazka-pl,LEGO Fortnite Jaskinia Ubawu 77082
 77093,planetaklockow-pl,LEGO 77093 The Legend of Zelda Ocarina of Time – The Final Battle
 77117,mediamarkt-pl,"Klocki LEGO 77117 - Sonic the Hedgehog, Błyskawiczny Speedster, 126 el., 7 lat Wielokolorowy"
 77117,neonet-pl,LEGO SONIC 77117 Sonic: speedster lightning
 77117,planetaklockow-pl,LEGO 77117 Sonic Sonic: Speedster Lightning
+77117,taniaksiazka-pl,Sonic the Hedgehog Sonic: Speedster Lightning 77117
 77118,mediamarkt-pl,Klocki LEGO Sonic the Hedgehog 77118 - Silver w samochodzie kontra Knuckles w monster trucku Wielokolorowy
 77118,neonet-pl,LEGO SONIC 77118 Silver w samochodzie kontra Knuckles w monster t
 77118,planetaklockow-pl,LEGO 77118 Sonic Silver w samochodzie kontra Knuckles w monster trucku
+77118,taniaksiazka-pl,LEGO Sonic the Hedgehog Silver w samochodzie kontra Knuckles w monster trucku 77118
 77119,mediamarkt-pl,"Klocki LEGO 77119 - Sonic the Hedgehog, Tornado-1 Taila, 310 szt., 8 lat"
 77119,morele-pl,Lego Sonic Tails i Tornado-1 (77119)
 77119,neonet-pl,LEGO® SONIC 77119 Tails i Tornado-1
@@ -5015,6 +5235,7 @@ set_num,shop,name
 77237,morele-pl,Lego Speed champions Samochód sportowy Dodge Challenger SRT Hellcat (77237)
 77237,neonet-pl,LEGO Speed Champions 77237 Dodge Challenger SRT Hellcat
 77237,planetaklockow-pl,LEGO 77237 Speed Champions Samochód sportowy Dodge Challenger SRT Hellcat
+77237,taniaksiazka-pl,LEGO Speed Champions Samochód sportowy Dodge Challenger SRT Hellcat 77237
 77238,mediamarkt-pl,Klocki LEGO Speed Champions Lamborghini Revuelto i Huracán STO 77238 Wielokolorowy
 77238,morele-pl,Lego Speed champions Lamborghini Revuelto i Huracán STO (77238)
 77238,neonet-pl,LEGO Speed Champions 77238 Lamborghini Revuelto i Huracán sto
@@ -5029,6 +5250,7 @@ set_num,shop,name
 77240,morele-pl,Lego Speed champions Hipersamochód Bugatti Centodieci (77240)
 77240,neonet-pl,LEGO Speed Champions 77240 Hipersamochód Bugatti Centodieci
 77240,planetaklockow-pl,LEGO 77240 Speed Champions Hipersamochód Bugatti Centodieci
+77240,taniaksiazka-pl,LEGO Speed Champions Hipersamochód Bugatti Centodieci 77240
 77241,morele-pl,"Lego Speed Champions Honda S2000 z filmu Za szybcy, za wściekli (77241)"
 77241,planetaklockow-pl,LEGO 77241 Speed Champions Honda S2000 z filmu Za
 77242,mediamarkt-pl,Klocki LEGO Speed Champions Bolid F1 Ferrari SF-24 (77242)
@@ -5147,6 +5369,7 @@ set_num,shop,name
 77978,morele-pl,Lego Jurassic World Ciężarówka do transportu młodego tyranozaura (77978)
 77978,neonet-pl,LEGO® JURASSIC WORLD 77978 Ciężarówka do transportu młodego tyrano
 77978,planetaklockow-pl,LEGO 77978 Jurassic World Ciężarówka do transportu młodego tyranozaura
+77978,taniaksiazka-pl,LEGO Jurassic World Ciężarówka do transportu młodego tyranozaura 77978
 77981,planetaklockow-pl,"LEGO 77981 Jurassic World Welociraptor, stegozaur i pteranodon – Centrum ratunkowe"
 77982,mediamarkt-pl,"Klocki LEGO 77982 - Jurassic World, Ucieczka dinozaura Spinozaura, 820 szt., 9 lat wielokolorowy"
 77982,morele-pl,Lego Jurassic World Ucieczka spinozaura (77982)
@@ -5158,11 +5381,13 @@ set_num,shop,name
 77983,morele-pl,Lego Jurassic World Atak mozazaura na łódź (77983)
 77983,neonet-pl,LEGO® JURASSIC WORLD 77983 Atak mozazaura na łódź
 77983,planetaklockow-pl,LEGO 77983 Jurassic World Atak mozazaura na łódź
+77983,taniaksiazka-pl,LEGO Jurassic World Atak mozazaura na łódź 77983
 77984,planetaklockow-pl,LEGO 77984 Jurassic World Jurassic Park Jeep Wrangler
 77985,morele-pl,Lego Jurassic World Szkielety dinozaurów: triceratops (77985)
 77985,neonet-pl,LEGO® JURASSIC WORLD 77985 Szkielety dinozaurów: triceratops
 77985,planetaklockow-pl,LEGO 77985 Jurassic World Szkielety dinozaurów: triceratops
 77985,taniaksiazka-pl,LEGO Jurassic World Szkielety dinozaurów: triceratops 77985
+80013,morele-pl,Lego Monkie Kid Tajne dowództwo ekipy Monkie (80013)
 80104,morele-pl,Lego LEGO Lion Dance 80104 Chiński Nowy Rok Taniec lwa
 80105,morele-pl,Lego LEGO Chiński noworoczny targ świątynny 80105 Chiński noworoczny targ świątynny
 80108,mediamarkt-pl,Klocki LEGO Classic Lunar New Year Traditions Wielobarwny
